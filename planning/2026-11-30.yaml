@@ -9,7 +9,7 @@
 semaine: '2026-11-30'
 phase: normal
 tout_valider: false
-genere_le: 2026-11-28T09:01
+genere_le: 2026-11-29T08:43
 posts:
 - id: 2026-11-30_0800_carro
   jour: lundi
@@ -2179,3 +2179,369 @@ posts:
   - medias/2026-11-30/2026-12-05_2100_video/reel.mp4
   couverture: medias/2026-11-30/2026-12-05_2100_video/couverture.jpg
   source: 2026-12-05_1400_carro
+- id: 2026-12-06_0800_carro
+  jour: dimanche
+  date: '2026-12-06'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les règles de la cour de récré que tout le monde connaissait
+  contenu:
+    titre_couverture: LES [RÈGLES] NON ÉCRITES DE LA *COUR DE RÉCRÉ* QUE TOUT LE MONDE CONNAISSAIT
+    sous_titre: Personne ne les a écrites, pourtant tout le monde les suivait
+    slides:
+    - titre: LE *BALLON* DÉCIDE SOUVENT DU JEU
+      texte: Celui qui apportait le ballon avait le pouvoir de dire qui jouait. Personne ne l'a voté, mais tout
+        le monde l'acceptait.
+    - titre: LE *CHEWING-GUM* SE PARTAGE, OU PAS
+      texte: Un chewing-gum mâché se coupait en deux. Celui qui refusait de partager passait, à coup sûr, pour un
+        radin. Une loi tacite, sans aucun adulte autour.
+    - titre: LE *COIN* SE MÉRITE, IL NE SE PREND PAS
+      texte: 'Les bancs, le mur du préau, le coin de la cour : les groupes semblaient les avoir réservés sans le
+        dire. Le premier qui s''y installait sans permission se faisait vite remettre à sa place.'
+    - titre: LE *JEU* SE CHOISIT ENTRE NOUS
+      texte: Le « c'est pas du jeu ! » tranchait tout, sans arbitre ni règlement écrit. Et ça marchait, parce que
+        personne n'osait contester le verdict.
+    question_fin: Laquelle de ces règles t'a le plus *fait rire* ou te rappelle une *vieille guerre* de cour ?
+  sujet: Règles non écrites de la cour de récré 1985-2005
+  legende: 'Personne ne les a écrites, pourtant tout le monde les suivait 🏀
+
+
+    Le ballon, le chewing-gum, le coin du préau : la cour de récré avait ses lois, transmises de bouche à oreille.
+    Swipe pour retrouver celles que tu appliquais sans jamais les expliquer.
+
+
+    Les dernières règles sont les plus absurdes, et celle du « c''est pas du jeu » reste un mystère 👀
+
+
+    Quelle règle de récré tu appliquais sans jamais te demander pourquoi ? 😄
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu veux replonger dans tes années école.
+
+
+    📤 Partage-le à un ami, lui demander s''il appliquait les mêmes règles à la récré.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #annees2000 #recre #souvenirs'
+  medias:
+  - medias/2026-11-30/2026-12-06_0800_carro/01.jpg
+  - medias/2026-11-30/2026-12-06_0800_carro/02.jpg
+  - medias/2026-11-30/2026-12-06_0800_carro/03.jpg
+  - medias/2026-11-30/2026-12-06_0800_carro/04.jpg
+  - medias/2026-11-30/2026-12-06_0800_carro/05.jpg
+  - medias/2026-11-30/2026-12-06_0800_carro/06.jpg
+  couverture: medias/2026-11-30/2026-12-06_0800_carro/01.jpg
+- id: 2026-12-06_1100_carro
+  jour: dimanche
+  date: '2026-12-06'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des insectes agrandis à taille humaine dans des scènes banales du quotidien (dérangeant-drôle)
+  contenu:
+    titre_couverture: Et si les [insectes] nous rendaient *visite* au quotidien ?
+    sous_titre: Six scènes banales qui basculent en une seconde
+    slides:
+    - titre: Le [pot] de confiture
+      texte: Un bourdon de la taille d'un adulte attend patiemment devant le frigo. Il ne demande rien, il *regarde*
+        juste ta tartine.
+    - titre: Le [parking] des fourmis
+      texte: Une colonne de fourmis géantes traverse le parking du supermarché. Les chariots s'écartent, *personne*
+        ne klaxonne.
+    - titre: Le [tram] du matin
+      texte: Une libellule géante occupe un siège du tram, ailes repliées, ticket en main. Le contrôleur n'ose pas
+        *la réveiller*.
+    - titre: La [chambre] à coucher
+      texte: Un mille-pattes géant s'est installé sous la couette. Il dort mieux que toi, et il ne *ronfle* pas.
+    - titre: Le [bureau] de la mante
+      texte: Une mante religieuse géante gère l'open space depuis son fauteuil. Les réunions *durent* toujours trop
+        longtemps.
+    - titre: La [piscine] municipale
+      texte: Un scarabée géant fait des longueurs dans la piscine municipale, lunettes de natation sur le front.
+        Les maîtres-nageurs *cherchent* un règlement.
+    question_fin: Lequel t'a mis le plus *mal à l'aise* ?
+  sujet: Insectes géants à taille humaine dans le quotidien
+  legende: 'Et si les insectes avaient la taille d''un humain ? 🪲
+
+
+    Un bourdon devant ton frigo, une mante qui gère ton open space, un mille-pattes sous ta couette. Six scènes
+    banales qui basculent en une seconde.
+
+
+    La dernière slide est celle qui fait le plus de dégâts 👀
+
+
+    Tu aurais fait quoi face à la libellule du tram ? 🦋
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ne plus jamais ouvrir un placard sans regarder dedans 🫣.
+
+
+    📤 Partage-le à un ami, pour qu''il rigole (ou qu''il ne dorme plus cette nuit) 😈.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #insectes #absurde #imaginationdrole'
+  medias:
+  - medias/2026-11-30/2026-12-06_1100_carro/01.jpg
+  - medias/2026-11-30/2026-12-06_1100_carro/02.jpg
+  - medias/2026-11-30/2026-12-06_1100_carro/03.jpg
+  - medias/2026-11-30/2026-12-06_1100_carro/04.jpg
+  - medias/2026-11-30/2026-12-06_1100_carro/05.jpg
+  - medias/2026-11-30/2026-12-06_1100_carro/06.jpg
+  - medias/2026-11-30/2026-12-06_1100_carro/07.jpg
+  - medias/2026-11-30/2026-12-06_1100_carro/08.jpg
+  couverture: medias/2026-11-30/2026-12-06_1100_carro/01.jpg
+- id: 2026-12-06_1300_devin
+  jour: dimanche
+  date: '2026-12-06'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 6 + 2 × 3 − 4 = ?'
+  reponse: '8 (piège : 20)'
+  legende: 'La réponse n''est pas 20 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-11-30/2026-12-06_1300_devin/reel.mp4
+  couverture: medias/2026-11-30/2026-12-06_1300_devin/couverture.jpg
+- id: 2026-12-06_1400_carro
+  jour: dimanche
+  date: '2026-12-06'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : l''école et les enfants'
+  contenu:
+    titre_couverture: 'LE DUEL FRANCE VS ITALIE : L''ÉCOLE, [ÇA] SE JOUE À *QUEL* JEU ?'
+    sous_titre: 'Cartable, pause, cantine : qui gagne le match ?'
+    slides:
+    - titre: LA *PAUSE* DÉJEUNER
+      texte: À ton avis, une pause déjeuner longue, c'est un luxe ou une évidence ? En France comme en Italie, le
+        repas à l'école fait débat. Et si ce temps servait surtout à *manger ensemble* ?
+    - titre: LE *CARTABLE* SUR LE DOS
+      texte: Le poids du cartable fait débat des deux côtés des Alpes. Et si le vrai problème, c'était *le sac trop
+        plein* plutôt que l'enfant ?
+    - titre: LE *TABLEAU NOIR* CONTRE L'ÉCRAN
+      texte: 'Craie ou écran tactile ? Les deux pays mélangent les méthodes. Une chose est sûre : une leçon se retient
+        mieux quand elle *raconte une histoire*.'
+    - titre: LE *BONJOUR* DE LA MAÎTRESSE
+      texte: 'Dire bonjour en entrant, se lever quand le professeur arrive, dire merci à la cantine : la politesse
+        à l''école change selon les pays. Mais l''intention, elle, reste la même.'
+    - titre: LE *SIFFLET* FINAL
+      texte: Le match est serré, et les deux pays ont des atouts. Mais le vrai gagnant, c'est peut-être celui qui
+        garde le plus de souvenirs de sa *récré* ?
+    question_fin: Lequel de ces duels t'a le plus *fait sourire* ?
+  sujet: 'Le duel France vs Italie : l''école et les enfants'
+  legende: 'Le cartable pèse lourd, mais qui le porte le mieux ? 🎒
+
+
+    Pause déjeuner, poids du sac, tableau noir ou écran, rituels de politesse : on compare l''école des deux côtés
+    des Alpes. Spoiler : les différences sont peut-être moins grosses qu''on ne le pense.
+
+
+    La dernière slide tranche le match d''une façon que tu n''attends pas 👀
+
+
+    Tu aurais voulu aller à l''école de quel côté ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces comparaisons le jour où tu discutes école avec des amis.
+
+
+    📤 Partage-le à un ami, il va sûrement vouloir arbitrer le match avec toi.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #italie #ecole'
+  medias:
+  - medias/2026-11-30/2026-12-06_1400_carro/01.jpg
+  - medias/2026-11-30/2026-12-06_1400_carro/02.jpg
+  - medias/2026-11-30/2026-12-06_1400_carro/03.jpg
+  - medias/2026-11-30/2026-12-06_1400_carro/04.jpg
+  - medias/2026-11-30/2026-12-06_1400_carro/05.jpg
+  - medias/2026-11-30/2026-12-06_1400_carro/06.jpg
+  - medias/2026-11-30/2026-12-06_1400_carro/07.jpg
+  couverture: medias/2026-11-30/2026-12-06_1400_carro/01.jpg
+- id: 2026-12-06_1700_carro
+  jour: dimanche
+  date: '2026-12-06'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Pourquoi les objets du quotidien ont cette forme (vraies raisons)
+  contenu:
+    titre_couverture: 'Pourquoi ton [couteau] n''est pas né comme ça : *la vraie raison* de chaque forme'
+    sous_titre: Ce que tes objets cachent sous leur design
+    slides:
+    - titre: La [poignée] de la brique de lait
+      texte: À mon avis, la poignée de la brique de lait n'est pas là pour le style. Elle semble pensée pour que
+        tu la tiennes d'une main, même pleine. *Ergonomie* avant tout.
+    - titre: Le *trou* de la fourchette
+      texte: 'Une idée qui a peut-être mis du temps à s''imposer : les dents de la fourchette ont remplacé des pointes
+        plus anciennes. On pique plus facilement, et on salit moins ses doigts.'
+    - titre: Pourquoi les *ciseaux* ont deux lames
+      texte: Deux lames qui se croisent coupent net, alors qu'une lame seule a tendance à glisser. C'est le principe
+        du cisaillement, qu'on retrouve dans de nombreux outils. Ton cutter fonctionne sur une logique voisine.
+    - titre: La *forme* du rouleau
+      texte: 'Le rouleau à pâtisserie et la roue reposent sur la même logique : un cylindre roule sans effort. Ici,
+        le design suit surtout la physique.'
+    - titre: Les *trous* de l'écumoire
+      texte: Certaines passoires et écumoires ont des trous calibrés, pensés pour laisser passer le liquide et retenir
+        les aliments. Selon moi, la forme sert clairement la fonction.
+    - titre: Ta [poignée] de porte, un choix
+      texte: La poignée de porte horizontale se manipule facilement avec le coude ou la main, même chargé. Sa forme
+        semble répondre à un usage concret, pas seulement à l'esthétique.
+    question_fin: Quel objet de ta cuisine a une forme qui te paraît *absurde* ?
+  sujet: Pourquoi les objets du quotidien ont cette forme
+  legende: 'Ton couteau n''a peut-être jamais eu cette forme 🔪
+
+
+    Derrière chaque objet du quotidien, il y a souvent une raison : ergonomie, physique, usage. On a sélectionné
+    six exemples qui surprennent. Swipe pour voir ce que ton cerveau n''avait jamais remarqué.
+
+
+    Le dernier exemple change ta façon de tenir une porte 👀
+
+
+    Quel objet de ta maison tu n''avais jamais questionné ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces anecdotes au prochain repas de famille.
+
+
+    📤 Partage-le à un ami, il va découvrir pourquoi sa fourchette a des dents.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #anecdotes #saviezvous #histoire'
+  medias:
+  - medias/2026-11-30/2026-12-06_1700_carro/01.jpg
+  - medias/2026-11-30/2026-12-06_1700_carro/02.jpg
+  - medias/2026-11-30/2026-12-06_1700_carro/03.jpg
+  - medias/2026-11-30/2026-12-06_1700_carro/04.jpg
+  - medias/2026-11-30/2026-12-06_1700_carro/05.jpg
+  - medias/2026-11-30/2026-12-06_1700_carro/06.jpg
+  - medias/2026-11-30/2026-12-06_1700_carro/07.jpg
+  - medias/2026-11-30/2026-12-06_1700_carro/08.jpg
+  couverture: medias/2026-11-30/2026-12-06_1700_carro/01.jpg
+- id: 2026-12-06_2000_carro
+  jour: dimanche
+  date: '2026-12-06'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Ces choses qu'on trouvait normales il y a 20-30 ans (format qui marche chez Opulancia, exemples neufs)
+  contenu:
+    titre_couverture: Ces choses qu'on trouvait [normales] il y a *20 ans* seulement
+    sous_titre: Tu te souviens ? Swipe et vérifie 👀
+    slides:
+    - titre: Le [répondeur] à cassette
+      texte: Tu rentrais, tu voyais le petit voyant clignoter et tu *rembobinais* pour écouter les messages. Un
+        message raté, c'était un petit drame.
+    - titre: Le *plan* d'appareil photo
+      texte: Pas d'écran pour vérifier. Tu avais une pellicule de 36 poses, et chaque déclenchement comptait. Le
+        développement prenait parfois plusieurs jours.
+    - titre: Le *Walkman* qui saute
+      texte: Un crayon glissé dans le mécanisme pour rembobiner une cassette, et ta compile de la semaine finissait
+        parfois en pelote de ruban magnétique.
+    - titre: Le *carnet* d'adresses papier
+      texte: Les numéros de téléphone s'écrivaient au stylo, souvent barrés et réécrits. Perdre ton carnet, c'était
+        perdre tes contacts d'un coup.
+    - titre: Le *ticket* de cinéma en carton
+      texte: Une place imprimée sur du papier épais, déchirée à l'entrée par un employé. Beaucoup la gardaient en
+        souvenir, et on se demande encore pourquoi on ne le faisait pas avec les tickets d'aujourd'hui.
+    - titre: Le *Minitel* qui chantait
+      texte: Connexion à grand bruit de modem, facture au compteur et messagerie rose. Une seule ligne téléphonique
+        pour toute la famille, et on se disputait la prise.
+    question_fin: Lequel t'a le plus *fait sourire* ou t'a rappelé ta *vraie* enfance ?
+  sujet: Choses normales il y a 20-30 ans, aujourd'hui disparues
+  legende: 'Tu te rappelles quand tout ça était normal ? 📼
+
+
+    Répondeur, appareil photo à pellicule, cassette qui se bloque : on vivait avec des objets lents et capricieux,
+    et personne ne trouvait ça bizarre. Swipe pour replonger dans les années 90-2000.
+
+
+    Les dernières slides vont te faire dire « attends, ça c''était normal ? » 👀
+
+
+    Quel objet d''avant tu regrettes le plus ? 💬
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu veux les raconter à tes enfants.
+
+
+    📤 Partage-le à un ami, qui a grandi avec un répondeur et une cassette dans son sac.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #culturegenerale #souvenirs #annees2000'
+  medias:
+  - medias/2026-11-30/2026-12-06_2000_carro/01.jpg
+  - medias/2026-11-30/2026-12-06_2000_carro/02.jpg
+  - medias/2026-11-30/2026-12-06_2000_carro/03.jpg
+  - medias/2026-11-30/2026-12-06_2000_carro/04.jpg
+  - medias/2026-11-30/2026-12-06_2000_carro/05.jpg
+  - medias/2026-11-30/2026-12-06_2000_carro/06.jpg
+  - medias/2026-11-30/2026-12-06_2000_carro/07.jpg
+  - medias/2026-11-30/2026-12-06_2000_carro/08.jpg
+  couverture: medias/2026-11-30/2026-12-06_2000_carro/01.jpg
+- id: 2026-12-06_2100_video
+  jour: dimanche
+  date: '2026-12-06'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Insectes géants à taille humaine dans le quotidien'
+  accroche: 'Insectes géants : le [parking] des *fourmis* te fera douter'
+  legende: 'Imagine garer ta voiture à côté d''une fourmi de la taille d''un bus 🐜
+
+
+    Tu te garerais à côté d''une fourmi géante, toi, ou tu tournes directement au premier étage ? 👀
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #culturegenerale #curiosites #insectes #fourmis #iaart'
+  medias:
+  - medias/2026-11-30/2026-12-06_2100_video/reel.mp4
+  couverture: medias/2026-11-30/2026-12-06_2100_video/couverture.jpg
+  source: 2026-12-06_1100_carro
