@@ -1,0 +1,385 @@
+# PLANNING DE LA SEMAINE — à vérifier avant publication
+# Pour chaque post, change la ligne 'statut' :
+#   a_valider -> pas encore vérifié (NE SERA PAS publié si validation_requise: true)
+#   ok        -> validé, sera publié automatiquement à l'heure prévue
+#   refuse    -> ne sera jamais publié
+# Raccourci : mets 'tout_valider: true' pour valider d'un coup tous les posts 'a_valider'.
+# Tu peux aussi modifier 'legende' ou 'heure' directement ici.
+
+semaine: '2026-12-07'
+phase: normal
+tout_valider: false
+genere_le: 2026-11-30T09:58
+posts:
+- id: 2026-12-07_0800_carro
+  jour: lundi
+  date: '2026-12-07'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les petites choses que ton cerveau fait pour te protéger sans te prévenir
+  contenu:
+    titre_couverture: Ton [cerveau] te protège en *secret*, et ça peut te jouer des tours
+    sous_titre: Les petites ruses invisibles de ta tête, expliquées simplement
+    slides:
+    - titre: LE [flou] DU MATIN
+      texte: Tu lis un message flou et tu paniques ? Ton cerveau *remplit les trous* avec le pire scénario, sans
+        attendre de tout comprendre.
+    - titre: LE [réflexe] DU SEUIL
+      texte: Tu entres dans une pièce et tu oublies pourquoi ? Ton cerveau *efface les détails inutiles* au moment
+        de changer de pièce. Les chercheurs appellent ça l'effet de porte.
+    - titre: LE *filtre* DE LA PEUR
+      texte: Dans le noir, chaque ombre peut sembler une menace. Selon une idée assez répandue, ton cerveau *amplifie
+        les signaux* pour te rendre prudent, quitte à exagérer un peu.
+    - titre: LE [copier-coller] MENTAL
+      texte: Tu répètes la même erreur sans t'en rendre compte ? Ton cerveau *préfère l'habitude* à l'effort, sans
+        doute parce que réfléchir coûte de l'énergie.
+    - titre: LE *zapping* DE L'ATTENTION
+      texte: Ton esprit décroche au milieu d'une phrase ? Il *met en veille* les infos jugées inutiles pour garder
+        de l'énergie pour l'essentiel.
+    - titre: LE conseil [concret] À TESTER
+      texte: 'Avant de paniquer, pose-toi une question simple : *est-ce un fait ou un scénario* ? Ce petit réflexe
+        peut te désamorcer en trente secondes.'
+    question_fin: Lequel t'a le plus *surpris* en te reconnaissant ?
+  sujet: Mécanismes secrets que ton cerveau active pour te protéger
+  legende: 'Ton cerveau agit sans te demander ton avis 🧠
+
+
+    Il remplit les trous, oublie les détails inutiles et évite l''effort quand il peut. Six petites ruses surprenantes,
+    avec un conseil simple pour reprendre la main.
+
+
+    La dernière slide contient un test d''une minute que tu peux faire tout de suite 👀
+
+
+    Tu t''es reconnu dans lequel ? Dis-le en commentaire 💬
+
+
+    💾 Enregistre ce carrousel pour relire le conseil quand tu paniques pour rien.
+
+
+    📤 Partage-le à un ami, qui se croit toujours plus rationnel que son cerveau 😏.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #psychologie #cerveau #biais #culturegenerale #curiosites'
+  medias:
+  - medias/2026-12-07/2026-12-07_0800_carro/01.jpg
+  - medias/2026-12-07/2026-12-07_0800_carro/02.jpg
+  - medias/2026-12-07/2026-12-07_0800_carro/03.jpg
+  - medias/2026-12-07/2026-12-07_0800_carro/04.jpg
+  - medias/2026-12-07/2026-12-07_0800_carro/05.jpg
+  - medias/2026-12-07/2026-12-07_0800_carro/06.jpg
+  - medias/2026-12-07/2026-12-07_0800_carro/07.jpg
+  - medias/2026-12-07/2026-12-07_0800_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-07_0800_carro/01.jpg
+- id: 2026-12-07_1100_carro
+  jour: lundi
+  date: '2026-12-07'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des objets d'autrefois réinventés en version futuriste absurde
+  contenu:
+    titre_couverture: '[FUTUR] DE TES *GRAND-PARENTS* : ÉPOQUE ABSURDE'
+    sous_titre: Et si la machine à laver redevenait un monstre de l'an 3000 ?
+    slides:
+    - titre: LE *TÉLÉPHONE* À CADRAN
+      texte: Et si le cadran devenait un *clavier holographique* ? Tu tournes le disque, et une tour de verre s'allume
+        dans ta main.
+    - titre: LA *CAFETIÈRE* ORBITALE
+      texte: Et si ta vieille cafetière à filtre devenait une station qui tourne autour d'un grain de café ? Le
+        café se boirait en apesanteur, *forcément*.
+    - titre: LE *PAPIER* PEINT VIVANT
+      texte: Et si le papier peint à fleurs des années 70 respirait et changeait de couleur selon ton humeur ? Pratique
+        pour cacher les taches, un peu flippant aussi.
+    - titre: LE *TOURNE-DISQUE* DU FUTUR
+      texte: Et si le tourne-disque se transformait en *sphère de lévitation* qui fait tourner des planètes miniatures
+        ? La musique sortirait de l'air, sans aiguille ni vinyle.
+    - titre: LA *MACHINE* À ÉCRIRE VOLANTE
+      texte: Et si les touches de la vieille machine à écrire devenaient des drones qui tapent tout seuls ? Ton
+        roman prendrait son envol avant même d'être fini.
+    - titre: LE *SABLIER* ÉLECTRIQUE
+      texte: Et si le sablier se transformait en horloge à grains de lumière qui remonte le temps d'une seconde
+        ? Pas de quoi revenir en arrière, juste de quoi *tricher* un peu.
+    question_fin: Lequel de ces objets te paraît le plus *absurde* ?
+  sujet: Objets d'autrefois réinventés en version futuriste absurde
+  legende: 'Ta grand-mère reconnaîtrait-elle son grille-pain en 3000 ? 🤖
+
+
+    On a repris six objets d''autrefois et on les a propulsés dans un futur un peu fou. Du cadran qui devient clavier
+    holographique au papier peint qui respire, chaque slide te fait sourire ou grimacer.
+
+
+    Le dernier objet est celui qui remonte le temps… juste un peu 👀
+
+
+    Quel objet d''hier voudrais-tu voir version spatiale ? 🚀
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces idées quand tu refais ta déco ou que tu t''ennuies 📌.
+
+
+    📤 Partage-le à un ami, pour qu''il rigole ou qu''il te dise que tu as trop d''imagination 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #absurde #futurisme #nostalgie'
+  medias:
+  - medias/2026-12-07/2026-12-07_1100_carro/01.jpg
+  - medias/2026-12-07/2026-12-07_1100_carro/02.jpg
+  - medias/2026-12-07/2026-12-07_1100_carro/03.jpg
+  - medias/2026-12-07/2026-12-07_1100_carro/04.jpg
+  - medias/2026-12-07/2026-12-07_1100_carro/05.jpg
+  - medias/2026-12-07/2026-12-07_1100_carro/06.jpg
+  - medias/2026-12-07/2026-12-07_1100_carro/07.jpg
+  - medias/2026-12-07/2026-12-07_1100_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-07_1100_carro/01.jpg
+- id: 2026-12-07_1300_devin
+  jour: lundi
+  date: '2026-12-07'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 7 + 3 × 6 − 10 = ?'
+  reponse: '15 (piège : 50)'
+  legende: 'La réponse n''est pas 50 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-07/2026-12-07_1300_devin/reel.mp4
+  couverture: medias/2026-12-07/2026-12-07_1300_devin/couverture.jpg
+- id: 2026-12-07_1400_carro
+  jour: lundi
+  date: '2026-12-07'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : la politesse et les salutations'
+  contenu:
+    titre_couverture: 'Le duel [France] vs *Suisse* : la bise a-t-elle un *rival* ?'
+    sous_titre: Qui salue le mieux, sans se tromper de geste ?
+    slides:
+    - titre: '[Bise] ou poignée ?'
+      texte: En France, on enchaîne les *bises* sans trop réfléchir, parfois deux, parfois trois, et personne ne
+        compte vraiment. En Suisse, la *poignée de main* semble souvent le réflexe au premier contact, à ce qu'on
+        raconte. Et si c'était une question de tempérament plutôt que de pays ?
+    - titre: Le *bonjour* obligatoire
+      texte: Dans beaucoup de commerces, on dit *bonjour* en entrant et *merci* en sortant, et ce petit rituel passe
+        pour une formalité. Certains le trouvent très respecté, d'autres le trouvent juste automatique. À toi de
+        trancher.
+    - titre: Le *silence* qui salue
+      texte: Dans un ascenseur ou une salle d'attente, on se dit parfois *bonjour* à voix basse, ou on ne dit rien
+        du tout. Chacun a sa règle invisible, et c'est là que le duel devient drôle.
+    - titre: Le *tutoiement* en question
+      texte: En France, on hésite souvent entre *tu* et *vous* au bureau, et on rigole de la gêne. En Suisse romande,
+        le *vous* a parfois la cote dans les échanges formels, surtout avec des aînés. Une impression à vérifier
+        avec des gens sur place, pas une règle écrite.
+    - titre: Qui dit *merci* en premier ?
+      texte: 'Le duel final : un petit *merci* lancé avant la fin de l''échange, ou gardé pour la sortie ? Selon
+        nous, c''est surtout une question de rythme et de pudeur.'
+    question_fin: Lequel de ces gestes te met le plus *mal à l'aise* ?
+  sujet: 'Le duel France vs Suisse : la politesse et les salutations'
+  legende: 'Bise contre poignée de main : qui gagne le duel ? 🤝
+
+
+    On compare des gestes que tout le monde fait sans y penser : la bise, le bonjour, le vouvoiement. Entre la France
+    et la Suisse, les petites règles changent peut-être plus qu''on ne croit, et chacun a son avis.
+
+
+    La dernière slide pose une question de rythme qui divise tout le monde 👀
+
+
+    Tu fais la bise ou la poignée de main, toi ? 😄
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu hésites à l''entrée d''une boulangerie 🥖.
+
+
+    📤 Partage-le à un ami, à celui qui fait toujours deux bises alors qu''il fallait une seule 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #suisse #politesse'
+  medias:
+  - medias/2026-12-07/2026-12-07_1400_carro/01.jpg
+  - medias/2026-12-07/2026-12-07_1400_carro/02.jpg
+  - medias/2026-12-07/2026-12-07_1400_carro/03.jpg
+  - medias/2026-12-07/2026-12-07_1400_carro/04.jpg
+  - medias/2026-12-07/2026-12-07_1400_carro/05.jpg
+  - medias/2026-12-07/2026-12-07_1400_carro/06.jpg
+  - medias/2026-12-07/2026-12-07_1400_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-07_1400_carro/01.jpg
+- id: 2026-12-07_1700_carro
+  jour: lundi
+  date: '2026-12-07'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les objets de ta chambre d'ado que tu as forcément eus (sans marques)
+  contenu:
+    titre_couverture: Ta [chambre d'ado] était un *musée* secret
+    sous_titre: Ces objets que tu as forcément eus entre 1985 et 2005
+    slides:
+    - titre: Le [baladeur] et ses piles
+      texte: Tu le trimbalais partout, et tu *surveillais* le compartiment à piles comme le lait sur le feu. Le
+        moindre grésillement et c'était la panique.
+    - titre: Le *tapis* de souris qui sentait
+      texte: Boule de caoutchouc, câble tordu, et une souris à balle qu'il fallait nettoyer avec les doigts. Le
+        bureau de l'ado, version poussière et enthousiasme.
+    - titre: La [tirelire] en forme de cochon
+      texte: Chaque pièce qui tombait faisait un bruit de victoire. Quand elle était pleine, on ouvrait avec un
+        tournevis, *pas* avec une clé.
+    - titre: Le *jouet électronique* à nourrir
+      texte: Un œuf de plastique accroché au sac à dos, et des bips à n'importe quelle heure. Oublier de le nourrir,
+        c'était une petite tragédie.
+    - titre: Le [cahier] couvert de *plastique*
+      texte: Plastique transparent, couverture dessinée, et des heures à décorer les bords. Ton cahier de maths
+        était une œuvre d'art, même si tu n'écoutais pas le cours.
+    question_fin: Lequel t'a fait le plus *replonger* dans ton ado ?
+  sujet: Objets de chambre d'ado que tous les 85-05 ont eus
+  legende: 'Ta chambre d''ado, version musée ! 📼
+
+
+    Piles, tapis de souris, tirelire, jouet électronique, protège-cahier : ces objets, tu les as sans doute eus.
+    Swipe pour retrouver ton bureau d''avant.
+
+
+    Le dernier objet va te faire rire, et tu vas sûrement en parler à ta mère 👀
+
+
+    Tu en avais combien dans ta chambre ? 😏
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu veux replonger dans ton ado.
+
+
+    📤 Partage-le à un ami, ce pote qui avait exactement le même bureau que toi à l''époque.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #annees2000 #culturegenerale #souvenirs'
+  medias:
+  - medias/2026-12-07/2026-12-07_1700_carro/01.jpg
+  - medias/2026-12-07/2026-12-07_1700_carro/02.jpg
+  - medias/2026-12-07/2026-12-07_1700_carro/03.jpg
+  - medias/2026-12-07/2026-12-07_1700_carro/04.jpg
+  - medias/2026-12-07/2026-12-07_1700_carro/05.jpg
+  - medias/2026-12-07/2026-12-07_1700_carro/06.jpg
+  - medias/2026-12-07/2026-12-07_1700_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-07_1700_carro/01.jpg
+- id: 2026-12-07_2000_carro
+  jour: lundi
+  date: '2026-12-07'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Pourquoi les objets du quotidien ont cette forme (vraies raisons)
+  contenu:
+    titre_couverture: Pourquoi ta [cuillère] a *cette forme* ?
+    sous_titre: Les raisons derrière les objets que tu utilises sans y penser
+    slides:
+    - titre: LA [BOUTEILLE] ET SON GOULOT
+      texte: Et si le goulot étroit servait surtout à *ralentir* le liquide ? À mon avis, c'est une forme pensée
+        pour la main, bien plus que pour la beauté.
+    - titre: LE *CLAVIER* EN DÉSORDRE
+      texte: 'Pourquoi les lettres ne sont-elles pas dans l''ordre alphabétique ? Une hypothèse souvent avancée
+        : sur les anciennes machines, les touches voisines se bloquaient si on tapait trop vite. On aurait donc
+        *éloigné* les lettres fréquentes.'
+    - titre: LA [CUILLÈRE] TROP PROFONDE
+      texte: Certaines cuillères à soupe sont *creusées* pour retenir le liquide sans trop renverser. Franchement,
+        je trouve ça plutôt malin pour manger sans tacher la table.
+    - titre: LE *TROU* DES CISEAUX
+      texte: 'Et si la taille des anneaux des ciseaux n''était pas un hasard ? L''idée qui circule : bien calibrés,
+        ils limiteraient la fatigue de la main et aideraient à une coupe nette.'
+    - titre: LE *GRAND* SECRET DU QUOTIDIEN
+      texte: 'Poignées rondes, manches courbés, formes qui guident la main : beaucoup d''objets sont pensés autour
+        du corps humain. Ton quotidien est un *mode d''emploi* silencieux.'
+    question_fin: Quel objet de ta maison a une forme *bizarre* que tu n'avais jamais remarquée ?
+  sujet: Pourquoi les objets du quotidien ont cette forme, vraies raisons
+  legende: 'Tu n''as jamais vraiment regardé ta cuillère 🥄
+
+
+    Une bouteille, une machine à écrire, des ciseaux : chaque forme cache peut-être une raison précise. Certaines
+    explications sont logiques, d''autres sont de simples hypothèses. Swipe pour voir ce que ton quotidien essaie
+    de te dire.
+
+
+    La dernière slide change ta façon de voir les poignées de porte 👀
+
+
+    Lequel de ces objets t''a le plus surpris ? 🤔
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu tiens un objet dans ta main.
+
+
+    📤 Partage-le à un ami, celui qui regarde toujours sa cuillère sans comprendre pourquoi 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #anecdotes #saviezvous #objetsdquotidien'
+  medias:
+  - medias/2026-12-07/2026-12-07_2000_carro/01.jpg
+  - medias/2026-12-07/2026-12-07_2000_carro/02.jpg
+  - medias/2026-12-07/2026-12-07_2000_carro/03.jpg
+  - medias/2026-12-07/2026-12-07_2000_carro/04.jpg
+  - medias/2026-12-07/2026-12-07_2000_carro/05.jpg
+  - medias/2026-12-07/2026-12-07_2000_carro/06.jpg
+  - medias/2026-12-07/2026-12-07_2000_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-07_2000_carro/01.jpg
+- id: 2026-12-07_2100_video
+  jour: lundi
+  date: '2026-12-07'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Objets d''autrefois réinventés en version futuriste absurde'
+  accroche: Ces objets d'autrefois ont trouvé un *[FUTUR]* absurde
+  legende: 'Le téléphone à cadran a pris des jambes, et ce n''est que le début 📞✨
+
+
+    Quel objet d''autrefois tu verrais bien en version futuriste ? Dis-le en commentaire 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #futurisme #objetsvintage #reelsfrance'
+  medias:
+  - medias/2026-12-07/2026-12-07_2100_video/reel.mp4
+  couverture: medias/2026-12-07/2026-12-07_2100_video/couverture.jpg
+  source: 2026-12-07_1100_carro
