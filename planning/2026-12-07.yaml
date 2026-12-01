@@ -9,7 +9,7 @@
 semaine: '2026-12-07'
 phase: normal
 tout_valider: false
-genere_le: 2026-11-30T09:58
+genere_le: 2026-12-01T17:24
 posts:
 - id: 2026-12-07_0800_carro
   jour: lundi
@@ -383,3 +383,378 @@ posts:
   - medias/2026-12-07/2026-12-07_2100_video/reel.mp4
   couverture: medias/2026-12-07/2026-12-07_2100_video/couverture.jpg
   source: 2026-12-07_1100_carro
+- id: 2026-12-08_0800_carro
+  jour: mardi
+  date: '2026-12-08'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Ce qui se passerait si une seule règle de la nature changeait (plus de nuit, pluie vers le haut, mer
+    solide)
+  contenu:
+    titre_couverture: Et si [la gravité] décidait de prendre des vacances ?
+    sous_titre: Une seule règle change, et tout le reste suit
+    slides:
+    - titre: LA PLUIE *remonte* au ciel
+      texte: Imagine des gouttes qui partent du sol vers les nuages. Les flaques deviendraient des fontaines inversées,
+        et ton parapluie servirait… de parachute raté.
+    - titre: La mer [devient] solide
+      texte: 'Plus de vagues : l''océan gèlerait en une dalle immense. Les plages deviendraient des parkings à bateaux
+        coincés, et les poissons… des fossiles en sursis.'
+    - titre: Le sel *ne fond* plus
+      texte: Imagine que le sel se dissolve dans l'eau mais qu'il refuse de le faire. Les pâtes seraient fades,
+        et la mer resterait stable, presque figée dans sa mine.
+    - titre: Les ombres *voyagent* seules
+      texte: Et si les ombres se détachaient des objets pour se promener ? Ton chat aurait une ombre qui fait la
+        sieste pendant que lui cherche à manger.
+    - titre: Les arbres [mangent] la lumière
+      texte: Si les plantes absorbaient le son au lieu de la lumière, la forêt deviendrait un silence total. Les
+        oiseaux chanteraient dans le vide, et personne ne l'entendrait.
+    - titre: Les escaliers *ne montent* plus
+      texte: Imagine que la marche ne fonctionne qu'en descente. Monter un étage deviendrait un exploit olympique,
+        et les ascenseurs gagneraient le titre de roi de la ville.
+    question_fin: Lequel de ces scénarios te mettrait le plus *mal à l'aise* ?
+  sujet: 'Une seule règle de la nature qui change : 6 scénarios absurdes'
+  legende: 'Et si une seule règle de la nature changeait ? 🌍
+
+
+    La pluie qui remonte, la mer qui devient solide, les ombres qui se baladent sans toi… Un seul changement suffit
+    pour tout dérégler. Swipe pour voir les six scénarios les plus absurdes.
+
+
+    Le dernier scénario concerne ta vie quotidienne plus que tu ne crois 👀
+
+
+    Tu choisirais quelle règle à changer en premier ? 🤔
+
+
+    💾 Enregistre ce carrousel pour relire ces scénarios quand tu t''ennuies un dimanche 📌.
+
+
+    📤 Partage-le à un ami, ce sera le meilleur sujet de discussion de votre prochain repas 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #fungeek #saviezvous #absurde'
+  medias:
+  - medias/2026-12-07/2026-12-08_0800_carro/01.jpg
+  - medias/2026-12-07/2026-12-08_0800_carro/02.jpg
+  - medias/2026-12-07/2026-12-08_0800_carro/03.jpg
+  - medias/2026-12-07/2026-12-08_0800_carro/04.jpg
+  - medias/2026-12-07/2026-12-08_0800_carro/05.jpg
+  - medias/2026-12-07/2026-12-08_0800_carro/06.jpg
+  - medias/2026-12-07/2026-12-08_0800_carro/07.jpg
+  - medias/2026-12-07/2026-12-08_0800_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-08_0800_carro/01.jpg
+- id: 2026-12-08_1100_carro
+  jour: mardi
+  date: '2026-12-08'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: 'Les vacances chez les grands-parents : ce qu''on y faisait'
+  contenu:
+    titre_couverture: Chez [Mamie], on ne s'ennuyait *jamais* vraiment
+    sous_titre: Les vacances chez les grands-parents, version 85-05
+    slides:
+    - titre: Le *téléphone* à fil
+      texte: Chez mamie, le téléphone fixe était collé au mur du couloir. Le cordon tordu faisait partie du décor,
+        et tout le monde savait qui décrochait.
+    - titre: Le *jardin* et les haricots
+      texte: On s'asseyait sous un arbre avec un saladier sur les genoux. Écosser des petits pois, c'était la corvée
+        qui faisait discuter les enfants et les grands.
+    - titre: La *télé* à heure fixe
+      texte: 'Pas de replay ni de streaming : il fallait être devant l''écran à l''heure du dessin animé. Chez les
+        grands-parents, le poste à tubes et ses gros boutons faisaient le spectacle.'
+    - titre: Le *goûter* du bon vieux temps
+      texte: Une tartine de pain frais, un carré de chocolat et un verre de sirop bien dilué. Rien de diététique,
+        tout de saveur, et personne ne comptait les calories.
+    - titre: Le *grenier* plein de trésors
+      texte: Sous les toits, des malles pleines de vieux magazines, de jouets en bois et de cartes postales. Des
+        heures de fouille pour un seul objet bizarre.
+    question_fin: Lequel te rappelle le plus *ton enfance* ?
+  sujet: 'Vacances chez les grands-parents : ce qu''on y faisait, 1985-2005'
+  legende: 'Les vacances chez mamie, c''était un autre monde 📞
+
+
+    Pas de Wi-Fi, un téléphone accroché au mur et des haricots à écosser. Swipe pour retrouver ce qu''on faisait
+    sans y penser.
+
+
+    La dernière slide est celle qui rend tout le monde nostalgique 👀
+
+
+    Quel souvenir de chez tes grands-parents te revient en premier ? 💬
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces étés sans écran.
+
+
+    📤 Partage-le à un ami, qui a grandi sans smartphone chez ses grands-parents 👵.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #souvenirsdenfance #grandsparents #culturegenerale'
+  medias:
+  - medias/2026-12-07/2026-12-08_1100_carro/01.jpg
+  - medias/2026-12-07/2026-12-08_1100_carro/02.jpg
+  - medias/2026-12-07/2026-12-08_1100_carro/03.jpg
+  - medias/2026-12-07/2026-12-08_1100_carro/04.jpg
+  - medias/2026-12-07/2026-12-08_1100_carro/05.jpg
+  - medias/2026-12-07/2026-12-08_1100_carro/06.jpg
+  - medias/2026-12-07/2026-12-08_1100_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-08_1100_carro/01.jpg
+- id: 2026-12-08_1300_devin
+  jour: mardi
+  date: '2026-12-08'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 8 + 8 × 8 − 8 = ?'
+  reponse: '64 (piège : 120)'
+  legende: 'La réponse n''est pas 120 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-07/2026-12-08_1300_devin/reel.mp4
+  couverture: medias/2026-12-07/2026-12-08_1300_devin/couverture.jpg
+- id: 2026-12-08_1400_carro
+  jour: mardi
+  date: '2026-12-08'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: L'origine d'expressions françaises que tu dis tous les jours
+  contenu:
+    titre_couverture: Tu dis ça tous les jours, mais tu sais d'où ça vient ?
+    sous_titre: Les *expressions* que tu répètes sans réfléchir
+    slides:
+    - titre: '[Poser] un *lapin*'
+      texte: 'Ça veut dire faire attendre quelqu''un sans venir. Une hypothèse circule : l''expression viendrait
+        d''un ancien usage où l''on laissait des lettres ou des rendez-vous sans suite. Personne ne sait vraiment,
+        et c''est ce qui rend l''histoire savoureuse.'
+    - titre: Avoir un *chat* dans la gorge
+      texte: Cette expression décrit une voix enrouée, une sensation qui gratte et qui gêne. D'où vient le chat
+        ? Personne ne le sait avec certitude, et c'est justement ce mystère qui rend l'expression si drôle à employer.
+    - titre: Mettre les *pieds dans le plat*
+      texte: Dire quelque chose de gênant au mauvais moment. On peut imaginer que le plat renvoie à un repas où
+        l'on pose un sujet maladroit sur la table, mais c'est une lecture, pas une certitude. Elle est utilisée
+        depuis longtemps.
+    - titre: Un *poisson* d'avril
+      texte: Le 1er avril, on fait marcher quelqu'un avec une fausse nouvelle. Une explication souvent avancée la
+        relie au passage au calendrier, mais plusieurs théories coexistent. À toi de trancher, si tu l'oses.
+    - titre: Ça coûte les *yeux de la tête*
+      texte: Un prix exorbitant, à faire grimacer. L'expression est ancienne, mais son origine précise reste floue.
+        Ce qui est sûr, c'est qu'elle sert encore à décrire les factures qui piquent.
+    - titre: Tomber dans les *pommes*
+      texte: S'évanouir, tout simplement. Certains relient le mot pomme à une ancienne idée de « tête », d'autres
+        à la chute d'un fruit, mais l'étymologie n'est pas figée. À toi de choisir ta théorie préférée.
+    question_fin: Laquelle de ces expressions tu *utilises* sans jamais y avoir réfléchi ?
+  sujet: Origine d'expressions françaises qu'on dit tous les jours
+  legende: 'Tu dis ça tous les jours sans savoir d''où ça vient 🤔
+
+
+    On passe en revue six expressions françaises du quotidien, avec ce qui est établi et ce qui reste une hypothèse.
+    Certaines sont plus floues qu''on ne le pense.
+
+
+    La dernière expression est celle que tout le monde répète, même sans le savoir 👀
+
+
+    Tu connais une expression dont tu as toujours douté de l''origine ? 💬
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu la sors en soirée pour briller.
+
+
+    📤 Partage-le à un ami, à celui qui parle sans jamais se demander pourquoi.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #expressionsfrancaises #curiosites #languefrancaise #anecdotes'
+  medias:
+  - medias/2026-12-07/2026-12-08_1400_carro/01.jpg
+  - medias/2026-12-07/2026-12-08_1400_carro/02.jpg
+  - medias/2026-12-07/2026-12-08_1400_carro/03.jpg
+  - medias/2026-12-07/2026-12-08_1400_carro/04.jpg
+  - medias/2026-12-07/2026-12-08_1400_carro/05.jpg
+  - medias/2026-12-07/2026-12-08_1400_carro/06.jpg
+  - medias/2026-12-07/2026-12-08_1400_carro/07.jpg
+  - medias/2026-12-07/2026-12-08_1400_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-08_1400_carro/01.jpg
+- id: 2026-12-08_1700_carro
+  jour: mardi
+  date: '2026-12-08'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des maisons construites dans des endroits impossibles
+  contenu:
+    titre_couverture: Des [MAISONS] *impossibles* qui défient la gravité et le bon sens
+    sous_titre: Tu habiterais là, toi ?
+    slides:
+    - titre: Une maison *sur* un pilier
+      texte: Imagine un salon avec vue sur la mer, mais perché sur une aiguille de roche. Certains rêvent de vivre
+        ainsi, et la vue, elle, donne le vertige.
+    - titre: Un toit *sous* l'eau
+      texte: Et si ta chambre était au fond d'un lac ? Vivre sous l'eau relève aujourd'hui surtout de l'idée folle,
+        mais certains imaginent déjà des habitats submersibles. Et toi, tu y dormirais ?
+    - titre: Une cabane dans les *arbres*
+      texte: Entre les branches, sans toucher le sol. Une vie perchée qui fait rêver les amoureux du calme, à condition
+        d'aimer le balancement.
+    - titre: Une maison *dans* un volcan
+      texte: 'Imaginons un refuge creusé dans une paroi chaude : absurde, mais l''idée fascine. Le danger, lui,
+        reste bien réel, alors on n''y va pas en pantoufles.'
+    - titre: Un logis sur *la glace*
+      texte: Des cabanes de pêche posées sur les lacs gelés existent bel et bien. Une maison sur la glace, qu'on
+        déplacerait au gré du vent, ressemble à une liberté version frigo géant.
+    - titre: Une maison *au milieu* de l'autoroute
+      texte: 'Imagine un salon coincé entre deux voies de circulation, avec les phares pour lampes. L''idée est
+        absurde, mais elle pose une vraie question : où s''arrête l''habitat ?'
+    question_fin: Laquelle tu *habiterais* sans hésiter, et laquelle te ferait *fuir* ?
+  sujet: Maisons construites dans des endroits impossibles, angle surprenant
+  legende: 'Ta maison rêvée est peut-être au bord d''un vide 🏠
+
+
+    Des maisons perchées sur des aiguilles de roche, cachées sous l''eau ou posées sur un lac gelé. On t''en montre
+    six, et certaines sont plus réalistes qu''on ne le croit. Lesquelles te font rêver, lesquelles te font flipper
+    ?
+
+
+    La dernière slide pose une question que personne ne se pose en déménageant 👀
+
+
+    Tu choisis quelle maison impossible, dis-le-moi en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour tu la retrouves quand tu rêves de déménager.
+
+
+    📤 Partage-le à un ami, celui qui rêve de vivre sur un rocher.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #insolite #architecture #saviezvous'
+  medias:
+  - medias/2026-12-07/2026-12-08_1700_carro/01.jpg
+  - medias/2026-12-07/2026-12-08_1700_carro/02.jpg
+  - medias/2026-12-07/2026-12-08_1700_carro/03.jpg
+  - medias/2026-12-07/2026-12-08_1700_carro/04.jpg
+  - medias/2026-12-07/2026-12-08_1700_carro/05.jpg
+  - medias/2026-12-07/2026-12-08_1700_carro/06.jpg
+  - medias/2026-12-07/2026-12-08_1700_carro/07.jpg
+  - medias/2026-12-07/2026-12-08_1700_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-08_1700_carro/01.jpg
+- id: 2026-12-08_2000_carro
+  jour: mardi
+  date: '2026-12-08'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Lieux de France aux histoires étonnantes
+  contenu:
+    titre_couverture: Les lieux de France qui cachent des [histoires] *folles*
+    sous_titre: Swipe, tu vas pas y croire
+    slides:
+    - titre: Une ville sous la mer
+      texte: Sur la côte bretonne, la légende de la ville d'*Ys* fascine depuis des siècles. Certains y voient une
+        ville engloutie, mais c'est d'abord une histoire racontée, pas un fait prouvé.
+    - titre: Le village qui dort sous un lac
+      texte: Dans l'Est de la France, certains villages ont été submergés par des lacs de barrage. Quand l'eau baisse,
+        les clochers réapparaissent parfois, comme des *souvenirs* qui remontent.
+    - titre: Des maisons taillées dans la roche
+      texte: 'En Dordogne et dans le Sud, des habitations ont été creusées directement dans la falaise. Le calcaire
+        se taille facilement, puis il durcit à l''air : une vraie *architecture* de la pierre.'
+    - titre: Une ville qui penche
+      texte: À Pise on pense à l'Italie, mais la France a aussi ses clochers tordus. Certains tiennent debout grâce
+        à des sols *instables* qui, selon les spécialistes, bougent doucement depuis des siècles.
+    - titre: Le désert au milieu de la forêt
+      texte: Dans les Landes, les dunes de sable avancent lentement et ont enseveli des forêts entières. Un paysage
+        de *désert* en plein pays de pins, à deux pas de la côte.
+    question_fin: Lequel de ces lieux t'a le plus *surpris* ?
+  sujet: 'Lieux de France aux histoires étonnantes : villes englouties et bizarreries'
+  legende: 'La France cache des lieux plus étranges qu''on le croit 🇫🇷
+
+
+    Des clochers qui réapparaissent quand l''eau baisse, des maisons creusées dans la falaise, un désert qui grignote
+    la forêt. Swipe pour voir ce qui se cache derrière ces paysages.
+
+
+    Le dernier lieu est celui que peu de gens connaissent, et il est juste sous tes yeux 👀
+
+
+    Tu connaissais lequel de ces lieux ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces lieux le jour où tu voyages.
+
+
+    📤 Partage-le à un ami, qui adore les histoires bizarres de France.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #lieuxinsolites #saviezvous'
+  medias:
+  - medias/2026-12-07/2026-12-08_2000_carro/01.jpg
+  - medias/2026-12-07/2026-12-08_2000_carro/02.jpg
+  - medias/2026-12-07/2026-12-08_2000_carro/03.jpg
+  - medias/2026-12-07/2026-12-08_2000_carro/04.jpg
+  - medias/2026-12-07/2026-12-08_2000_carro/05.jpg
+  - medias/2026-12-07/2026-12-08_2000_carro/06.jpg
+  - medias/2026-12-07/2026-12-08_2000_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-08_2000_carro/01.jpg
+- id: 2026-12-08_2100_video
+  jour: mardi
+  date: '2026-12-08'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Une seule règle de la nature qui change : 6 scénarios absurdes'
+  accroche: Et si la [PLUIE] remontait au *ciel* ?
+  legende: 'Ta météo préférée vient de passer en mode inversé 🌧️⬆️
+
+
+    Si la pluie remontait au ciel, tu sortirais quand même sans parapluie ? ☔
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #insolite #science #reels'
+  medias:
+  - medias/2026-12-07/2026-12-08_2100_video/reel.mp4
+  couverture: medias/2026-12-07/2026-12-08_2100_video/couverture.jpg
+  source: 2026-12-08_0800_carro
