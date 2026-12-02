@@ -9,7 +9,7 @@
 semaine: '2026-12-07'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-01T17:24
+genere_le: 2026-12-02T22:48
 posts:
 - id: 2026-12-07_0800_carro
   jour: lundi
@@ -758,3 +758,360 @@ posts:
   - medias/2026-12-07/2026-12-08_2100_video/reel.mp4
   couverture: medias/2026-12-07/2026-12-08_2100_video/couverture.jpg
   source: 2026-12-08_0800_carro
+- id: 2026-12-09_0800_carro
+  jour: mercredi
+  date: '2026-12-09'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les métiers et commerces qui ont disparu de nos rues
+  contenu:
+    titre_couverture: Ces [métiers] qui ont *disparu* de nos rues
+    sous_titre: Tu les as croisés sans jamais les remarquer
+    slides:
+    - titre: Le [rémouleur] ambulant
+      texte: Il passait de village en village avec sa meule sur roue pour aiguiser couteaux et ciseaux. Aujourd'hui,
+        on jette et on rachète, *tout simplement*.
+    - titre: Le *marchand* de cartes postales
+      texte: Dans les kiosques, on choisissait une carte, on écrivait quelques mots au stylo, puis on attendait
+        des jours pour recevoir une réponse. Le *délai* faisait partie du plaisir.
+    - titre: La *cabine* téléphonique
+      texte: Une pièce de monnaie ou une carte à puce, et tu avais quelques minutes pour parler. Certains y donnaient
+        rendez-vous, faute de *portable*.
+    - titre: Le [vidéoclub] du quartier
+      texte: Tu choisissais une cassette dans des rayons en carton, puis tu revenais la rendre avant minuit. Le
+        retard se payait, et le débat sur le *meilleur film* durait des heures.
+    - titre: Le *porteur* de journaux
+      texte: Tôt le matin, il glissait le journal dans les boîtes aux lettres à vélo. Ce boulot a presque disparu,
+        mais il raconte bien *le rythme d'avant*.
+    question_fin: Lequel de ces métiers te manque le plus *secrètement* ?
+  sujet: Métiers et commerces disparus de nos rues, 1985-2005
+  legende: 'Tu as connu ces métiers sans savoir qu''ils allaient disparaître 🛠️
+
+
+    Rémouleur, cartes postales, cabines, vidéoclub, porteur de journaux : certains sont partis sans bruit. Swipe
+    pour retrouver les souvenirs de ta rue d''enfance.
+
+
+    Les deux dernières slides vont te rappeler un bruit que tu n''entends plus 👀
+
+
+    Quel commerce de ton enfance te manque ? 💬
+
+
+    💾 Enregistre ce carrousel pour te rappeler ta rue d''autrefois la prochaine fois que tu croises un vide-grenier.
+
+
+    📤 Partage-le à un ami, pour replonger ensemble dans les souvenirs de votre quartier.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #souvenirs #culturegenerale #histoiredefrance'
+  medias:
+  - medias/2026-12-07/2026-12-09_0800_carro/01.jpg
+  - medias/2026-12-07/2026-12-09_0800_carro/02.jpg
+  - medias/2026-12-07/2026-12-09_0800_carro/03.jpg
+  - medias/2026-12-07/2026-12-09_0800_carro/04.jpg
+  - medias/2026-12-07/2026-12-09_0800_carro/05.jpg
+  - medias/2026-12-07/2026-12-09_0800_carro/06.jpg
+  - medias/2026-12-07/2026-12-09_0800_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-09_0800_carro/01.jpg
+- id: 2026-12-09_1100_carro
+  jour: mercredi
+  date: '2026-12-09'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Petites habitudes qui changent une journée (avec explication simple)
+  contenu:
+    titre_couverture: 'Ta journée se joue sur [5 minutes] : les *petites habitudes* qui tout changent'
+    sous_titre: Psychologie au quotidien, avec un conseil à tester dès demain
+    slides:
+    - titre: Le [verre d'eau] avant le café
+      texte: Beaucoup de gens trouvent qu'un verre d'eau au réveil les aide à démarrer la journée. Ce geste minuscule
+        *peut donner un signal* de départ, sans effort. À tester et à juger toi-même.
+    - titre: Poser ses clés [toujours] au même endroit
+      texte: Quand un objet a une place fixe, ton cerveau n'a pas besoin de la chercher. Ce petit rituel *peut libérer
+        de l'attention* pour ce qui compte vraiment, selon nous.
+    - titre: La règle des [deux minutes]
+      texte: Une tâche qui prend moins de deux minutes se fait tout de suite, c'est l'idée. Attendre, c'est laisser
+        la liste grossir dans ta tête et *user ta concentration*.
+    - titre: Marcher [dix minutes] après le repas
+      texte: Une courte marche après manger peut aider à mieux digérer et à se sentir moins mou. Un bon *coup de
+        boost* pour l'après-midi, sans salle de sport.
+    - titre: Le [téléphone] hors de la chambre
+      texte: Dormir loin de son téléphone peut rendre les soirées plus calmes. L'idée ? Ton cerveau se *déconnecte*
+        avant de s'endormir, et non après.
+    question_fin: Laquelle de ces *petites habitudes* tu tentes dès demain ?
+  sujet: Petites habitudes qui changent une journée, expliquées simplement
+  legende: 'Ta journée ne se joue pas en grand, mais en tout petit 🌅
+
+
+    Un verre d''eau, des clés au même endroit, une tâche de deux minutes : rien de spectaculaire, et pourtant ça
+    peut changer le ton de la journée. On t''explique l''idée en 5 slides simples.
+
+
+    La dernière habitude est celle que tout le monde néglige, et c''est peut-être la plus importante 👀
+
+
+    Tu fais déjà l''une de ces habitudes sans le savoir ? 🤔
+
+
+    💾 Enregistre ce carrousel pour les matins où tu manques d''élan 📌.
+
+
+    📤 Partage-le à un ami, celui qui rate toujours ses clés et oublie son verre d''eau 😅.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #psychologie #culturegenerale #curiosites #habitudes #developpementpersonnel'
+  medias:
+  - medias/2026-12-07/2026-12-09_1100_carro/01.jpg
+  - medias/2026-12-07/2026-12-09_1100_carro/02.jpg
+  - medias/2026-12-07/2026-12-09_1100_carro/03.jpg
+  - medias/2026-12-07/2026-12-09_1100_carro/04.jpg
+  - medias/2026-12-07/2026-12-09_1100_carro/05.jpg
+  - medias/2026-12-07/2026-12-09_1100_carro/06.jpg
+  - medias/2026-12-07/2026-12-09_1100_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-09_1100_carro/01.jpg
+- id: 2026-12-09_1300_devin
+  jour: mercredi
+  date: '2026-12-09'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 2 + 2 × 2 − 2 = ?'
+  reponse: '4 (piège : 6)'
+  legende: 'La réponse n''est pas 6 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-07/2026-12-09_1300_devin/reel.mp4
+  couverture: medias/2026-12-07/2026-12-09_1300_devin/couverture.jpg
+- id: 2026-12-09_1400_carro
+  jour: mercredi
+  date: '2026-12-09'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les phrases que tous les parents disaient
+  contenu:
+    titre_couverture: 'Tes parents disaient [ça] : *10 phrases* décodées'
+    sous_titre: Ce qu'elles voulaient peut-être dire, version 85-05
+    slides:
+    - titre: Le fameux « Je compte jusqu'à trois »
+      texte: 'Traduction : tu as *encore une seconde* avant que ça tourne mal. Et le trois, on a l''impression qu''il
+        arrivait toujours plus vite.'
+    - titre: « Tu verras quand tu auras des enfants »
+      texte: 'En clair : *peut-être qu''eux non plus* ne savaient pas quoi répondre. Mais la phrase clôturait le
+        débat, et ça, c''était redoutable.'
+    - titre: « Ça ne coûte rien de demander »
+      texte: Sauf que la réponse était *souvent non*, et le ton du refus donnait parfois une leçon de patience,
+        gratuite elle aussi.
+    - titre: « Va jouer dehors, il fait beau »
+      texte: 'Même quand il pleuvait, la consigne tenait. Peut-être que la vraie raison : *la maison avait besoin
+        de calme*, le temps d''un goûter improvisé.'
+    - titre: « Ne fais pas cette tête, tu vas rester comme ça »
+      texte: Aucune science là-dedans, juste une *idée qui marchait* sur les enfants. Et beaucoup d'adultes s'en
+        souviennent encore en souriant.
+    question_fin: Laquelle t'a fait le plus *rire jaune* ?
+  sujet: Phrases que tous les parents disaient aux 85-05, version décodée
+  legende: 'Tes parents n''avaient pas toujours raison, mais ils avaient toujours une phrase prête 😅
+
+
+    On a tous entendu des phrases qui fermaient la discussion en une seconde. Ici, on les décode avec un peu d''humour
+    et beaucoup de nostalgie. Certaines te feront sourire, d''autres te rappelleront une vraie scène de salon.
+
+
+    Les dernières phrases sont celles qu''on répète aujourd''hui à nos propres enfants 👀
+
+
+    Quelle phrase de tes parents tu redis aujourd''hui sans t''en rendre compte ? 😂
+
+
+    💾 Enregistre ce carrousel pour retrouver ces phrases le jour où tu les entendras à ton tour.
+
+
+    📤 Partage-le à un ami, parce qu''il a forcément entendu la même phrase à la maison 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #souvenirsdenfance #generation85 #culturegenerale'
+  medias:
+  - medias/2026-12-07/2026-12-09_1400_carro/01.jpg
+  - medias/2026-12-07/2026-12-09_1400_carro/02.jpg
+  - medias/2026-12-07/2026-12-09_1400_carro/03.jpg
+  - medias/2026-12-07/2026-12-09_1400_carro/04.jpg
+  - medias/2026-12-07/2026-12-09_1400_carro/05.jpg
+  - medias/2026-12-07/2026-12-09_1400_carro/06.jpg
+  - medias/2026-12-07/2026-12-09_1400_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-09_1400_carro/01.jpg
+- id: 2026-12-09_1700_carro
+  jour: mercredi
+  date: '2026-12-09'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : le petit-déjeuner'
+  contenu:
+    titre_couverture: 'Le duel France vs Espagne : [PETIT-DÉJEUNER] *qui gagne* ?'
+    sous_titre: Ce qu'on avale avant 9 heures, des deux côtés des Pyrénées
+    slides:
+    - titre: '[Tartine] *contre* tomate'
+      texte: Le Français tartine son pain au beurre et à la confiture. L'Espagnol frotte une tomate mûre sur sa
+        tranche de pain, ajoute un filet d'huile d'olive et un peu de sel. À notre avis, les deux pains se valent
+        largement.
+    - titre: Le *café* debout
+      texte: Beaucoup de Français boivent leur café assis à table. En Espagne, on le prend souvent debout au comptoir
+        d'un bar, en discutant avec le serveur avant d'aller travailler. Le rituel a son charme, selon nous.
+    - titre: Le *jus d'orange* frais
+      texte: En Espagne, on presse volontiers des oranges au petit-déjeuner, surtout dans le sud. En France, on
+        le sert plutôt en brique ou en bouteille. Question d'habitude, et de fruits sous le soleil.
+    - titre: Sucré ou *salé* ?
+      texte: Le Français aime le sucré au réveil, croissant ou pain au chocolat. L'Espagnol peut opter pour un churro
+        trempé dans le chocolat chaud, ou un bocadillo sans hésiter. Le petit-déjeuner, c'est un vrai match d'idées.
+    question_fin: Toi, tu serais plutôt *tartine* ou *churro* ?
+  sujet: 'Le duel France vs Espagne : le petit-déjeuner'
+  legende: 'Tartine ou tomate, qui gagne le match du matin ? 🥐🍅
+
+
+    Pain, café, jus d''orange, sucré ou salé : on compare nos petits-déjeuners sans jugement. Certains choix risquent
+    de te surprendre.
+
+
+    La dernière slide va plus loin que ce qu''on mange vraiment 👀
+
+
+    Tu fais quoi au réveil, sucré ou salé ? 🤔
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu hésites devant ton bol de céréales.
+
+
+    📤 Partage-le à un ami, celui qui ne peut pas commencer sa journée sans café ☕.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #France #Espagne #petitdejeuner'
+  medias:
+  - medias/2026-12-07/2026-12-09_1700_carro/01.jpg
+  - medias/2026-12-07/2026-12-09_1700_carro/02.jpg
+  - medias/2026-12-07/2026-12-09_1700_carro/03.jpg
+  - medias/2026-12-07/2026-12-09_1700_carro/04.jpg
+  - medias/2026-12-07/2026-12-09_1700_carro/05.jpg
+  - medias/2026-12-07/2026-12-09_1700_carro/06.jpg
+  couverture: medias/2026-12-07/2026-12-09_1700_carro/01.jpg
+- id: 2026-12-09_2000_carro
+  jour: mercredi
+  date: '2026-12-09'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: La météo d'une autre planète vue depuis une ville française
+  contenu:
+    titre_couverture: ET SI LE CIEL DE [PARIS] CHANGEAIT DE PLANÈTE ?
+    sous_titre: Six météos venues d'ailleurs, à la sauce française
+    slides:
+    - titre: PLUIE DE [DIAMANTS] SUR LYON
+      texte: Et si certaines planètes avaient une pluie de *diamants* ? L'idée repose sur du carbone compressé par
+        une pression énorme. Imagine les pare-brise en mode bijouterie.
+    - titre: BROUILLARD DE *SOUFRE* À NANTES
+      texte: Certaines planètes seraient couvertes de nuages acides, pas franchement idéal pour un pique-nique.
+        Ici, un brouillard jaune donnerait sûrement un goût d'œuf aux croissants.
+    - titre: VENT DE [TROIS CENTS] KM/H EN BRETAGNE
+      texte: Sur certaines planètes, le vent soufflerait bien plus fort que nos pires tempêtes. Les mouettes de
+        Brest abandonneraient les airs, et les parapluies, même pas la peine d'essayer.
+    - titre: NEIGE DE *FER* DANS LES ALPES
+      texte: Et si certaines planètes voyaient tomber des flocons métalliques ? Une idée folle, inspirée de modèles
+        scientifiques, mais rien de confirmé. Les skieurs de Chamonix devraient un peu se méfier.
+    - titre: UN [SOLEIL] QUI SE LÈVE DEUX FOIS
+      texte: 'Imaginons une planète où le soleil se lèverait deux fois par jour. Question : à Marseille, on en profiterait
+        pour faire la sieste en double ?'
+    question_fin: Quelle météo extraterrestre te donnerait le plus *envie de rester chez toi* ?
+  sujet: Météo d'une autre planète vue depuis la France
+  legende: 'Et si le ciel de ta ville venait d''une autre planète ? 🪐
+
+
+    Pluie de diamants, brouillard de soufre, vent monstrueux : on a imaginé six météos venues d''ailleurs, posées
+    sur des villes françaises. Certaines s''appuient sur des phénomènes qui ont été imaginés ou modélisés par des
+    scientifiques, d''autres sont de pures idées folles.
+
+
+    La dernière météo pourrait bien te faire regarder le ciel autrement 👀
+
+
+    Tu prendrais quelle météo pour ta ville ? 🤔
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces météos absurdes la prochaine fois que tu regardes le ciel.
+
+
+    📤 Partage-le à un ami, il voudra forcément savoir si Lyon pourrait un jour pleuvoir des diamants.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #meteo #france'
+  medias:
+  - medias/2026-12-07/2026-12-09_2000_carro/01.jpg
+  - medias/2026-12-07/2026-12-09_2000_carro/02.jpg
+  - medias/2026-12-07/2026-12-09_2000_carro/03.jpg
+  - medias/2026-12-07/2026-12-09_2000_carro/04.jpg
+  - medias/2026-12-07/2026-12-09_2000_carro/05.jpg
+  - medias/2026-12-07/2026-12-09_2000_carro/06.jpg
+  - medias/2026-12-07/2026-12-09_2000_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-09_2000_carro/01.jpg
+- id: 2026-12-09_2100_video
+  jour: mercredi
+  date: '2026-12-09'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Météo d''une autre planète vue depuis la France'
+  accroche: 'Météo d''une autre planète : tu vas pas y croire'
+  legende: 'Ta météo de demain vient peut-être d''une autre planète 🪐
+
+
+    Tu préfères une pluie de diamants ou un brouillard de soufre pour ton week-end ?
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #espace #insolite #meteo'
+  medias:
+  - medias/2026-12-07/2026-12-09_2100_video/reel.mp4
+  couverture: medias/2026-12-07/2026-12-09_2100_video/couverture.jpg
+  source: 2026-12-09_2000_carro
