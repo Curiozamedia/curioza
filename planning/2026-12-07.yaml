@@ -9,7 +9,7 @@
 semaine: '2026-12-07'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-02T22:48
+genere_le: 2026-12-04T03:11
 posts:
 - id: 2026-12-07_0800_carro
   jour: lundi
@@ -1115,3 +1115,754 @@ posts:
   - medias/2026-12-07/2026-12-09_2100_video/reel.mp4
   couverture: medias/2026-12-07/2026-12-09_2100_video/couverture.jpg
   source: 2026-12-09_2000_carro
+- id: 2026-12-10_0800_carro
+  jour: jeudi
+  date: '2026-12-10'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Ces choses qu'on trouvait normales il y a 20-30 ans (format qui marche chez Opulancia, exemples neufs)
+  contenu:
+    titre_couverture: Ces choses qu'on trouvait [normales] il y a *20-30 ans*
+    sous_titre: Tu vas te dire « ah oui, quand même »
+    slides:
+    - titre: Le répondeur *en cassette*
+      texte: Avant les SMS, tu pouvais *rater un appel* et retrouver un message enregistré sur une petite cassette.
+        Pour l'écouter, il fallait rembobiner, et parfois la bande se bloquait. À notre avis, c'était une vraie
+        séance de patience.
+    - titre: Le plan *sans retour*
+      texte: Tu prenais une photo, puis tu attendais plusieurs jours pour la voir développée. Chaque cliché coûtait
+        cher, et on ne savait jamais vraiment ce qu'on avait réussi.
+    - titre: Le plan *rendez-vous* au café
+      texte: Pour se retrouver, on se donnait une heure et un lieu précis, et on s'y tenait. Impossible de prévenir
+        si on était en retard, alors on attendait, tout simplement.
+    - titre: Le *Minitel* dans le salon
+      texte: Avant internet à la maison, un petit terminal beige servait à consulter annuaires et messageries. On
+        payait à la durée de connexion, et ça faisait un bruit de modem en guise de bienvenue.
+    - titre: Le walkman *sans pause*
+      texte: Pour écouter ta cassette préférée, il fallait faire attention à ne pas la mâcher. Quand elle s'emmêlait,
+        tu la rembobinais au crayon, en retenant ton souffle.
+    - titre: Le goûter *dans le papier*
+      texte: Le pain au chocolat ou la barre de céréales arrivait enveloppé dans du papier ciré ou du papier aluminium.
+        Pas d'emballage plastique, juste un petit paquet qu'on pliait soigneusement.
+    question_fin: Lequel de ces souvenirs te donne le plus [envie de rembobiner] ?
+  sujet: Choses normales il y a 20-30 ans, aujourd'hui disparues
+  legende: 'Tu te souviens de ça, toi ? 📼
+
+
+    Des objets et des habitudes qui semblaient normaux il y a 20-30 ans, et qui ont disparu sans prévenir. Certains
+    te feront sourire, d''autres te feront réaliser à quel point tout a changé.
+
+
+    Les dernières slides touchent à ce qu''on faisait sans même y penser 👀
+
+
+    Quel souvenir te manque le plus, dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu veux replonger dans les années 90.
+
+
+    📤 Partage-le à un ami, à celui qui a lui aussi passé des heures à rembobiner une cassette au crayon.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #souvenirs #culturegenerale #curiosites'
+  medias:
+  - medias/2026-12-07/2026-12-10_0800_carro/01.jpg
+  - medias/2026-12-07/2026-12-10_0800_carro/02.jpg
+  - medias/2026-12-07/2026-12-10_0800_carro/03.jpg
+  - medias/2026-12-07/2026-12-10_0800_carro/04.jpg
+  - medias/2026-12-07/2026-12-10_0800_carro/05.jpg
+  - medias/2026-12-07/2026-12-10_0800_carro/06.jpg
+  - medias/2026-12-07/2026-12-10_0800_carro/07.jpg
+  - medias/2026-12-07/2026-12-10_0800_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-10_0800_carro/01.jpg
+- id: 2026-12-10_1100_carro
+  jour: jeudi
+  date: '2026-12-10'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Phénomènes de la nature qui semblent truqués mais sont réels
+  contenu:
+    titre_couverture: Ça semble [truqué], pourtant c'est *100% naturel*
+    sous_titre: La nature a plus d'imagination que Photoshop
+    slides:
+    - titre: Des nuages en *forme de rouleaux*
+      texte: 'Les nuages en rouleaux existent vraiment : de longs tubes horizontaux qui traversent le ciel. À mon
+        avis, ça ressemble à une retouche, mais c''est l''air qui tourne sur lui-même.'
+    - titre: Des lacs qui *changent de couleur*
+      texte: Certains lacs salés peuvent virer au rose vif selon les micro-organismes qui y vivent et la concentration
+        en sel. Oui, c'est bien la nature qui peint.
+    - titre: Des arbres qui *saignent*
+      texte: Certains arbres tropicaux laissent suinter une sève rouge foncé quand on entaille leur écorce. Ça intrigue
+        depuis des siècles, et ce n'est pas un trucage.
+    - titre: Des vagues *lumineuses* la nuit
+      texte: 'Certaines eaux de mer brillent la nuit en bleu électrique. Ce sont des micro-organismes qui produisent
+        de la lumière quand l''eau est agitée : une bioluminescence bien réelle.'
+    - titre: Un désert qui *chante*
+      texte: Certaines dunes émettent un bourdonnement grave quand le sable glisse sur leur pente. Le phénomène
+        est observé, mais on ne sait pas encore tout expliquer.
+    - titre: Une cascade qui *remonte*
+      texte: Et si le vent pouvait faire remonter l'eau d'une chute au lieu de la faire tomber ? L'idée paraît absurde,
+        mais des vents très forts peuvent projeter embruns et gouttelettes vers le haut.
+    question_fin: Lequel te paraît le plus *faux* alors qu'il est vrai ?
+  sujet: Phénomènes naturels qui semblent truqués mais sont réels
+  legende: 'La nature fait des trucs que même un monteur vidéo refuserait 🌀
+
+
+    Nuages en tubes, lacs roses, arbres qui saignent de la sève rouge : tout ça existe vraiment. Swipe, tu vas douter
+    de ce que tu vois.
+
+
+    Le dernier exemple est celui que personne ne croit au premier regard 👀
+
+
+    Tu en connaissais combien avant de swiper ? 🤔
+
+
+    💾 Enregistre ce carrousel pour les garder sous la main quand quelqu''un te dira que c''est photoshopé.
+
+
+    📤 Partage-le à un ami, il va forcément vouloir vérifier avec toi 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #nature #insolite #saviezvous'
+  medias:
+  - medias/2026-12-07/2026-12-10_1100_carro/01.jpg
+  - medias/2026-12-07/2026-12-10_1100_carro/02.jpg
+  - medias/2026-12-07/2026-12-10_1100_carro/03.jpg
+  - medias/2026-12-07/2026-12-10_1100_carro/04.jpg
+  - medias/2026-12-07/2026-12-10_1100_carro/05.jpg
+  - medias/2026-12-07/2026-12-10_1100_carro/06.jpg
+  - medias/2026-12-07/2026-12-10_1100_carro/07.jpg
+  - medias/2026-12-07/2026-12-10_1100_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-10_1100_carro/01.jpg
+- id: 2026-12-10_1300_devin
+  jour: jeudi
+  date: '2026-12-10'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 10 + 10 × 10 − 10 = ?'
+  reponse: '100 (piège : 190)'
+  legende: 'La réponse n''est pas 190 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-07/2026-12-10_1300_devin/reel.mp4
+  couverture: medias/2026-12-07/2026-12-10_1300_devin/couverture.jpg
+- id: 2026-12-10_1400_carro
+  jour: jeudi
+  date: '2026-12-10'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : les fêtes et anniversaires'
+  contenu:
+    titre_couverture: 'LE DUEL [FÊTES] ET *ANNIVERSAIRES* : QUI FAIT LA MEILLEURE SURPRISE ?'
+    sous_titre: France vs Canada, épisode 1 du duel des fêtes
+    slides:
+    - titre: LA [CHANSON] DE PARTY
+      texte: En France, on chante souvent un *joyeux anniversaire* en mode rapide et un peu gêné. Au Canada, la
+        chanson existe aussi, mais l'ambiance nous semble souvent plus *chaleureuse* et collective. Et toi, tu chantes
+        à fond ou tu fredonnes ?
+    - titre: LE CADEAU *EMBALLÉ* 2 FOIS
+      texte: Le Français sort le papier cadeau, le Canadien sort... une seconde boîte, puis une troisième. L'idée
+        de *l'emballage en couches* ne serait-elle pas une question de patience ?
+    - titre: LA [TARTE] QUI DIVISE
+      texte: Gâteau au chocolat, tarte aux pommes, ou un dessert typique de chaque famille ? Dans les deux pays,
+        le dessert d'anniversaire peut devenir un sujet de *débat* à table.
+    - titre: LA FÊTE QUI *DURE* LONGTEMPS
+      texte: Selon nous, un anniversaire d'adulte peut se terminer tôt ou traîner jusqu'au petit matin. Question
+        d'habitude, d'hôtes et de *bonne humeur*, plus que de pays.
+    - titre: LE VRAI *GAGNANT* DE LA FÊTE
+      texte: 'Au fond, la meilleure fête est celle où l''on rit ensemble, peu importe la chanson ou le gâteau. Le
+        duel est *ouvert* : et toi, tu es plutôt équipe quel anniversaire ?'
+    question_fin: Lequel de ces détails te fait le plus *envie* pour ton prochain anniversaire ?
+  sujet: 'Le duel France vs Canada : les fêtes et anniversaires'
+  legende: 'Le duel des fêtes est lancé 🎂
+
+
+    Chant, cadeaux, gâteaux : le Français et le Canadien s''affrontent sur les anniversaires. Certains détails t''étonneront,
+    promis.
+
+
+    La dernière slide pourrait bien départager nos deux champions 👀
+
+
+    Tu es plutôt équipe gâteau, cadeaux ou chanson ? 🎈
+
+
+    💾 Enregistre ce carrousel pour les idées de fêtes à tester au prochain anniversaire 🎁.
+
+
+    📤 Partage-le à un ami, pour que vos débats sur les gâteaux finissent en fou rire 🥳.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #canada #anniversaire #franceVScanada'
+  medias:
+  - medias/2026-12-07/2026-12-10_1400_carro/01.jpg
+  - medias/2026-12-07/2026-12-10_1400_carro/02.jpg
+  - medias/2026-12-07/2026-12-10_1400_carro/03.jpg
+  - medias/2026-12-07/2026-12-10_1400_carro/04.jpg
+  - medias/2026-12-07/2026-12-10_1400_carro/05.jpg
+  - medias/2026-12-07/2026-12-10_1400_carro/06.jpg
+  - medias/2026-12-07/2026-12-10_1400_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-10_1400_carro/01.jpg
+- id: 2026-12-10_1700_carro
+  jour: jeudi
+  date: '2026-12-10'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des animaux miniatures dans un monde à taille humaine
+  contenu:
+    titre_couverture: Et si les [animaux] devenaient *minuscules* dans NOTRE monde ?
+    sous_titre: Six scènes qui te feront regarder ton salon autrement
+    slides:
+    - titre: Le [hérisson] du canapé
+      texte: Sur ton canapé, un hérisson pas plus gros qu'une noix *cherche* une télécommande géante. On se demande
+        ce qu'il en pense, mais il la prend peut-être pour un rocher.
+    - titre: Une *coccinelle* au robinet
+      texte: Une coccinelle minuscule grimpe sur un robinet géant de cuisine. Vue d'en bas, la goutte d'eau ressemble
+        à une piscine en chute libre.
+    - titre: Le [colibri] au bol de céréales
+      texte: Un colibri pas plus grand qu'un pouce vole au-dessus d'un bol géant de céréales. Dans ce bol, il pourrait
+        *nager* sans toucher le fond, à mon avis.
+    - titre: Les *fourmis* au parking
+      texte: Une colonne de fourmis traverse un parking où chaque voiture paraît être une montagne d'acier. Pour
+        elles, ça ressemble à un labyrinthe *sans fin*.
+    - titre: Le [poisson rouge] dans la baignoire
+      texte: Un poisson rouge minuscule nage dans une baignoire transformée en océan. Chaque bulle de savon devient
+        une *méduse* géante à éviter.
+    - titre: Un *escargot* sur le trottoir
+      texte: Un escargot pas plus gros qu'un grain de riz traverse le trottoir. Chaque bouche d'égout ressemble
+        à un *gouffre* qu'il n'osera sans doute jamais franchir.
+    question_fin: Lequel de ces mondes te mettrait le plus *mal à l'aise* ?
+  sujet: Animaux miniatures dans un monde à taille humaine
+  legende: 'Imagine que ton salon appartienne aux animaux miniatures 🐞
+
+
+    Un hérisson qui prend ta télécommande pour un rocher, un colibri qui pourrait nager dans tes céréales... Six
+    scènes où la taille change tout. Lequel te surprend le plus ?
+
+
+    La dernière scène se passe sur le trottoir, et elle est plus angoissante qu''elle en a l''air 👀
+
+
+    De quel animal miniature aurais-tu peur chez toi ? 🤔
+
+
+    💾 Enregistre ce carrousel pour relire les scènes quand tu veux rire un coup 😄.
+
+
+    📤 Partage-le à un ami, il va regarder sa cuisine différemment ce soir 🐜.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #insolite #animaux #absurde'
+  medias:
+  - medias/2026-12-07/2026-12-10_1700_carro/01.jpg
+  - medias/2026-12-07/2026-12-10_1700_carro/02.jpg
+  - medias/2026-12-07/2026-12-10_1700_carro/03.jpg
+  - medias/2026-12-07/2026-12-10_1700_carro/04.jpg
+  - medias/2026-12-07/2026-12-10_1700_carro/05.jpg
+  - medias/2026-12-07/2026-12-10_1700_carro/06.jpg
+  - medias/2026-12-07/2026-12-10_1700_carro/07.jpg
+  - medias/2026-12-07/2026-12-10_1700_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-10_1700_carro/01.jpg
+- id: 2026-12-10_2000_carro
+  jour: jeudi
+  date: '2026-12-10'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les règles de politesse invisibles que tout le monde suit
+  contenu:
+    titre_couverture: Les [RÈGLES] *invisibles* que tu suis sans le savoir
+    sous_titre: Psychologie du quotidien, version décodée
+    slides:
+    - titre: Le [silence] de l'ascenseur
+      texte: Dans un ascenseur, on fixe souvent les numéros plutôt que les autres. Et si c'était moins de la timidité
+        qu'un accord tacite pour *ne pas envahir* l'espace de l'autre ?
+    - titre: Le *siège vide* du train
+      texte: Dans un train, on hésite parfois à s'asseoir juste à côté d'un inconnu, même quand il reste de la place.
+        On laisse un siège vide, comme une petite distance de sécurité.
+    - titre: Le [trottoir] à droite
+      texte: En marchant vers quelqu'un, on se décale souvent d'un petit pas, sans se concerter. Une danse de quelques
+        centimètres que personne n'a vraiment apprise.
+    - titre: Le *faux* « ça va ? »
+      texte: Quand on demande « ça va ? », la réponse attendue est presque toujours « ça va ». Ça ressemble davantage
+        à un rituel qu'à une enquête. Essaie de répondre honnêtement une fois, pour voir.
+    - titre: Le *rire* qui arrive en retard
+      texte: On rit parfois après une blague, quand le groupe rit déjà, pour montrer qu'on a suivi. Le rire semble
+        se synchroniser encore plus vite que la blague elle-même.
+    - titre: Le [cadeau] qu'on refuse deux fois
+      texte: 'On dit « non, vraiment, c''est trop » avant d''accepter. Ce refus poli pourrait être une sorte de
+        test : celui qui insiste montre qu''il tient vraiment à offrir.'
+    question_fin: Laquelle de ces règles *invisibles* tu suis sans même y penser ?
+  sujet: Règles de politesse invisibles que tout le monde suit
+  legende: 'Tu respectes des règles que personne ne t''a jamais écrites 👀
+
+
+    Ascenseur, siège vide, trottoir, « ça va ? »… Ces petits gestes suivent un code que la plupart d''entre nous
+    appliquent sans l''avoir appris. On en a décodé six, et certains vont te surprendre.
+
+
+    La dernière règle est celle qui te fait sourire quand tu la remarques vraiment 👀
+
+
+    Tu connais une règle invisible que tout le monde suit chez toi ? 😏
+
+
+    💾 Enregistre ce carrousel pour les prochaines fois où tu hésites entre deux places dans le métro.
+
+
+    📤 Partage-le à un ami, celui qui répond « ça va » sans jamais y penser 😅.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #psychologie #curiosites #savoirinutile #societe'
+  medias:
+  - medias/2026-12-07/2026-12-10_2000_carro/01.jpg
+  - medias/2026-12-07/2026-12-10_2000_carro/02.jpg
+  - medias/2026-12-07/2026-12-10_2000_carro/03.jpg
+  - medias/2026-12-07/2026-12-10_2000_carro/04.jpg
+  - medias/2026-12-07/2026-12-10_2000_carro/05.jpg
+  - medias/2026-12-07/2026-12-10_2000_carro/06.jpg
+  - medias/2026-12-07/2026-12-10_2000_carro/07.jpg
+  - medias/2026-12-07/2026-12-10_2000_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-10_2000_carro/01.jpg
+- id: 2026-12-10_2100_video
+  jour: jeudi
+  date: '2026-12-10'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Animaux miniatures dans un monde à taille humaine'
+  accroche: Quand les animaux du quotidien deviennent [GÉANTS] et *envahissent* ta maison
+  legende: 'Imagine croiser un hérisson géant... sauf que c''est le tien qui est minuscule 🦔
+
+
+    Lequel de ces animaux serait le pire colocataire selon toi : le hérisson du canapé ou la coccinelle au robinet
+    ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #culturegenerale #curiosites #animaux #insolite #saviezvous'
+  medias:
+  - medias/2026-12-07/2026-12-10_2100_video/reel.mp4
+  couverture: medias/2026-12-07/2026-12-10_2100_video/couverture.jpg
+  source: 2026-12-10_1700_carro
+- id: 2026-12-11_0800_carro
+  jour: vendredi
+  date: '2026-12-11'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des animaux qui ont adopté nos pires habitudes humaines (scroller, faire la queue, râler au volant)
+  contenu:
+    titre_couverture: Et si les [animaux] avaient adopté *nos pires habitudes* ?
+    sous_titre: 'Scroller, faire la queue, râler au volant : ils ont tout copié'
+    slides:
+    - titre: Le pigeon [scroll] infini
+      texte: Sur un banc parisien, un pigeon fait défiler son fil d'actu en tapotant du bec. *Il ne lève plus la
+        tête* depuis dix minutes, même quand une miette tombe à côté de lui.
+    - titre: Les pingouins font la [queue]
+      texte: Sur la banquise, une colonie entière attend son tour au bord de l'eau sans bouger d'un centimètre.
+        Certains *soupirent* en regardant leur voisin qui hésite à plonger.
+    - titre: Le [klaxon] de la savane
+      texte: Un troupeau d'éléphants bloqué sur une route de brousse s'énerve, trompe en l'air. Un zèbre passe la
+        tête par la fenêtre d'une vieille voiture en *grommelant* contre le trafic.
+    - titre: Le hérisson [pressé] du matin
+      texte: Un hérisson court dans la rosée, une tasse de café coincée dans les épines, et jette un regard noir
+        à la tortue qui traverse la route. *Il a l'air déjà en retard* pour une réunion de forêt.
+    - titre: Les chats qui [râlent] au feu rouge
+      texte: Sur un passage piéton, une famille de canards attend tranquillement que la voie se libère. Un chat
+        au volant tape nerveusement sur son volant, *persuadé* que le feu va passer plus vite.
+    question_fin: Lequel de ces animaux te ressemble le *plus* ?
+  sujet: Animaux qui ont adopté nos pires habitudes humaines
+  legende: 'Et si les animaux avaient copié nos pires habitudes ? 🐧
+
+
+    Un pigeon accro à son écran, des pingouins qui font la queue, un zèbre qui peste dans les embouteillages. Swipe
+    pour voir le reste de la bande.
+
+
+    La dernière slide est celle qui va te faire rire jaune 👀
+
+
+    Quelle habitude animale te parle le plus ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour te moquer de toi-même la prochaine fois que tu râles 😅.
+
+
+    📤 Partage-le à un ami, celui qui scrolle encore en mangeant son déjeuner 📱.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #humour #animaux'
+  medias:
+  - medias/2026-12-07/2026-12-11_0800_carro/01.jpg
+  - medias/2026-12-07/2026-12-11_0800_carro/02.jpg
+  - medias/2026-12-07/2026-12-11_0800_carro/03.jpg
+  - medias/2026-12-07/2026-12-11_0800_carro/04.jpg
+  - medias/2026-12-07/2026-12-11_0800_carro/05.jpg
+  - medias/2026-12-07/2026-12-11_0800_carro/06.jpg
+  - medias/2026-12-07/2026-12-11_0800_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-11_0800_carro/01.jpg
+- id: 2026-12-11_1100_carro
+  jour: vendredi
+  date: '2026-12-11'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les goûters d'école des années 90-2000 (sans marques)
+  contenu:
+    titre_couverture: Ton [goûter] de CM2 n'existe plus, et tu le sais *au fond de toi*
+    sous_titre: Les goûters d'école des 90-2000, version décodée
+    slides:
+    - titre: '[Tartine] de l''époque'
+      texte: Un bout de *pain* avec du *chocolat* en poudre ou de la confiture, emballé dans du papier sulfurisé.
+        Pas de sachet individuel, juste un goût de *simplicité*.
+    - titre: Le *Mouchoir* du goûter
+      texte: Beaucoup d'enfants gardaient un mouchoir en tissu pour essuyer leurs doigts, et les mères le repassaient.
+        Le *papier* jetable n'était pas la règle partout.
+    - titre: Le [goûter] partagé
+      texte: On échangeait un morceau contre un autre dans la cour. Un bout de pain contre un biscuit, c'était *la
+        vraie économie* de la récré.
+    - titre: Le *Thermos* en métal
+      texte: Le chocolat chaud ou le jus tiède se trimballait dans un thermos lourd. Il fallait *secouer* avant
+        de verser, sinon la boisson tombait en grumeaux.
+    - titre: Le *Goûter* oublié au fond
+      texte: Le sac du matin gardait le goûter jusqu'au soir, parfois écrasé. On le retrouvait au fond du cartable,
+        et on le mangeait quand même, *sans sourciller*.
+    question_fin: Lequel t'a le plus *marqué* dans ton cartable ?
+  sujet: 'Goûters d''école des années 90-2000 : ce qui a disparu'
+  legende: 'Ton goûter de CM2 avait un goût de nostalgie 🍞
+
+
+    Pas de sachets individuels, pas de boîtes ultra-pratiques : juste du pain, un thermos et un sens du partage.
+    Swipe pour retrouver les détails que tu avais oubliés.
+
+
+    La dernière slide est celle que personne n''ose avouer avoir vécue 👀
+
+
+    Quel goûter de ton enfance tu voudrais revivre demain ? 🍫
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces détails à raconter à tes enfants.
+
+
+    📤 Partage-le à un ami, il va reconnaître son propre cartable en trois secondes.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #annees2000 #culturegenerale #souvenirsdenfance'
+  medias:
+  - medias/2026-12-07/2026-12-11_1100_carro/01.jpg
+  - medias/2026-12-07/2026-12-11_1100_carro/02.jpg
+  - medias/2026-12-07/2026-12-11_1100_carro/03.jpg
+  - medias/2026-12-07/2026-12-11_1100_carro/04.jpg
+  - medias/2026-12-07/2026-12-11_1100_carro/05.jpg
+  - medias/2026-12-07/2026-12-11_1100_carro/06.jpg
+  - medias/2026-12-07/2026-12-11_1100_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-11_1100_carro/01.jpg
+- id: 2026-12-11_1300_devin
+  jour: vendredi
+  date: '2026-12-11'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 5 + 5 × 5 − 5 = ?'
+  reponse: '25 (piège : 45)'
+  legende: 'La réponse n''est pas 45 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-07/2026-12-11_1300_devin/reel.mp4
+  couverture: medias/2026-12-07/2026-12-11_1300_devin/couverture.jpg
+- id: 2026-12-11_1400_carro
+  jour: vendredi
+  date: '2026-12-11'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: 'Records naturels fous : animaux, plantes, phénomènes'
+  contenu:
+    titre_couverture: Les [RECORDS] de la nature qui *défient* ton imagination
+    sous_titre: Les champions les plus fous de la planète
+    slides:
+    - titre: Le [champion] du sprint immobile
+      texte: 'Le *lierre* et certaines plantes grimpantes savent où s''accrocher : elles s''enroulent autour d''un
+        support avec une précision surprenante. Pas besoin de bouger pour gagner la course à la lumière.'
+    - titre: Des *arbres* qui vivent des millénaires
+      texte: Certains pins bristlecone des montagnes de l'ouest américain ont dépassé 4 000 ans. Ils étaient déjà
+        debout quand les premières villes se construisaient.
+    - titre: Le [sauteur] le plus fou du règne animal
+      texte: La puce peut sauter à plus de 30 centimètres de hauteur, soit des dizaines de fois sa taille. Un athlète
+        humain qui ferait pareil passerait par-dessus un immeuble.
+    - titre: Le *champion* du silence sous l'eau
+      texte: Le cachalot dort en flottant à la verticale, et peut rester plus d'une heure en apnée lors de ses plongées
+        profondes. Il ne ronfle pas, il se laisse porter.
+    - titre: Des [rivières] qui bouillent
+      texte: Dans la forêt amazonienne du Pérou, la rivière Shanay-Timpishka est réputée pour son eau très chaude,
+        parfois proche de l'ébullition. Un phénomène naturel qui intrigue les géologues.
+    - titre: Le [record] de la lenteur
+      texte: Le paresseux ne descend de son arbre qu'une fois par semaine environ, et ne va chercher de quoi manger
+        qu'à ce moment-là. Une vie pensée pour économiser chaque effort.
+    question_fin: Lequel de ces *champions* t'a le plus *surpris* ?
+  sujet: 'Records naturels fous : animaux, plantes et phénomènes'
+  legende: 'La nature a des records que personne n''oserait inventer 🌿
+
+
+    Un arbre qui a probablement vu défiler plusieurs siècles, une puce qui saute comme un athlète surhumain, un
+    paresseux qui semble ne descendre de son arbre qu''occasionnellement. Swipe pour voir les champions les plus
+    fous.
+
+
+    Les deux dernières slides vont te faire regarder ta propre routine autrement 👀
+
+
+    Tu connaissais lequel de ces records ? Dis-le en commentaire 🐸
+
+
+    💾 Enregistre ce carrousel pour retrouver ces faits quand tu veux briller en soirée.
+
+
+    📤 Partage-le à un ami, il va adorer savoir que la puce saute plus haut que la plupart des athlètes ne pourraient
+    le faire.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #nature #animaux #insolite'
+  medias:
+  - medias/2026-12-07/2026-12-11_1400_carro/01.jpg
+  - medias/2026-12-07/2026-12-11_1400_carro/02.jpg
+  - medias/2026-12-07/2026-12-11_1400_carro/03.jpg
+  - medias/2026-12-07/2026-12-11_1400_carro/04.jpg
+  - medias/2026-12-07/2026-12-11_1400_carro/05.jpg
+  - medias/2026-12-07/2026-12-11_1400_carro/06.jpg
+  - medias/2026-12-07/2026-12-11_1400_carro/07.jpg
+  - medias/2026-12-07/2026-12-11_1400_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-11_1400_carro/01.jpg
+- id: 2026-12-11_1700_carro
+  jour: vendredi
+  date: '2026-12-11'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des animaux ou objets avec un trait humain inattendu (format qui marche chez Opulancia, sujet neuf obligatoire)
+  contenu:
+    titre_couverture: Et si les animaux avaient un *trait* [humain] ?
+    sous_titre: Six scènes absurdes qui font sourire… et réfléchir
+    slides:
+    - titre: Le [pigeon] qui fait la queue
+      texte: Sur les quais de métro, certains pigeons semblent attendre leur tour sans bousculer personne. Une *patience*
+        qu'on n'a pas tous les jours.
+    - titre: Le [hérisson] collectionneur
+      texte: Imagine un hérisson qui range ses feuilles mortes par taille, comme un bibliothécaire maniaque. Ton
+        *bureau* te paraîtra soudain bien désordonné.
+    - titre: Le [chat] banquier
+      texte: Et si chaque chat planqué sous un canapé gérait secrètement un *petit trésor* de pièces, bien rangé
+        sous la moquette ? Pure fiction, mais le regard ne ment pas.
+    - titre: La [tortue] en retard
+      texte: Une tortue qui arrive toujours avec dix minutes de retard, mais jamais en panique. Elle a juste décidé
+        que le *temps* lui appartient.
+    - titre: Le [parapluie] qui pleure
+      texte: Un parapluie oublié dans le bus semble attendre son propriétaire, bien planté dans un coin. Et si les
+        *objets* avaient une vie intérieure ?
+    - titre: Le [grille-pain] qui râle
+      texte: 'Il grille, il éjecte, il boude : ton grille-pain a peut-être un *caractère* bien trempé. Et il ne
+        te le pardonnera pas si tu le débranches.'
+    question_fin: Lequel t'a mis le plus *mal à l'aise* ?
+  sujet: Animaux et objets dotés de traits humains inattendus
+  legende: 'Et si ton hérisson rangeait ses feuilles mortes ? 🦔
+
+
+    Six scènes absurdes où animaux et objets se comportent comme nous. Certaines te feront sourire, d''autres te
+    feront regarder ton grille-pain autrement.
+
+
+    La dernière slide pourrait bien te rappeler quelque chose de chez toi 👀
+
+
+    Tu as un animal ou un objet qui a vraiment un caractère ? 😏
+
+
+    💾 Enregistre ce carrousel pour les relire quand tu as besoin d''un peu d''absurde.
+
+
+    📤 Partage-le à un ami, il va forcément reconnaître son chat ou son grille-pain 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #absurde #anecdotes'
+  medias:
+  - medias/2026-12-07/2026-12-11_1700_carro/01.jpg
+  - medias/2026-12-07/2026-12-11_1700_carro/02.jpg
+  - medias/2026-12-07/2026-12-11_1700_carro/03.jpg
+  - medias/2026-12-07/2026-12-11_1700_carro/04.jpg
+  - medias/2026-12-07/2026-12-11_1700_carro/05.jpg
+  - medias/2026-12-07/2026-12-11_1700_carro/06.jpg
+  - medias/2026-12-07/2026-12-11_1700_carro/07.jpg
+  - medias/2026-12-07/2026-12-11_1700_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-11_1700_carro/01.jpg
+- id: 2026-12-11_2000_carro
+  jour: vendredi
+  date: '2026-12-11'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les galères technologiques d'avant (attendre, rembobiner, charger…)
+  contenu:
+    titre_couverture: Tu as survécu à [ces] *galères techno* d'avant ?
+    sous_titre: 'Attendre, rembobiner, souffler sur la cartouche : le grand rewind'
+    slides:
+    - titre: Le [téléchargement] de l'éternité
+      texte: Pour charger une page, il fallait parfois *patienter* en fixant la ligne qui grésille. Une simple image
+        pouvait prendre plusieurs minutes, et on trouvait ça presque normal.
+    - titre: Le [rewind] au crayon
+      texte: Quand une cassette se bloquait, on glissait un *crayon* dans la roulette pour la faire tourner à la
+        main. Un bon réflexe, transmis de grand frère en cousin.
+    - titre: Les *photos* qu'on attendait
+      texte: Un appareil jetable offrait un nombre limité de poses, et une fois épuisé, impossible d'en ajouter
+        une. Ensuite, il fallait attendre plusieurs jours pour découvrir les clichés, parfois flous, souvent coupés.
+    - titre: Le [répondeur] à bobine
+      texte: Le répondeur enregistrait sur une petite cassette. Pour réécouter les messages, il fallait tout rembobiner
+        et espérer que la voix ne soit pas *coupée* au milieu.
+    - titre: Le [Walkman] et ses piles
+      texte: Le baladeur avalait des piles à une vitesse folle. Au milieu d'un trajet, la musique ralentissait,
+        la voix devenait grave, et il fallait trouver une pile en urgence.
+    - titre: Attendre, *sans* écran ni *notification*
+      texte: 'Pas de message instantané : on laissait un mot sur le répondeur et on attendait le lendemain. Et honnêtement,
+        on se demande si ce n''était pas mieux.'
+    question_fin: Laquelle de ces galères t'a le plus *fait sourire* ou *fait râler* ?
+  sujet: Galères technologiques d'avant vues par les 85-05
+  legende: 'Tu te souviens encore du bruit d''un modem ? 📞
+
+
+    Des cassettes bloquées aux photos attendues pendant des jours, on passait notre temps à patienter. Swipe pour
+    retrouver ces galères qui semblaient normales à l''époque.
+
+
+    Les dernières slides vont te rappeler une règle que personne n''osait contester 👀
+
+
+    Quelle galère d''avant te manque le moins, et laquelle te manque un peu ? 💬
+
+
+    💾 Enregistre ce carrousel pour te rappeler ces souvenirs la prochaine fois que tu râles contre ton téléphone.
+
+
+    📤 Partage-le à un ami, pour qu''il rigole en reconnaissant son propre crayon dans la cassette.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #annees90 #nostalgie #generation2000 #culturegenerale #souvenirsdenfance'
+  medias:
+  - medias/2026-12-07/2026-12-11_2000_carro/01.jpg
+  - medias/2026-12-07/2026-12-11_2000_carro/02.jpg
+  - medias/2026-12-07/2026-12-11_2000_carro/03.jpg
+  - medias/2026-12-07/2026-12-11_2000_carro/04.jpg
+  - medias/2026-12-07/2026-12-11_2000_carro/05.jpg
+  - medias/2026-12-07/2026-12-11_2000_carro/06.jpg
+  - medias/2026-12-07/2026-12-11_2000_carro/07.jpg
+  - medias/2026-12-07/2026-12-11_2000_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-11_2000_carro/01.jpg
+- id: 2026-12-11_2100_video
+  jour: vendredi
+  date: '2026-12-11'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Animaux qui ont adopté nos pires habitudes humaines'
+  accroche: Ces animaux ont *adopté* nos [pires] habitudes
+  legende: 'Le pigeon scrolle, les pingouins font la queue… et toi, tu fais quoi ? 🐧
+
+
+    Lequel de ces animaux te ressemble le plus au quotidien ? Dis-le en commentaire 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #animaux #insolite #reels'
+  medias:
+  - medias/2026-12-07/2026-12-11_2100_video/reel.mp4
+  couverture: medias/2026-12-07/2026-12-11_2100_video/couverture.jpg
+  source: 2026-12-11_0800_carro
