@@ -9,7 +9,7 @@
 semaine: '2026-12-07'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-04T03:11
+genere_le: 2026-12-05T09:06
 posts:
 - id: 2026-12-07_0800_carro
   jour: lundi
@@ -1866,3 +1866,362 @@ posts:
   - medias/2026-12-07/2026-12-11_2100_video/reel.mp4
   couverture: medias/2026-12-07/2026-12-11_2100_video/couverture.jpg
   source: 2026-12-11_0800_carro
+- id: 2026-12-12_0800_carro
+  jour: samedi
+  date: '2026-12-12'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Mots français qui viennent d'une autre langue (et pourquoi)
+  contenu:
+    titre_couverture: Ce mot que tu crois *français* vient peut-être de [l'arabe]
+    sous_titre: Emprunts surprenants de notre langue
+    slides:
+    - titre: '[Sucre] et ses voyages'
+      texte: Le mot français *sucre* vient de l'arabe *sukkar*, lui-même issu du sanskrit *śarkarā*. Une belle preuve
+        que les mots aussi voyagent, parfois plus loin que nous.
+    - titre: Le *café* a voyagé
+      texte: 'Le mot passe par l''italien et le turc avant d''arriver en France. La boisson, elle, vient probablement
+        de la région de l''Éthiopie et du Yémen : un voyage qui en dit long sur nos habitudes.'
+    - titre: Des mots venus de la *mer*
+      texte: Beaucoup de termes de marine viennent du néerlandais ou de l'italien. Selon nous, des mots comme *bâbord*
+        ou *cambuse* ont sans doute traversé les océans avec les marins.
+    - titre: Le *kiosque* a une origine lointaine
+      texte: Le mot viendrait du persan *kūshk*, qui désignait un pavillon ouvert. Il serait arrivé en France via
+        le turc, à une époque d'échanges diplomatiques intenses.
+    question_fin: Quel mot de ta vie de tous les jours t'a fait le plus *halluciner* ?
+  sujet: Mots français venus d'autres langues et pourquoi
+  legende: 'Tu parles une langue de voyageurs sans le savoir 🌍
+
+
+    Sucre, café, kiosque : ces mots ont traversé déserts, mers et empires avant de finir dans ta bouche. Swipe pour
+    voir d''où ils viennent vraiment.
+
+
+    La dernière slide parle de mots de marin qui pourraient bien te surprendre 👀
+
+
+    Lequel te semblait 100 % français ? 🤔
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu croises un mot bizarre dans une conversation.
+
+
+    📤 Partage-le à un ami, celui qui dit toujours que le français est une langue pure 😏.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #etymologie #languefrancaise #curiosites #anecdotes'
+  medias:
+  - medias/2026-12-07/2026-12-12_0800_carro/01.jpg
+  - medias/2026-12-07/2026-12-12_0800_carro/02.jpg
+  - medias/2026-12-07/2026-12-12_0800_carro/03.jpg
+  - medias/2026-12-07/2026-12-12_0800_carro/04.jpg
+  - medias/2026-12-07/2026-12-12_0800_carro/05.jpg
+  - medias/2026-12-07/2026-12-12_0800_carro/06.jpg
+  couverture: medias/2026-12-07/2026-12-12_0800_carro/01.jpg
+- id: 2026-12-12_1100_carro
+  jour: samedi
+  date: '2026-12-12'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Et si les animaux de compagnie avaient la taille d'un immeuble en pleine ville (malaise drôle garanti)
+  contenu:
+    titre_couverture: Et si ton [chat] faisait la taille d'un *immeuble* ?
+    sous_titre: Le quotidien urbain version malaise garanti
+    slides:
+    - titre: Le [chien] qui bloque le *métro*
+      texte: 'Un labrador de la taille d''un immeuble s''allonge en travers de la rue. Résultat : tout le monde
+        attend, *patiemment*, que le chien décide de bouger.'
+    - titre: Le *hamster* sur le toit
+      texte: Ton petit hamster devient une boule géante qui grimpe sur le toit d'un immeuble. Les pompiers ? Ils
+        ne savent sûrement même pas par où commencer.
+    - titre: Le [poisson rouge] au parc
+      texte: Un poisson rouge géant nage dans le bassin du parc municipal. Les canards ont sûrement déménagé, *les
+        enfants* adorent, les jardiniers paniquent.
+    - titre: Le *perroquet* de la tour
+      texte: Un perroquet grand comme une tour de bureaux se pose au sommet, et ses cris réveillent sûrement tout
+        le quartier. Le voisin du dixième étage n'a sans doute pas dormi depuis trois jours.
+    question_fin: Lequel t'a mis le plus *mal à l'aise* ?
+  sujet: Animaux de compagnie géants dans la ville
+  legende: 'Imagine ton animal de compagnie à la taille d''un immeuble 🐾
+
+
+    Ton chien bloque la rue, ton hamster squatte un toit, ton perroquet réveille tout le quartier. Le concept est
+    absurde, mais une fois lancé, impossible de l''arrêter.
+
+
+    Dans la dernière slide, un perroquet grand comme une tour de bureaux te fera regarder ta ville autrement 👀
+
+
+    Quel animal géant tu voudrais *vraiment* voir dans ta rue ? 😂
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ce scénario la prochaine fois que ton chat dort en travers du
+    couloir.
+
+
+    📤 Partage-le à un ami, pour qu''il rigole avec toi et imagine le chaos de sa propre rue.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #absurde #savoirinutile #animaux'
+  medias:
+  - medias/2026-12-07/2026-12-12_1100_carro/01.jpg
+  - medias/2026-12-07/2026-12-12_1100_carro/02.jpg
+  - medias/2026-12-07/2026-12-12_1100_carro/03.jpg
+  - medias/2026-12-07/2026-12-12_1100_carro/04.jpg
+  - medias/2026-12-07/2026-12-12_1100_carro/05.jpg
+  - medias/2026-12-07/2026-12-12_1100_carro/06.jpg
+  couverture: medias/2026-12-07/2026-12-12_1100_carro/01.jpg
+- id: 2026-12-12_1300_devin
+  jour: samedi
+  date: '2026-12-12'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 8 + 5 × 12 − 10 = ?'
+  reponse: '58 (piège : 146)'
+  legende: 'La réponse n''est pas 146 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-07/2026-12-12_1300_devin/reel.mp4
+  couverture: medias/2026-12-07/2026-12-12_1300_devin/couverture.jpg
+- id: 2026-12-12_1400_carro
+  jour: samedi
+  date: '2026-12-12'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Ce que ton corps fait sans que tu le saches
+  contenu:
+    titre_couverture: Ton [corps] bosse en *secret* pendant que tu dors, manges et râles
+    sous_titre: Cinq mécanismes invisibles qui tournent en boucle
+    slides:
+    - titre: Tu [clignes] sans y penser
+      texte: Ton œil se ferme et se rouvre des milliers de fois par jour, sans que tu le décides. Pendant ce bref
+        instant, ton cerveau a l'air de couper l'image, et tu ne remarques presque rien.
+    - titre: Ton *estomac* gère ses propres réflexes
+      texte: Il abrite un réseau de neurones assez dense pour qu'on le surnomme parfois *le second cerveau*. À notre
+        avis, c'est une belle façon de dire qu'il bosse seul, même quand tu n'y penses pas.
+    - titre: Ta [respiration] change selon tes émotions
+      texte: Quand tu stresses, ton souffle a tendance à devenir plus court et plus haut. Quand tu te détends, il
+        ralentit tout seul, sans que tu lui demandes quoi que ce soit.
+    - titre: Ton cerveau *devine* avant de voir
+      texte: Il anticipe en permanence ce que tu vas voir ou entendre. Quand sa prédiction se trompe, tu peux sursauter,
+        te tromper de porte ou rater une marche.
+    - titre: Ton [corps] *chauffe* et refroidit tout seul
+      texte: Ta température reste proche de 37 °C grâce à la sueur, aux vaisseaux sanguins de ta peau et aux frissons.
+        Tu n'as rien à décider.
+    question_fin: Lequel t'a le plus *surpris* ?
+  sujet: Ce que ton corps fait sans que tu le saches
+  legende: 'Ton corps travaille pendant que tu scrolles 🫀
+
+
+    Clignements, digestion, respiration, prédictions du cerveau : tout tourne sans ton accord. Swipe pour voir les
+    cinq mécanismes les plus fous, avec un petit conseil pour chacun.
+
+
+    Le dernier mécanisme change peut-être ta façon de marcher dans le noir 👀
+
+
+    Tu savais lequel déjà ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces mécanismes quand tu te demandes pourquoi ton corps fait n''importe
+    quoi.
+
+
+    📤 Partage-le à un ami, il va sûrement reconnaître son propre corps dans au moins un slide 😅.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #corpshumain #cerveau #psychologie'
+  medias:
+  - medias/2026-12-07/2026-12-12_1400_carro/01.jpg
+  - medias/2026-12-07/2026-12-12_1400_carro/02.jpg
+  - medias/2026-12-07/2026-12-12_1400_carro/03.jpg
+  - medias/2026-12-07/2026-12-12_1400_carro/04.jpg
+  - medias/2026-12-07/2026-12-12_1400_carro/05.jpg
+  - medias/2026-12-07/2026-12-12_1400_carro/06.jpg
+  - medias/2026-12-07/2026-12-12_1400_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-12_1400_carro/01.jpg
+- id: 2026-12-12_1700_carro
+  jour: samedi
+  date: '2026-12-12'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des lieux célèbres du monde transformés en matière inattendue (gelée, Lego-like, glace, pâte à modeler…),
+    sans marque
+  contenu:
+    titre_couverture: Et si les [monuments] du monde étaient faits de *gelée* ?
+    sous_titre: Sculptés dans des matières qu'on ne mange pas (encore)
+    slides:
+    - titre: La tour en [pâte] à modeler
+      texte: Imagine une grande tour en métal modelée à la main, avec des *boudins colorés* et des *empreintes de
+        doigts* géantes sur les étages. Elle tiendrait debout, mais personne n'oserait la toucher.
+    - titre: Pyramides en *sable* qui *fondent*
+      texte: Et si le désert avait une pyramide de glace qui fond doucement sous le soleil ? Les *flaques* ruisselleraient
+        vers les dunes, un *spectacle* aussi fragile qu'éphémère.
+    - titre: Le fjord en *gelée* [bleue]
+      texte: Et si un fjord était rempli de gelée bleue qui tremble à chaque vague ? Les *falaises* seraient en
+        *gelée* aussi, prêtes à se balancer au moindre souffle de vent.
+    - titre: Le château en *briques* géantes
+      texte: Un château de conte construit en briques de plastique emboîtables, comme un jeu d'enfant qui aurait
+        grandi trop vite. On chercherait encore la *notice* pour le reconstruire.
+    - titre: Le [Colisée] en *chocolat* fondu
+      texte: Et si les arènes romaines coulaient doucement comme du chocolat au soleil d'été ? Les *arcades* s'affaisseraient
+        lentement, goutte après goutte, et l'Histoire finirait en *dessert*.
+    question_fin: Quel monument aurais-tu le plus *envie* de lécher ?
+  sujet: Lieux célèbres du monde transformés en matière inattendue
+  legende: 'Imagine le monde en gelée, en briques ou en chocolat fondu 🍮
+
+
+    Des monuments mythiques transformés en matière improbable : pâte à modeler, glace, briques de jeu, gelée tremblante.
+    Chaque slide pose une question absurde et un peu vertigineuse.
+
+
+    La dernière slide va te faire regarder ton dessert d''un autre œil 👀
+
+
+    Tu choisis quelle matière pour ton monument préféré ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces images absurdes quand tu veux rire un coup 😄.
+
+
+    📤 Partage-le à un ami, pour voir qui imagine la pyramide en glace avant tout le monde 🔺.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #absurde #insolite #etsi'
+  medias:
+  - medias/2026-12-07/2026-12-12_1700_carro/01.jpg
+  - medias/2026-12-07/2026-12-12_1700_carro/02.jpg
+  - medias/2026-12-07/2026-12-12_1700_carro/03.jpg
+  - medias/2026-12-07/2026-12-12_1700_carro/04.jpg
+  - medias/2026-12-07/2026-12-12_1700_carro/05.jpg
+  - medias/2026-12-07/2026-12-12_1700_carro/06.jpg
+  - medias/2026-12-07/2026-12-12_1700_carro/07.jpg
+  couverture: medias/2026-12-07/2026-12-12_1700_carro/01.jpg
+- id: 2026-12-12_2000_carro
+  jour: samedi
+  date: '2026-12-12'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Traditions françaises et leur vraie origine
+  contenu:
+    titre_couverture: Ta *tradition* préférée a peut-être une origine [bizarre]
+    sous_titre: Les vraies histoires derrière ce qu'on fait sans réfléchir
+    slides:
+    - titre: Le [1er avril] n'a pas toujours été une blague
+      texte: Au XVIe siècle, le Nouvel An se fêtait en avril. Le passage au 1er janvier, décidé par Charles IX en
+        1564, a donné naissance aux *poissons d'avril* moqueurs.
+    - titre: Le *gâteau des rois* cache une fève
+      texte: La fève était autrefois un vrai haricot sec ou une fève de cacao. Celui qui la trouvait devenait roi
+        de la fête, une vieille idée de partage qui traverse les siècles.
+    - titre: Trinquer pour ne pas être *empoisonné*
+      texte: Une hypothèse populaire veut que le choc des verres aide à mélanger les boissons. C'est surtout un
+        geste de convivialité ancien, dont l'origine exacte reste discutée par les historiens.
+    - titre: Le *muguet* offert le 1er mai
+      texte: La tradition du brin de muguet porté-bonheur remonte, selon la légende, à Charles IX, qui en aurait
+        reçu un le 1er mai. Une anecdote racontée souvent, mais à prendre comme une histoire.
+    - titre: Les *bougies* d'anniversaire, vieille idée
+      texte: Allumer des bougies sur un gâteau vient, selon plusieurs sources, de rites anciens où la fumée portait
+        les vœux vers le ciel. C'est une idée plausible, pas une certitude.
+    - titre: Le *réveillon* tient son nom du mot réveiller
+      texte: Le mot vient de l'idée de se réveiller après un repas ou une veillée. Il a longtemps désigné une fête
+        de nuit, bien avant de devenir le repas du 31 décembre.
+    question_fin: Quelle tradition t'a le plus *surpris* ?
+  sujet: Traditions françaises et leur vraie origine, surprises
+  legende: 'Tu fais ça depuis toujours, mais tu sais d''où ça vient ? 🤔
+
+
+    Des poissons d''avril aux bougies d''anniversaire, on passe en revue sept traditions françaises et leurs origines
+    parfois très différentes de ce qu''on croit. Certaines sont solides, d''autres restent des hypothèses, et on
+    te le précise.
+
+
+    La dernière slide change le sens d''un mot que tu dis chaque année 👀
+
+
+    Laquelle de ces traditions tu fais encore chaque année ? 🥂
+
+
+    💾 Enregistre ce carrousel pour tu auras des anecdotes prêtes pour le prochain repas de famille 📌.
+
+
+    📤 Partage-le à un ami, celui qui dit toujours que « ça ne sert à rien » de connaître l''histoire 😏.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #traditionsfrancaises #histoire #curiosites #saviezvous'
+  medias:
+  - medias/2026-12-07/2026-12-12_2000_carro/01.jpg
+  - medias/2026-12-07/2026-12-12_2000_carro/02.jpg
+  - medias/2026-12-07/2026-12-12_2000_carro/03.jpg
+  - medias/2026-12-07/2026-12-12_2000_carro/04.jpg
+  - medias/2026-12-07/2026-12-12_2000_carro/05.jpg
+  - medias/2026-12-07/2026-12-12_2000_carro/06.jpg
+  - medias/2026-12-07/2026-12-12_2000_carro/07.jpg
+  - medias/2026-12-07/2026-12-12_2000_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-12_2000_carro/01.jpg
+- id: 2026-12-12_2100_video
+  jour: samedi
+  date: '2026-12-12'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Animaux de compagnie géants dans la ville'
+  accroche: Le [chien] géant qui bloque le *métro* !
+  legende: 'Imagine rater ton métro à cause d''un chien géant 🐕🚇
+
+
+    Tu prendrais le métro suivant ou tu attendrais que le chien se réveille ? 😂
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #insolite #reelsfrance #animauxgeants'
+  medias:
+  - medias/2026-12-07/2026-12-12_2100_video/reel.mp4
+  couverture: medias/2026-12-07/2026-12-12_2100_video/couverture.jpg
+  source: 2026-12-12_1100_carro
