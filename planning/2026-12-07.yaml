@@ -9,7 +9,7 @@
 semaine: '2026-12-07'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-05T09:06
+genere_le: 2026-12-06T08:47
 posts:
 - id: 2026-12-07_0800_carro
   jour: lundi
@@ -2225,3 +2225,367 @@ posts:
   - medias/2026-12-07/2026-12-12_2100_video/reel.mp4
   couverture: medias/2026-12-07/2026-12-12_2100_video/couverture.jpg
   source: 2026-12-12_1100_carro
+- id: 2026-12-13_0800_carro
+  jour: dimanche
+  date: '2026-12-13'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Et si la gravité s'inversait une minute dans des lieux du quotidien
+  contenu:
+    titre_couverture: Et si la [gravité] s'inversait *une minute* ?
+    sous_titre: Ce qui pourrait se retrouver au plafond dans ta vie de tous les jours
+    slides:
+    - titre: LA [PISCINE] À L'ENVERS
+      texte: Selon l'imagination, l'eau pourrait rester collée au plafond comme une bâche *immobile*. Les nageurs,
+        eux, flotteraient vers le haut, les cheveux figés.
+    - titre: LE *BUS* QUI DÉCOLLE
+      texte: Sacs, parapluies et tickets quitteraient le plancher. Le chauffeur n'aurait plus qu'à *s'accrocher*
+        au volant.
+    - titre: LA [BOULANGERIE] EN ORBITE
+      texte: Les baguettes quitteraient les étagères, les croissants flotteraient au-dessus des vitrines. Même la
+        *farine* refuserait de retomber.
+    - titre: LE *SUPERMARCHÉ* DU CIEL
+      texte: Les conserves monteraient, les pommes s'échapperaient des cagettes. Les chariots resteraient *plantés*
+        au plafond, vides et impuissants.
+    question_fin: Quel lieu te donnerait le plus le *vertige* ?
+  sujet: Gravité inversée une minute dans le quotidien
+  legende: 'Imagine : une minute, et tout le quotidien décolle 🙃
+
+
+    Pas de catastrophe, juste des objets qui auraient décidé de quitter le sol. Une piscine à l''envers, un bus
+    qui s''envole, une boulangerie en orbite... Swipe pour voir le chaos doux.
+
+
+    Et la dernière slide te fera regarder ton plafond autrement 👀
+
+
+    Dans quel lieu tu aurais le plus peur de perdre pied ? 😬
+
+
+    💾 Enregistre ce carrousel pour la revoir la prochaine fois que tu tiens un plateau de café 🥐.
+
+
+    📤 Partage-le à un ami, celui qui marche toujours les pieds au sol 😏.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #insolite #gravite #fundetente'
+  medias:
+  - medias/2026-12-07/2026-12-13_0800_carro/01.jpg
+  - medias/2026-12-07/2026-12-13_0800_carro/02.jpg
+  - medias/2026-12-07/2026-12-13_0800_carro/03.jpg
+  - medias/2026-12-07/2026-12-13_0800_carro/04.jpg
+  - medias/2026-12-07/2026-12-13_0800_carro/05.jpg
+  - medias/2026-12-07/2026-12-13_0800_carro/06.jpg
+  couverture: medias/2026-12-07/2026-12-13_0800_carro/01.jpg
+- id: 2026-12-13_1100_carro
+  jour: dimanche
+  date: '2026-12-13'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : l''école et les enfants'
+  contenu:
+    titre_couverture: 'LE [DUEL] FRANCE VS MAROC : *cartable* et *récré* à la loupe'
+    sous_titre: Même rentrée, deux façons de faire grandir les enfants
+    slides:
+    - titre: Le [cartable] des *enfants*
+      texte: En France, le cartable pèse parfois lourd sur le dos. Au Maroc, beaucoup d'élèves portent aussi le
+        leur, mais le trajet à pied fait partie de la journée. Un petit échauffement avant les maths, peut-être
+        ?
+    - titre: La *récré* version [sieste]
+      texte: Dans certaines écoles marocaines, la coupure de midi est plus longue, et certains élèves rentrent manger
+        chez eux. Une pause déjeuner qui ressemble plus à un mini-voyage qu'à un simple snack, non ?
+    - titre: Le *tableau* contre l'[ardoise]
+      texte: Affiches colorées, tableaux noirs, cahiers protégés avec du papier. Chaque pays a ses petits rituels
+        scolaires, et ils racontent beaucoup de choses.
+    - titre: Qui *apprend* à qui ?
+      texte: Et si la vraie leçon du duel, c'était que les enfants jouent partout avec les mêmes rires ? Une question
+        à se poser avant de dire que l'école, c'est pareil partout.
+    question_fin: Lequel de ces détails t'a le plus *surpris* ?
+  sujet: 'Le duel France vs Maroc : l''école et les enfants'
+  legende: 'Rentrée, cartable, récré : le duel France vs Maroc est lancé 🎒
+
+
+    On compare des habitudes scolaires du quotidien, sans jugement. Entre trajets à pied, pauses longues et tableaux
+    noirs, il y a sans doute plus de points communs qu''on croit.
+
+
+    Le quatrième slide change peut-être la façon de voir l''école 👀
+
+
+    Et chez toi, c''était comment la pause de midi ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces comparaisons le jour où tu prépares une rentrée.
+
+
+    📤 Partage-le à un ami, celui qui a fait l''école dans deux pays différents ou qui a des enfants scolarisés.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #maroc #france #ecole'
+  medias:
+  - medias/2026-12-07/2026-12-13_1100_carro/01.jpg
+  - medias/2026-12-07/2026-12-13_1100_carro/02.jpg
+  - medias/2026-12-07/2026-12-13_1100_carro/03.jpg
+  - medias/2026-12-07/2026-12-13_1100_carro/04.jpg
+  - medias/2026-12-07/2026-12-13_1100_carro/05.jpg
+  - medias/2026-12-07/2026-12-13_1100_carro/06.jpg
+  couverture: medias/2026-12-07/2026-12-13_1100_carro/01.jpg
+- id: 2026-12-13_1300_devin
+  jour: dimanche
+  date: '2026-12-13'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 9 + 2 × 2 − 5 = ?'
+  reponse: '8 (piège : 17)'
+  legende: 'La réponse n''est pas 17 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-07/2026-12-13_1300_devin/reel.mp4
+  couverture: medias/2026-12-07/2026-12-13_1300_devin/couverture.jpg
+- id: 2026-12-13_1400_carro
+  jour: dimanche
+  date: '2026-12-13'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les règles de la cour de récré que tout le monde connaissait
+  contenu:
+    titre_couverture: Les [LOIS] *non écrites* de la cour de récré que tout le monde connaissait
+    sous_titre: Tu les suivais sans jamais les avoir lues nulle part
+    slides:
+    - titre: Le [PREMIER] *arrivé* ne perd jamais
+      texte: Tu ne touchais pas le ballon avant que quelqu'un ait crié « premier » ou « dernier ». Sinon, c'était
+        *la guerre* jusqu'à la sonnerie.
+    - titre: Le *bouclier* du goûter
+      texte: Si tu tombais, tu avais le droit de crier « bouclier » pour que personne ne prenne ta place à la récré
+        suivante. Une règle que personne n'a jamais votée, mais que tout le monde respectait.
+    - titre: Le [CHAT] *interdit* de jouer
+      texte: Quand on disait « chat » à quelqu'un, il devait s'arrêter. Pour certains, le « pas touche » pouvait
+        durer toute la récré, et c'était à celui qui criait le plus fort.
+    - titre: Le *territoire* du mur
+      texte: 'Le mur du fond, le coin des cailloux, le banc près du préau : chaque espace semblait avoir ses propriétaires
+        invisibles. Oser s''asseoir là, c''était une déclaration de guerre.'
+    - titre: Le [SECRET] *du cailloutage*
+      texte: Selon la légende de la cour, pour dire que tu étais amoureux, tu lançais un caillou sur le toit du
+        préau. Personne n'a jamais vérifié si ça marchait, mais tout le monde respectait la méthode.
+    - titre: Le *pacte* du dernier jour
+      texte: Quand l'un partait déménager, on se jurait de rester amis sur un cahier ou une feuille pliée. Certains
+        le gardent peut-être encore dans un carton, *non ?*
+    question_fin: Laquelle de ces lois t'a le plus [marqué] à l'époque ?
+  sujet: Règles non écrites de la cour de récré, années 85-05
+  legende: 'Tu appliquais ces lois sans jamais les lire nulle part 🏫
+
+
+    Premier arrivé, bouclier du goûter, territoire du mur : la cour de récré avait son propre code, et tout le monde
+    semblait le connaître. Swipe pour retrouver les règles que tu suivais les yeux fermés.
+
+
+    La dernière règle est celle que tu as sûrement testée en cachette 👀
+
+
+    Tu en connaissais combien, et lesquelles étaient différentes chez toi ? 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces règles au prochain goûter entre potes.
+
+
+    📤 Partage-le à un ami, celui qui a régné sur le mur du fond à l''école 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #annees2000 #recreation #souvenirsdenfance'
+  medias:
+  - medias/2026-12-07/2026-12-13_1400_carro/01.jpg
+  - medias/2026-12-07/2026-12-13_1400_carro/02.jpg
+  - medias/2026-12-07/2026-12-13_1400_carro/03.jpg
+  - medias/2026-12-07/2026-12-13_1400_carro/04.jpg
+  - medias/2026-12-07/2026-12-13_1400_carro/05.jpg
+  - medias/2026-12-07/2026-12-13_1400_carro/06.jpg
+  - medias/2026-12-07/2026-12-13_1400_carro/07.jpg
+  - medias/2026-12-07/2026-12-13_1400_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-13_1400_carro/01.jpg
+- id: 2026-12-13_1700_carro
+  jour: dimanche
+  date: '2026-12-13'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des paysages célèbres reconstruits en nourriture, à taille réelle
+  contenu:
+    titre_couverture: Et si on pouvait [manger] des *paysages* entiers ?
+    sous_titre: Le monde version buffet, à taille réelle
+    slides:
+    - titre: La *muraille* en nougat
+      texte: Imagine une muraille de nougat qui serpente sur des collines de pain d'épices. Et si personne n'osait
+        y mordre ?
+    - titre: Des *dunes* de semoule
+      texte: Un désert de semoule dorée, ondulé par le vent, avec des oasis de raisins secs. Le sable le plus doux
+        du monde, et sans doute le plus collant.
+    - titre: Une [cascade] de *sirop*
+      texte: Une chute d'eau qui coule au ralenti, mais au lieu d'eau, c'est du sirop ambré. Elle tombe dans un
+        lac de crème anglaise tiède.
+    - titre: Des *montagnes* en fromage
+      texte: Et si ces sommets fondaient doucement au soleil, comme si la terre avait trop chaud ? On imagine des
+        pics qui coulent lentement sur les vallées.
+    - titre: Une forêt de [brocolis]
+      texte: Des arbres en brocolis qui montent vers les nuages, et des troncs de carottes qui sortent du sol. Le
+        vent y sent peut-être la soupe du dimanche.
+    - titre: Un [lac] de soupe
+      texte: Une étendue d'eau brûlante de soupe aux légumes, avec des îles de croûtons. Le reflet des montagnes
+        de purée se mélange à la vapeur.
+    question_fin: Quel paysage tu *mangerais* en premier, sans hésiter ?
+  sujet: Paysages célèbres reconstruits en nourriture à taille réelle
+  legende: 'Et si la planète était un buffet géant ? 🍽️
+
+
+    Des montagnes de fromage, une muraille de nougat, une cascade de sirop : on imagine des paysages reconstruits
+    en nourriture, à taille réelle. Ton estomac va adorer, ton dentiste moins.
+
+
+    Les dernières slides sont les plus gourmandes… et les plus dangereuses pour ta diète 👀
+
+
+    Tu choisis quel paysage pour ton premier repas ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour pour ne jamais oublier le paysage qui te fait saliver.
+
+
+    📤 Partage-le à un ami, parce qu''il y a forcément un ami qui a faim à cette heure-ci 🤤.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #insolite #absurde #nourriture'
+  medias:
+  - medias/2026-12-07/2026-12-13_1700_carro/01.jpg
+  - medias/2026-12-07/2026-12-13_1700_carro/02.jpg
+  - medias/2026-12-07/2026-12-13_1700_carro/03.jpg
+  - medias/2026-12-07/2026-12-13_1700_carro/04.jpg
+  - medias/2026-12-07/2026-12-13_1700_carro/05.jpg
+  - medias/2026-12-07/2026-12-13_1700_carro/06.jpg
+  - medias/2026-12-07/2026-12-13_1700_carro/07.jpg
+  - medias/2026-12-07/2026-12-13_1700_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-13_1700_carro/01.jpg
+- id: 2026-12-13_2000_carro
+  jour: dimanche
+  date: '2026-12-13'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Ce que tu faisais quand il n'y avait pas internet à la maison
+  contenu:
+    titre_couverture: Avant le [Wi-Fi], on *survivait* autrement
+    sous_titre: Ce que tu faisais quand la maison n'était pas connectée
+    slides:
+    - titre: '[Annuaire] et *papier* glacé'
+      texte: Avant les moteurs de recherche, tu ouvrais les pages jaunes pour trouver un plombier. Le doigt glissait
+        de ligne en ligne, sans aucune notification.
+    - titre: Le *répondeur* était ton oracle
+      texte: Pas de message ? Tu rappelais plus tard, et tu écoutais la cassette du répondeur en espérant une voix
+        familière. Le suspense tenait tout l'après-midi.
+    - titre: Tu *mémorisais* les numéros
+      texte: Sans répertoire dans ta poche, tu retenais par cœur le numéro de tes copains. Beaucoup d'ados, à l'époque,
+        en connaissaient une bonne dizaine de tête, c'est en tout cas ce qu'on se rappelle.
+    - titre: Le *plan* papier sauvait les vacances
+      texte: Sur la route, c'était une carte routière dépliée sur les genoux. Le passager devenait copilote, et
+        se tromper de sortie faisait partie du voyage.
+    - titre: Le *ciné maison* se louait
+      texte: Pour un film le soir, il fallait aller au vidéoclub, choisir une cassette et la rapporter avant minuit.
+        Le retard se payait, et le rembobinage était une règle sacrée.
+    - titre: Tu *attendais* vraiment
+      texte: 'Une photo prenait des jours : pellicule, développement, puis enveloppe. Tu ne voyais le résultat qu''une
+        fois rentré, et les surprises étaient souvent floues.'
+    question_fin: Lequel te manque le plus *vraiment* ?
+  sujet: Ce qu'on faisait sans internet à la maison, 1985-2005
+  legende: 'Tu savais retrouver un plombier sans téléphone intelligent ? 📖
+
+
+    Pages jaunes, répondeur, carte routière : la vie sans écran avait ses propres règles. Certaines étaient plus
+    débrouillardes qu''on ne le croit.
+
+
+    La dernière slide est celle qui fait le plus soupirer les anciens 👀
+
+
+    Quel souvenir de ta maison sans internet te revient en premier ? 💬
+
+
+    💾 Enregistre ce carrousel pour le jour où tu veux expliquer à un ado comment ça marchait 📌.
+
+
+    📤 Partage-le à un ami, à celui qui connaît encore des numéros par cœur 📞.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #souvenirs #culturegenerale #annees2000'
+  medias:
+  - medias/2026-12-07/2026-12-13_2000_carro/01.jpg
+  - medias/2026-12-07/2026-12-13_2000_carro/02.jpg
+  - medias/2026-12-07/2026-12-13_2000_carro/03.jpg
+  - medias/2026-12-07/2026-12-13_2000_carro/04.jpg
+  - medias/2026-12-07/2026-12-13_2000_carro/05.jpg
+  - medias/2026-12-07/2026-12-13_2000_carro/06.jpg
+  - medias/2026-12-07/2026-12-13_2000_carro/07.jpg
+  - medias/2026-12-07/2026-12-13_2000_carro/08.jpg
+  couverture: medias/2026-12-07/2026-12-13_2000_carro/01.jpg
+- id: 2026-12-13_2100_video
+  jour: dimanche
+  date: '2026-12-13'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Gravité inversée une minute dans le quotidien'
+  accroche: Et si la [PISCINE] tombait *à l'envers* ?
+  legende: 'Gravité inversée, version quotidien : tu la vois venir ? 🌀
+
+
+    Quel objet du quotidien tu voudrais voir flotter en premier, et pourquoi ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #culturegenerale #curiosites #gravite #insolite #reels'
+  medias:
+  - medias/2026-12-07/2026-12-13_2100_video/reel.mp4
+  couverture: medias/2026-12-07/2026-12-13_2100_video/couverture.jpg
+  source: 2026-12-13_0800_carro
