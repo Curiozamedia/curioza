@@ -9,7 +9,7 @@
 semaine: '2026-12-14'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-07T09:35
+genere_le: 2026-12-08T11:53
 posts:
 - id: 2026-12-14_0800_carro
   jour: lundi
@@ -357,3 +357,359 @@ posts:
   - medias/2026-12-14/2026-12-14_2100_video/reel.mp4
   couverture: medias/2026-12-14/2026-12-14_2100_video/couverture.jpg
   source: 2026-12-14_1400_carro
+- id: 2026-12-15_0800_carro
+  jour: mardi
+  date: '2026-12-15'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des paysages célèbres reconstruits en nourriture, à taille réelle
+  contenu:
+    titre_couverture: Et si on pouvait [MANGER] un paysage à *taille réelle* ?
+    sous_titre: 'Culture G & curiosités : le buffet le plus absurde du monde'
+    slides:
+    - titre: '[FALAISE] en *croissant*'
+      texte: 'Imagine une falaise de croissants dorés, pas un gâteau décoratif : une roche feuilletée qui s''effrite
+        sous le vent. Le beurre fait office de ciment.'
+    - titre: Une *forêt* de spaghettis
+      texte: Des pins géants faits de spaghettis al dente, plantés sur une colline de parmesan râpé. Le vent fait
+        onduler les branches comme des nouilles dans l'eau bouillante.
+    - titre: Un *lac* de sauce tomate
+      texte: 'Un lac rouge profond, lisse comme un miroir, entouré de rochers de mozzarella fondue. Question : qui
+        ose plonger le premier ?'
+    - titre: Des *montagnes* de pain
+      texte: Des pics enneigés remplacés par des miches de pain bien dorées, saupoudrées de farine comme de la neige
+        fraîche. Et si le sommet le plus haut ressemblait à une baguette géante ?
+    - titre: Une *plage* de sucre
+      texte: Un désert blanc de sucre glace qui craque sous les pas, avec des dunes d'amandes effilées. Le genre
+        de paysage qu'on n'ose pas piétiner.
+    question_fin: Lequel te donne le plus *faim* ou le plus *mal à l'aise* ?
+  sujet: Paysages imaginaires reconstruits en nourriture à taille réelle
+  legende: 'Et si la Terre était un buffet géant ? 🥐
+
+
+    Des falaises de croissants, une forêt de spaghettis, un lac de sauce tomate : on imagine des paysages reconstruits
+    en version comestible, à taille réelle. Le genre d''idée absurde qui donne faim et envie de réfléchir en même
+    temps.
+
+
+    La dernière slide est la plus sucrée, et la plus difficile à piétiner 👀
+
+
+    Tu croquerais dans quel paysage en premier ? 🍽️
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces paysages le jour où tu as faim 🥖.
+
+
+    📤 Partage-le à un ami, qu''il choisisse son paysage à dévorer 😋.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #absurde #insolite #nourriture'
+  medias:
+  - medias/2026-12-14/2026-12-15_0800_carro/01.jpg
+  - medias/2026-12-14/2026-12-15_0800_carro/02.jpg
+  - medias/2026-12-14/2026-12-15_0800_carro/03.jpg
+  - medias/2026-12-14/2026-12-15_0800_carro/04.jpg
+  - medias/2026-12-14/2026-12-15_0800_carro/05.jpg
+  - medias/2026-12-14/2026-12-15_0800_carro/06.jpg
+  - medias/2026-12-14/2026-12-15_0800_carro/07.jpg
+  couverture: medias/2026-12-14/2026-12-15_0800_carro/01.jpg
+- id: 2026-12-15_1100_carro
+  jour: mardi
+  date: '2026-12-15'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les métiers et commerces qui ont disparu de nos rues
+  contenu:
+    titre_couverture: Ces [métiers] qui *peuplaient* nos rues il y a longtemps
+    sous_titre: 'Tu as déjà vu un rémouleur ? Spoiler : ton grand-père, lui, oui.'
+    slides:
+    - titre: LE [RÉMOULEUR] AMBULANT
+      texte: Il passait dans les rues avec sa meule au pied et aiguisait couteaux et ciseaux sur place. Aujourd'hui,
+        *ton couteau* finit souvent à la poubelle plutôt que d'être affûté, à mon avis.
+    - titre: LA [CABINE] TÉLÉPHONIQUE
+      texte: 'Pour appeler de la rue, il fallait trouver une cabine et glisser des pièces. Pas de carte, pas d''écran
+        : juste une *attente* et un combiné froid.'
+    - titre: LE [VIDÉOCLUB] DE QUARTIER
+      texte: On y louait une cassette pour le week-end, et on la rembobinait avant de la rendre. Les rayons formaient
+        un petit royaume de jaquettes colorées.
+    - titre: L'ÉPICIER *DU COIN* ET SA BALANCE
+      texte: Il pesait les haricots sur une balance à plateaux et notait tout sur un carnet. Le *crédit* à la semaine
+        était une règle non écrite de la petite boutique.
+    question_fin: Lequel de ces métiers t'a le plus *manqué* sans que tu t'en rendes compte ?
+  sujet: Métiers et commerces disparus de nos rues, angle surprenant
+  legende: 'Tu as déjà vu un rémouleur passer dans ta rue ? 🔪
+
+
+    Aiguiseur ambulant, cabine téléphonique, vidéoclub, épicier qui notait tout dans un carnet : ces métiers et
+    commerces ont disparu peu à peu, sans prévenir. Certains se souviennent encore de leur passage, d''autres pas
+    du tout.
+
+
+    La dernière slide est celle qui fait le plus mal au portefeuille de nos parents 👀
+
+
+    Tu en as connu combien, toi ? 💬
+
+
+    💾 Enregistre ce carrousel pour pour le retrouver le jour où tu raconteras ces souvenirs à quelqu''un de plus
+    jeune.
+
+
+    📤 Partage-le à un ami, à quelqu''un de la génération de nos parents qui va forcément reconnaître ces rues.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #culturegenerale #souvenirs #histoiredefrance'
+  medias:
+  - medias/2026-12-14/2026-12-15_1100_carro/01.jpg
+  - medias/2026-12-14/2026-12-15_1100_carro/02.jpg
+  - medias/2026-12-14/2026-12-15_1100_carro/03.jpg
+  - medias/2026-12-14/2026-12-15_1100_carro/04.jpg
+  - medias/2026-12-14/2026-12-15_1100_carro/05.jpg
+  - medias/2026-12-14/2026-12-15_1100_carro/06.jpg
+  couverture: medias/2026-12-14/2026-12-15_1100_carro/01.jpg
+- id: 2026-12-15_1300_devin
+  jour: mardi
+  date: '2026-12-15'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 6 + 8 × 9 − 2 = ?'
+  reponse: '76 (piège : 124)'
+  legende: 'La réponse n''est pas 124 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-14/2026-12-15_1300_devin/reel.mp4
+  couverture: medias/2026-12-14/2026-12-15_1300_devin/couverture.jpg
+- id: 2026-12-15_1400_carro
+  jour: mardi
+  date: '2026-12-15'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Petites habitudes qui changent une journée (avec explication simple)
+  contenu:
+    titre_couverture: Ta journée tient à [trois] *petits gestes* qui te jouent des tours
+    sous_titre: Psychologie du quotidien, version sans prise de tête
+    slides:
+    - titre: '[Le] *premier geste* du matin'
+      texte: Ton humeur de la journée se joue peut-être dans les *dix premières minutes*. Un verre d'eau et la lumière
+        du jour, c'est un début qui peut changer le ton, à tester.
+    - titre: Le piège du *téléphone au lit*
+      texte: Attraper son téléphone avant de se lever lance une petite décision en boucle. Tu finis souvent par
+        scroller au lieu de bouger, et ta tête se réveille *à moitié*.
+    - titre: Pourquoi la *chaise* compte
+      texte: À mon avis, ton cerveau associe un lieu à une action. Si ton bureau ne sert qu'au travail, tu seras
+        peut-être moins tenté de *procrastiner* en t'y installant.
+    - titre: Le *mini-rituel* qui calme
+      texte: Trois respirations lentes avant une tâche difficile, ça peut envoyer un signal de calme au corps. C'est
+        simple, gratuit, et ça vaut le coup d'essayer pour *reprendre la main*.
+    - titre: La règle des *deux minutes*
+      texte: Si une tâche prend moins de deux minutes, fais-la tout de suite. Ça évite que les petites choses s'accumulent
+        et *pèsent* sur ton esprit toute la journée.
+    question_fin: Laquelle de ces habitudes tu ne *tiens* pas encore ?
+  sujet: Petites habitudes qui changent une journée, expliquées simplement
+  legende: 'Ta journée commence peut-être par une erreur que tu ne vois pas 👀
+
+
+    Un verre d''eau, ton téléphone au lit, une chaise qui te pousse à procrastiner... Ce sont de petits détails,
+    mais ils peuvent faire basculer ta journée. On décortique chaque mécanisme avec un conseil concret.
+
+
+    La dernière slide change la façon dont tu gères tes tâches, et elle tient en une règle de deux minutes 👀
+
+
+    Quelle habitude tu vas tester demain matin ? 🤔
+
+
+    💾 Enregistre ce carrousel pour les tester une par une pendant une semaine.
+
+
+    📤 Partage-le à un ami, celui qui scrolle au lit depuis trop longtemps 📱.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #psychologie #cerveau #habitudes #culturegenerale #developpementpersonnel'
+  medias:
+  - medias/2026-12-14/2026-12-15_1400_carro/01.jpg
+  - medias/2026-12-14/2026-12-15_1400_carro/02.jpg
+  - medias/2026-12-14/2026-12-15_1400_carro/03.jpg
+  - medias/2026-12-14/2026-12-15_1400_carro/04.jpg
+  - medias/2026-12-14/2026-12-15_1400_carro/05.jpg
+  - medias/2026-12-14/2026-12-15_1400_carro/06.jpg
+  - medias/2026-12-14/2026-12-15_1400_carro/07.jpg
+  couverture: medias/2026-12-14/2026-12-15_1400_carro/01.jpg
+- id: 2026-12-15_1700_carro
+  jour: mardi
+  date: '2026-12-15'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Ce qui se passerait si une seule règle de la nature changeait (plus de nuit, pluie vers le haut, mer
+    solide)
+  contenu:
+    titre_couverture: Et si la [gravité] s'arrêtait le temps d'un *mardi* ?
+    sous_titre: Une seule règle change, tout le reste dérape
+    slides:
+    - titre: LE [SOLEIL] RESTE *ALLUMÉ*
+      texte: Imagine une nuit qui ne tombe jamais. Les *oiseaux* chanteraient sans arrêt, et ton réveil sonnerait
+        pour rien.
+    - titre: L'EAU VA *VERS LE CIEL*
+      texte: Et si la pluie remontait ? Les nuages se viderraient dans l'espace, et tes *parapluies* deviendraient
+        des objets de collection.
+    - titre: LA MER DEVIENT [SOLIDE]
+      texte: Imagine une mer de verre bleu-gris, des vagues figées en pleine course. Les mouettes pourraient marcher,
+        et les bateaux resteraient *coincés* dans la glace.
+    - titre: LES ARBRES *MARCHENT*
+      texte: Et si les racines se détachaient du sol ? La forêt traverserait la route chaque matin, et le *cadastre*
+        deviendrait un vrai casse-tête.
+    - titre: LE LAIT *NE TOMBE* PLUS
+      texte: Imagine un verre renversé qui flotte en l'air sans jamais toucher la table. Ton petit-déjeuner deviendrait
+        une *sculpture* qui défie la logique.
+    question_fin: Laquelle de ces règles *casserait* ta journée en premier ?
+  sujet: 'Une seule règle de la nature change : scénarios absurdes'
+  legende: 'Et si une seule règle de la nature changeait ? 🌍
+
+
+    De la nuit qui ne tombe jamais à la mer qui devient solide, un seul changement suffit à tout dérégler. Swipe
+    pour voir jusqu''où ça part en vrille.
+
+
+    La dernière slide change ta façon de voir ton petit-déjeuner 👀
+
+
+    Tu choisis quel scénario, la pluie vers le haut ou la mer solide ? 💬
+
+
+    💾 Enregistre ce carrousel pour retrouver ces scénarios quand tu refais le monde à table.
+
+
+    📤 Partage-le à un ami, il rira avec toi de la nuit qui ne finit jamais.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #saviezvous #imagination'
+  medias:
+  - medias/2026-12-14/2026-12-15_1700_carro/01.jpg
+  - medias/2026-12-14/2026-12-15_1700_carro/02.jpg
+  - medias/2026-12-14/2026-12-15_1700_carro/03.jpg
+  - medias/2026-12-14/2026-12-15_1700_carro/04.jpg
+  - medias/2026-12-14/2026-12-15_1700_carro/05.jpg
+  - medias/2026-12-14/2026-12-15_1700_carro/06.jpg
+  - medias/2026-12-14/2026-12-15_1700_carro/07.jpg
+  couverture: medias/2026-12-14/2026-12-15_1700_carro/01.jpg
+- id: 2026-12-15_2000_carro
+  jour: mardi
+  date: '2026-12-15'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: L'origine d'expressions françaises que tu dis tous les jours
+  contenu:
+    titre_couverture: Tu dis ça tous les jours, mais tu sais [d'où] *ça vient* ?
+    sous_titre: Les expressions françaises et leur histoire souvent floue
+    slides:
+    - titre: '[Poser] un lapin'
+      texte: Ça veut dire briser un rendez-vous amoureux sans prévenir. Certains pensent que l'expression vient
+        d'une époque où l'on envoyait un lapin mort à quelqu'un, mais c'est une *hypothèse*, pas une certitude.
+    - titre: Avoir *la gueule de bois*
+      texte: L'expression parle du mal de tête du lendemain de fête. Son origine exacte reste *discutée*, donc on
+        garde le doute.
+    - titre: Mettre les *pieds dans le plat*
+      texte: Ça veut dire aborder un sujet délicat sans précaution. L'expression est ancienne et sa trace exacte
+        est *floue*, mais l'image du plat renversé à table est parlante.
+    - titre: Avoir un *poil* dans la main
+      texte: Ça décrit quelqu'un de paresseux, qui ne bouge pas le petit doigt. Pour nous, l'idée d'une main si
+        peu active qu'un poil y pousse est une *image drôle*, pas une origine documentée.
+    question_fin: Laquelle de ces expressions tu utilisais sans [savoir] d'où elle venait ?
+  sujet: Origine surprenante d'expressions françaises du quotidien
+  legende: 'Tu dis ça tous les jours, mais tu connais son histoire ? 🤔
+
+
+    On passe en revue quelques expressions françaises du quotidien et leurs origines souvent floues. Certaines ont
+    une piste plausible, d''autres ne sont que des hypothèses, et on te dit laquelle est laquelle.
+
+
+    Dans la dernière slide, une expression qu''on utilise pour se moquer de la paresse a une explication plus bizarre
+    que prévu 👀
+
+
+    Tu connais l''origine d''une expression que tu dis souvent ? 💬
+
+
+    💾 Enregistre ce carrousel pour pour la ressortir au prochain repas de famille et impressionner tout le monde.
+
+
+    📤 Partage-le à un ami, à celui qui dit « pieds dans le plat » à chaque dîner 🍽️.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #expressionsfrancaises #curiosites #histoirefrancaise #anecdotes'
+  medias:
+  - medias/2026-12-14/2026-12-15_2000_carro/01.jpg
+  - medias/2026-12-14/2026-12-15_2000_carro/02.jpg
+  - medias/2026-12-14/2026-12-15_2000_carro/03.jpg
+  - medias/2026-12-14/2026-12-15_2000_carro/04.jpg
+  - medias/2026-12-14/2026-12-15_2000_carro/05.jpg
+  - medias/2026-12-14/2026-12-15_2000_carro/06.jpg
+  couverture: medias/2026-12-14/2026-12-15_2000_carro/01.jpg
+- id: 2026-12-15_2100_video
+  jour: mardi
+  date: '2026-12-15'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Paysages imaginaires reconstruits en nourriture à taille réelle'
+  accroche: Une [FALAISE] en *croissant* te fait déjà rêver ?
+  legende: 'Une falaise en croissant, ça existe dans ta tête… et maintenant à l''écran 🥐
+
+
+    Tu irais vivre dans quel paysage comestible : la falaise en croissant ou la forêt de spaghettis ? 🍝
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #food #imagination #insolite'
+  medias:
+  - medias/2026-12-14/2026-12-15_2100_video/reel.mp4
+  couverture: medias/2026-12-14/2026-12-15_2100_video/couverture.jpg
+  source: 2026-12-15_0800_carro
