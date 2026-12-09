@@ -9,7 +9,7 @@
 semaine: '2026-12-14'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-08T11:53
+genere_le: 2026-12-09T12:32
 posts:
 - id: 2026-12-14_0800_carro
   jour: lundi
@@ -713,3 +713,362 @@ posts:
   - medias/2026-12-14/2026-12-15_2100_video/reel.mp4
   couverture: medias/2026-12-14/2026-12-15_2100_video/couverture.jpg
   source: 2026-12-15_0800_carro
+- id: 2026-12-16_0800_carro
+  jour: mercredi
+  date: '2026-12-16'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les petites choses que ton cerveau fait pour te protéger sans te prévenir
+  contenu:
+    titre_couverture: Ton cerveau [triche] pour te *protéger* sans te prévenir
+    sous_titre: Les petits mécanismes qui décident à ta place
+    slides:
+    - titre: Le [filtre] des mauvaises nouvelles
+      texte: Ton cerveau *oublie* plus vite les souvenirs désagréables que les neutres. Ce n'est pas de la magie,
+        c'est un tri automatique pour éviter de ruminer.
+    - titre: Le *raccourci* qui te fait sursauter
+      texte: 'Face à un bruit soudain, ton cerveau réagit avant de réfléchir. Il privilégie la vitesse sur la précision
+        : mieux vaut sursauter pour rien que rater le danger.'
+    - titre: Le [pilote] automatique des habitudes
+      texte: Quand un geste se répète, ton cerveau le déplace vers le mode automatique. Tu économises de l'énergie,
+        mais tu peux aussi *ne plus rien remarquer* autour de toi.
+    - titre: Le *mensonge* de la mémoire
+      texte: 'Ton cerveau réécrit parfois tes souvenirs pour les rendre plus cohérents. Résultat : tu peux être
+        sûr de quelque chose qui n''est pas tout à fait exact.'
+    - titre: Le [conseil] concret à tester
+      texte: 'Avant une décision importante, note ce que tu ressens sans filtre. Relis-le deux jours plus tard :
+        ton cerveau de protection se fait souvent entendre en premier, pas toujours le plus juste.'
+    question_fin: Lequel de ces mécanismes t'a le plus *surpris* ?
+  sujet: Mécanismes cachés du cerveau qui te protègent à ton insu
+  legende: 'Ton cerveau décide parfois à ta place, et tu ne l''as pas vu venir 🧠
+
+
+    Filtre des souvenirs, sursaut réflexe, pilote automatique : cinq petits mécanismes que tu subis chaque jour.
+    Chacun a une logique cachée, et un conseil simple pour mieux le gérer.
+
+
+    La dernière slide change la façon dont tu prends tes décisions 👀
+
+
+    Tu t''es reconnu dans lequel ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour relire le conseil de la dernière slide avant ta prochaine grosse décision.
+
+
+    📤 Partage-le à un ami, il se demandera sûrement pourquoi il sursaute pour rien 😅.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #psychologie #cerveau #culturegenerale #curiosites #biais'
+  medias:
+  - medias/2026-12-14/2026-12-16_0800_carro/01.jpg
+  - medias/2026-12-14/2026-12-16_0800_carro/02.jpg
+  - medias/2026-12-14/2026-12-16_0800_carro/03.jpg
+  - medias/2026-12-14/2026-12-16_0800_carro/04.jpg
+  - medias/2026-12-14/2026-12-16_0800_carro/05.jpg
+  - medias/2026-12-14/2026-12-16_0800_carro/06.jpg
+  - medias/2026-12-14/2026-12-16_0800_carro/07.jpg
+  couverture: medias/2026-12-14/2026-12-16_0800_carro/01.jpg
+- id: 2026-12-16_1100_carro
+  jour: mercredi
+  date: '2026-12-16'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Phénomènes de la nature qui semblent truqués mais sont réels
+  contenu:
+    titre_couverture: 'Ce [ciel] est *vrai*, promis : 6 phénomènes qui font croire à un montage'
+    sous_titre: Swipe si tu oses y croire
+    slides:
+    - titre: Le lac [rose] du Sénégal
+      texte: 'Le lac Retba, près de Dakar, peut virer au rose vif. Une piste : une algue, la *Dunaliella salina*,
+        produit un pigment rouge quand l''eau est très salée.'
+    - titre: Les *arcs-en-ciel* de nuit
+      texte: La Lune peut parfois créer un arc lumineux, un arc-en-ciel lunaire, quand sa lumière traverse des gouttes
+        de pluie. Il paraît pâle, presque blanc.
+    - titre: Des nuages *en forme d'ondes*
+      texte: Les nuages en rouleaux, appelés nuages de Kelvin-Helmholtz, ressemblent à des vagues figées dans le
+        ciel. Ils naissent quand deux couches d'air glissent à des vitesses différentes.
+    - titre: Le lac qui [tourne] tout seul
+      texte: Sur certains lacs gelés, des bulles de gaz coincées sous la glace peuvent créer des formes étranges.
+        Pour nous, le phénomène reste en partie mystérieux, et c'est ce qui le rend fascinant.
+    - titre: Les *cascades* qui remontent
+      texte: Sur certaines photos, des cascades semblent couler vers le haut sous de fortes rafales de vent. En
+        réalité, l'eau est simplement dispersée et emportée par le souffle, comme une illusion d'optique.
+    - titre: La mer qui se [coupe] en deux
+      texte: Sur certaines côtes, à marée très basse, un banc de sable peut apparaître et relier une île à la terre
+        ferme. Un spectacle qui donne l'impression que la mer s'écarte.
+    question_fin: Lequel te semble le plus *faux* alors qu'il est *vrai* ?
+  sujet: Phénomènes naturels qui semblent truqués mais sont réels
+  legende: 'Non, ce n''est pas un filtre 🌈
+
+
+    Lac rose, arc-en-ciel lunaire, nuages en vagues figées : la nature en fait des tonnes. Swipe pour voir ce qui
+    ressemble à un montage et ne l''est pas.
+
+
+    La dernière slide te fera douter de la marée elle-même 👀
+
+
+    Tu aurais parié que c''était truqué lequel ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces faits quand un ami dira que c''est photoshop.
+
+
+    📤 Partage-le à un ami, il pensera que tu inventes encore des trucs 😏.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #nature #insolite #saviezvous'
+  medias:
+  - medias/2026-12-14/2026-12-16_1100_carro/01.jpg
+  - medias/2026-12-14/2026-12-16_1100_carro/02.jpg
+  - medias/2026-12-14/2026-12-16_1100_carro/03.jpg
+  - medias/2026-12-14/2026-12-16_1100_carro/04.jpg
+  - medias/2026-12-14/2026-12-16_1100_carro/05.jpg
+  - medias/2026-12-14/2026-12-16_1100_carro/06.jpg
+  - medias/2026-12-14/2026-12-16_1100_carro/07.jpg
+  - medias/2026-12-14/2026-12-16_1100_carro/08.jpg
+  couverture: medias/2026-12-14/2026-12-16_1100_carro/01.jpg
+- id: 2026-12-16_1300_devin
+  jour: mercredi
+  date: '2026-12-16'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 7 + 7 × 7 − 7 = ?'
+  reponse: '49 (piège : 91)'
+  legende: 'La réponse n''est pas 91 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-14/2026-12-16_1300_devin/reel.mp4
+  couverture: medias/2026-12-14/2026-12-16_1300_devin/couverture.jpg
+- id: 2026-12-16_1400_carro
+  jour: mercredi
+  date: '2026-12-16'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des insectes agrandis à taille humaine dans des scènes banales du quotidien (dérangeant-drôle)
+  contenu:
+    titre_couverture: Et si les [insectes] débarquaient à *taille humaine* dans ta vie de tous les jours ?
+    sous_titre: Le carrousel qui te fera regarder ta cuisine autrement
+    slides:
+    - titre: Le [facteur] à six pattes
+      texte: Imagine un facteur de la taille d'un humain, avec six pattes et des antennes qui *frétillent*. Il pose
+        ton colis devant la porte sans jamais sonner.
+    - titre: Le *bourdon* au [guichet]
+      texte: Un bourdon géant fait la queue à la poste, bruyant et impatient. Personne ne lui dit rien, tout le
+        monde s'écarte en *silence*.
+    - titre: Une [araignée] dans la baignoire
+      texte: Tu ouvres le robinet, et une araignée de la taille d'un chat remonte lentement le bord. Elle attend
+        son *tour* pour la douche.
+    - titre: Le *fourmi-livreur* du supermarché
+      texte: Une colonne de fourmis géantes transporte les courses sur leur dos, en file bien alignée. Elles ne
+        lâchent jamais un sac de *pâtes*.
+    - titre: Le [mille-pattes] dans le métro
+      texte: Un mille-pattes géant glisse entre les sièges de la rame de 8 h. Il a un *abonnement* et une place
+        en vitre près de la fenêtre.
+    question_fin: Lequel t'a mis le plus *mal à l'aise* ?
+  sujet: Insectes géants à taille humaine dans le quotidien
+  legende: 'Ta coccinelle du petit-déj'' pourrait bien être énorme 🐞
+
+
+    On imagine les insectes à taille humaine et les scènes du quotidien deviennent soudain très bizarres. Facteur,
+    poste, salle de bain, supermarché : aucun endroit n''est à l''abri. Swipe si tu oses.
+
+
+    La dernière slide se passe dans le métro, et il y a un ticket de contrôle qui pose problème 👀
+
+
+    Tu prendrais le métro à côté du mille-pattes ou tu changerais de wagon ? 🐛
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ne plus jamais ouvrir la baignoire sans regarder 🛁.
+
+
+    📤 Partage-le à un ami, pour qu''il regarde sa cuisine avec méfiance ce soir 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #absurde #ettesi'
+  medias:
+  - medias/2026-12-14/2026-12-16_1400_carro/01.jpg
+  - medias/2026-12-14/2026-12-16_1400_carro/02.jpg
+  - medias/2026-12-14/2026-12-16_1400_carro/03.jpg
+  - medias/2026-12-14/2026-12-16_1400_carro/04.jpg
+  - medias/2026-12-14/2026-12-16_1400_carro/05.jpg
+  - medias/2026-12-14/2026-12-16_1400_carro/06.jpg
+  - medias/2026-12-14/2026-12-16_1400_carro/07.jpg
+  couverture: medias/2026-12-14/2026-12-16_1400_carro/01.jpg
+- id: 2026-12-16_1700_carro
+  jour: mercredi
+  date: '2026-12-16'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les règles de la cour de récré que tout le monde connaissait
+  contenu:
+    titre_couverture: Les [LOIS] *secrètes* de la cour de récré
+    sous_titre: Celles que tout le monde connaissait sans jamais les écrire
+    slides:
+    - titre: LE [PREMIER] DU BALLON
+      texte: Un ballon qui sort du terrain, à tous les coups c'est le premier qui le ramasse qui le garde. Sauf
+        si quelqu'un l'a vu partir avant. Personne ne discutait, on laissait filer.
+    - titre: LA *ligne* INTERDITE
+      texte: 'Le goudron était découpé en zones invisibles : les grands au centre, les petits sur les bords. Franchir
+        la mauvaise *frontière* valait une humiliation immédiate.'
+    - titre: LE [PACTE] DU MARRON
+      texte: Échanger une bille contre un marron ou une gomme sans contrat écrit, c'était de la *loi* pure. Tricher,
+        c'était se faire bannir pour la semaine.
+    - titre: LE *silence* DU GOÛTER
+      texte: 'Partager sa tartine se négociait en silence : tu offrais un morceau, on te rendait un service plus
+        tard. Refuser, c''était devenir *infréquentable*.'
+    - titre: LA *règle* QUI TOMBAIT
+      texte: Un ballon touché par un élastique du CM2 ne se discutait pas, et tout le monde le savait. Le premier
+        qui disait « c'est pas juste » perdait *tout* crédit.
+    question_fin: Laquelle de ces *lois* tu appliquais sans jamais te poser de question ?
+  sujet: Règles non écrites de la cour de récré, 1985-2005
+  legende: 'Tu connaissais ces règles sans que personne ne les écrive 🏫
+
+
+    Ballon perdu, frontières invisibles, troc de billes : la cour de récré avait sa propre justice. Swipe pour retrouver
+    les lois que tu appliquais sans réfléchir.
+
+
+    La dernière règle est celle qui faisait pleurer les plus petits 👀
+
+
+    Tu en avais une que tout le monde suivait dans ta cour ? 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu veux replonger dans ta cour d''école.
+
+
+    📤 Partage-le à un ami, il va reconnaître sa cour d''école en deux slides.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #recreation #souvenirsdenfance #culturegenerale'
+  medias:
+  - medias/2026-12-14/2026-12-16_1700_carro/01.jpg
+  - medias/2026-12-14/2026-12-16_1700_carro/02.jpg
+  - medias/2026-12-14/2026-12-16_1700_carro/03.jpg
+  - medias/2026-12-14/2026-12-16_1700_carro/04.jpg
+  - medias/2026-12-14/2026-12-16_1700_carro/05.jpg
+  - medias/2026-12-14/2026-12-16_1700_carro/06.jpg
+  - medias/2026-12-14/2026-12-16_1700_carro/07.jpg
+  couverture: medias/2026-12-14/2026-12-16_1700_carro/01.jpg
+- id: 2026-12-16_2000_carro
+  jour: mercredi
+  date: '2026-12-16'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : le travail et les pauses'
+  contenu:
+    titre_couverture: 'LE DUEL [FRANCE] VS *JAPON* : QUI PREND LA MEILLEURE PAUSE ?'
+    sous_titre: Le travail et les pauses, sans règles écrites
+    slides:
+    - titre: '[PAUSE] CAFÉ OU *SIESTE* ?'
+      texte: En France, on prend souvent sa pause café debout, entre deux discussions. Au Japon, certains salariés
+        semblent préférer la sieste assise à leur bureau. Et si c'était plus malin ?
+    - titre: '*PAUSE* POUR LE CERVEAU'
+      texte: 'Certains spécialistes parlent de micro-pauses pour aider la concentration. Pas besoin de tout quitter
+        : une minute de regard au loin, à mon avis, peut déjà faire du bien.'
+    - titre: '[RYTHME] DES PAUSES *COLLECTIVES*'
+      texte: Dans certaines entreprises japonaises, on organise parfois des étirements collectifs. En France, on
+        préfère souvent la pause clope ou le bavardage au couloir. Chacun son rituel !
+    - titre: '*PAUSE* : LEQUEL EST LE VRAI *GAGNANT* ?'
+      texte: 'Pas de champion absolu, à mon avis : chacun a sa façon de recharger les batteries. La vraie question,
+        c''est celle que tu te poses déjà au bureau.'
+    question_fin: Et toi, tu fais quoi de ta [PAUSE] au travail ?
+  sujet: 'Le duel France vs Japon : le travail et les pauses'
+  legende: 'Café debout ou sieste assise ? ☕😴
+
+
+    Le duel France vs Japon version bureau : on compare nos pauses, du café debout aux étirements collectifs. Tu
+    vas peut-être te reconnaître dans l''un des deux camps.
+
+
+    Le dernier slide te réserve une surprise sur la pause parfaite 👀
+
+
+    Quelle est ta pause préférée au boulot : café, cigarette ou sieste ? 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces idées la prochaine fois que tu auras besoin d''une vraie pause.
+
+
+    📤 Partage-le à un ami, il pourra enfin justifier sa pause café de 20 minutes 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #japon #travail'
+  medias:
+  - medias/2026-12-14/2026-12-16_2000_carro/01.jpg
+  - medias/2026-12-14/2026-12-16_2000_carro/02.jpg
+  - medias/2026-12-14/2026-12-16_2000_carro/03.jpg
+  - medias/2026-12-14/2026-12-16_2000_carro/04.jpg
+  - medias/2026-12-14/2026-12-16_2000_carro/05.jpg
+  - medias/2026-12-14/2026-12-16_2000_carro/06.jpg
+  couverture: medias/2026-12-14/2026-12-16_2000_carro/01.jpg
+- id: 2026-12-16_2100_video
+  jour: mercredi
+  date: '2026-12-16'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'piano émotion ou cinématique — dans l''app : choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: vie
+  sujet: 'Vidéo IA : Mécanismes cachés du cerveau qui te protègent à ton insu'
+  accroche: Ton cerveau [trie] tes pensées en *secret* !
+  legende: 'Ton cerveau fait le tri sans te demander, et ça te protège 🧠✨
+
+
+    Lequel de ces mécanismes t''a le plus surpris : le filtre, le pilote automatique ou le mensonge de la mémoire
+    ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cerveau #curiosites #culturegenerale #psychologie #saviezvous'
+  medias:
+  - medias/2026-12-14/2026-12-16_2100_video/reel.mp4
+  couverture: medias/2026-12-14/2026-12-16_2100_video/couverture.jpg
+  source: 2026-12-16_0800_carro
