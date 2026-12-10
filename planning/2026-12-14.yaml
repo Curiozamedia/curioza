@@ -9,7 +9,7 @@
 semaine: '2026-12-14'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-09T12:32
+genere_le: 2026-12-10T15:25
 posts:
 - id: 2026-12-14_0800_carro
   jour: lundi
@@ -1072,3 +1072,363 @@ posts:
   - medias/2026-12-14/2026-12-16_2100_video/reel.mp4
   couverture: medias/2026-12-14/2026-12-16_2100_video/couverture.jpg
   source: 2026-12-16_0800_carro
+- id: 2026-12-17_0800_carro
+  jour: jeudi
+  date: '2026-12-17'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des métiers qui n'existent pas mais qu'on aimerait voir
+  contenu:
+    titre_couverture: Les [MÉTIERS] qui n'existent *pas* mais qu'on aimerait voir
+    sous_titre: Carrière absurde, salaire imaginaire
+    slides:
+    - titre: '[Réveilleur] de *nuages*'
+      texte: Selon nous, il devrait pousser les nuages gris hors du ciel chaque matin pour laisser le soleil faire
+        son boulot. Pas de pluie avant midi, promis.
+    - titre: Goûteur de *pluie*
+      texte: Il vérifierait si l'averse de 17 h a le goût de l'eau de source, sinon il la renverrait là-haut. Mission
+        sérieuse, mouillage garanti.
+    - titre: Arroseur de *lune*
+      texte: Et si, une fois par mois, il astiquait la lune pour qu'elle brille au-dessus des toits ? Échelle en
+        bambou, chiffon en velours, vue imprenable.
+    - titre: Déménageur de [montagnes]
+      texte: Quand une colline gêne la vue depuis le balcon, il la déplace de quelques mètres. La vue serait sûrement
+        bien meilleure, non ?
+    - titre: Nettoyeur de *tempêtes*
+      texte: 'Il passerait la serpillière sur les nuages d''orage pour les rendre gentils. Résultat rêvé : un ciel
+        de printemps en dix minutes.'
+    - titre: Accordeur de *marées*
+      texte: Il réglerait chaque vague pour qu'elle arrive pile à l'heure sur la plage. Une seconde de retard et
+        les châteaux de sable sont fichus.
+    question_fin: Lequel de ces métiers tu *embaucherais* demain matin ?
+  sujet: Métiers impossibles qu'on aimerait voir exister
+  legende: 'Tu cherches un job ? Ces métiers n''existent pas, et c''est bien dommage 🌙
+
+
+    Réveilleur de nuages, goûteur de pluie, arroseur de lune : on a imaginé six postes qu''on aimerait voir sur
+    les offres d''emploi. Chaque slide ajoute une mission encore plus absurde.
+
+
+    Le dernier métier est tellement précis qu''on se demande s''il n''a pas déjà un contrat 👀
+
+
+    Quel métier absurde aimerais-tu voir exister dans ta ville ? 💼
+
+
+    💾 Enregistre ce carrousel pour t''en servir de liste de rêves au prochain entretien d''embauche absurde.
+
+
+    📤 Partage-le à un ami, et lui demander s''il postule pour le poste de réveilleur de nuages.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #absurde #metiersinsolites #insolite'
+  medias:
+  - medias/2026-12-14/2026-12-17_0800_carro/01.jpg
+  - medias/2026-12-14/2026-12-17_0800_carro/02.jpg
+  - medias/2026-12-14/2026-12-17_0800_carro/03.jpg
+  - medias/2026-12-14/2026-12-17_0800_carro/04.jpg
+  - medias/2026-12-14/2026-12-17_0800_carro/05.jpg
+  - medias/2026-12-14/2026-12-17_0800_carro/06.jpg
+  - medias/2026-12-14/2026-12-17_0800_carro/07.jpg
+  - medias/2026-12-14/2026-12-17_0800_carro/08.jpg
+  couverture: medias/2026-12-14/2026-12-17_0800_carro/01.jpg
+- id: 2026-12-17_1100_carro
+  jour: jeudi
+  date: '2026-12-17'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les phrases que tous les parents disaient
+  contenu:
+    titre_couverture: LES [PHRASES] QUE TES PARENTS *DISAIENT* SANS Y PENSER
+    sous_titre: Ce qu'elles voulaient vraiment dire, version décodée
+    slides:
+    - titre: '[ON VERRA] ce soir'
+      texte: Quand la réponse était « on verra », ça voulait souvent dire *non*, sans la fermeture officielle. Une
+        phrase pratique pour éviter la discussion, à notre avis.
+    - titre: Tu *comprendras* plus tard
+      texte: Ce n'était pas forcément une menace, plutôt une façon de dire qu'on ne pouvait pas tout expliquer sur
+        le moment. Une phrase qui laissait souvent les enfants sur leur faim.
+    - titre: Le *goûter* avant la télé
+      texte: '« Tu regardes ça après le goûter » : une règle qui a transformé bien des tartines en négociation.
+        Et si le vrai enjeu était déjà le temps d''écran ?'
+    - titre: Va *jouer* dehors
+      texte: 'Dehors, il n''y avait pas d''écran : juste un ballon, des bruits de rue et des heures qui passaient
+        vite. Une phrase qui sonnait comme une porte qui s''ouvre.'
+    - titre: Range ta *chambre* maintenant
+      texte: 'Le fameux « tu ranges ta chambre » : on pensait que c''était une punition, mais c''était peut-être
+        surtout une leçon d''organisation, sans tableau ni coach.'
+    question_fin: Laquelle t'a le plus *marqué* dans ton enfance ?
+  sujet: Phrases que tous les parents disaient aux 85-05, version décodée
+  legende: 'Tes parents ne parlaient pas pour ne rien dire 😏
+
+
+    On les a tous entendues : « on verra », « tu comprendras plus tard », « va jouer dehors ». Ce carrousel les
+    décode une par une, avec une lecture un peu moins sérieuse que ce qu''on croyait.
+
+
+    La dernière est celle qui a fait rire toute une génération 👀
+
+
+    Quelle phrase de ta mère ou de ton père tu entends encore dans ta tête ? 😅
+
+
+    💾 Enregistre ce carrousel pour relire les phrases quand tu veux replonger dans tes 90''s.
+
+
+    📤 Partage-le à un ami, il va reconnaître sa propre enfance en deux swipes 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #enfance #culturegenerale #souvenirs'
+  medias:
+  - medias/2026-12-14/2026-12-17_1100_carro/01.jpg
+  - medias/2026-12-14/2026-12-17_1100_carro/02.jpg
+  - medias/2026-12-14/2026-12-17_1100_carro/03.jpg
+  - medias/2026-12-14/2026-12-17_1100_carro/04.jpg
+  - medias/2026-12-14/2026-12-17_1100_carro/05.jpg
+  - medias/2026-12-14/2026-12-17_1100_carro/06.jpg
+  - medias/2026-12-14/2026-12-17_1100_carro/07.jpg
+  couverture: medias/2026-12-14/2026-12-17_1100_carro/01.jpg
+- id: 2026-12-17_1300_devin
+  jour: jeudi
+  date: '2026-12-17'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 8 + 8 × 8 − 8 = ?'
+  reponse: '64 (piège : 120)'
+  legende: 'La réponse n''est pas 120 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-14/2026-12-17_1300_devin/reel.mp4
+  couverture: medias/2026-12-14/2026-12-17_1300_devin/couverture.jpg
+- id: 2026-12-17_1400_carro
+  jour: jeudi
+  date: '2026-12-17'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des maisons construites dans des endroits impossibles
+  contenu:
+    titre_couverture: Des [maisons] en *équilibre* sur des endroits où personne ne devrait dormir
+    sous_titre: Swipe si t'oses habiter là
+    slides:
+    - titre: Une [cabane] dans les *arbres* géants
+      texte: Dans l'Ouest américain, certaines cabanes sont perchées dans des séquoias géants, comme des nids pour
+        humains. Il paraît que vivre là-haut, c'est un rêve d'enfant assumé. Tu serais partant ?
+    - titre: Un [salon] sous la *mer*
+      texte: Des projets d'habitations sous-marines ont été imaginés et testés en expérimentation. Imagine prendre
+        ton café avec des poissons qui te regardent par la fenêtre.
+    - titre: Une [maison] collée à la *falaise*
+      texte: Dans certaines régions du monde, des habitations sont taillées directement dans la roche. Pas de jardin,
+        mais une vue qui claque sur la mer, à mon avis, ça vaut le coup.
+    - titre: Une [villa] sur les *nuages*
+      texte: Imagine un salon posé au-dessus des nuages, avec le tonnerre en bruit de fond. Idée absurde, mais pourquoi
+        pas pour ton prochain rêve.
+    question_fin: Laquelle de ces maisons tu [habiterais] vraiment ?
+  sujet: Maisons construites dans des endroits impossibles, angle absurde
+  legende: 'Habiter là, toi ? 🏠
+
+
+    Des cabanes dans les arbres aux maisons taillées dans la falaise, l''humanité a déjà tout tenté. Swipe pour
+    voir les endroits les plus absurdes.
+
+
+    La dernière slide est tellement folle qu''on se demande si elle est vraiment possible 👀
+
+
+    Tu crois qu''on pourra un jour dormir sur un nuage ? ☁️
+
+
+    💾 Enregistre ce carrousel pour retrouver ces idées le jour où tu voudras déménager loin de tout.
+
+
+    📤 Partage-le à un ami, il voudra forcément savoir laquelle il choisirait.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #maisons #saviezvous'
+  medias:
+  - medias/2026-12-14/2026-12-17_1400_carro/01.jpg
+  - medias/2026-12-14/2026-12-17_1400_carro/02.jpg
+  - medias/2026-12-14/2026-12-17_1400_carro/03.jpg
+  - medias/2026-12-14/2026-12-17_1400_carro/04.jpg
+  - medias/2026-12-14/2026-12-17_1400_carro/05.jpg
+  - medias/2026-12-14/2026-12-17_1400_carro/06.jpg
+  couverture: medias/2026-12-14/2026-12-17_1400_carro/01.jpg
+- id: 2026-12-17_1700_carro
+  jour: jeudi
+  date: '2026-12-17'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les objets de ta chambre d'ado que tu as forcément eus (sans marques)
+  contenu:
+    titre_couverture: Ta [chambre] d'ado en 4 objets *qu'on a tous eus*
+    sous_titre: Sans marque, juste des souvenirs 🧃
+    slides:
+    - titre: Le [baladeur] à pile
+      texte: Tu le pressais, il sautait, et tu te battais avec le bouton *pause* pour graver ta chanson préférée
+        de la radio. Il fallait de la patience.
+    - titre: Le *cahier* décoré
+      texte: Recouvert de papier kraft ou de plastique collant, il était customisé à la main. Au fond, on se demande
+        si le prof le lisait vraiment.
+    - titre: Le *téléphone* à clavier
+      texte: Pas d'écran couleur, pas d'appareil photo. Tu tapais tes SMS au pouce, et chaque message semblait coûter
+        une petite fortune.
+    - titre: Le *tapis* de souris
+      texte: Un rectangle en mousse avec une image floue, souvent indispensable pour jouer. Sans lui, la souris
+        glissait et la partie foirait.
+    question_fin: Lequel t'a fait le plus *replonger* dans ton adolescence ?
+  sujet: Objets de chambre d'ado que tous les 85-05 ont eus
+  legende: 'Ta chambre d''ado, version 1985-2005 : tu les as forcément eus 📼
+
+
+    Pas de marques, juste des objets qui rythmaient nos soirées. Le baladeur, le cahier décoré, le téléphone à clavier
+    et le tapis de souris ont marqué beaucoup d''entre nous.
+
+
+    Le dernier objet est peut-être celui qui faisait le plus de bruit la nuit 👀
+
+
+    Lequel tu avais en double dans ta chambre ? 😄
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces objets quand quelqu''un te demandera « c''était comment avant
+    ? ».
+
+
+    📤 Partage-le à un ami, il va reconnaître sa propre chambre en un swipe 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #annees2000 #culturegenerale #souvenirs'
+  medias:
+  - medias/2026-12-14/2026-12-17_1700_carro/01.jpg
+  - medias/2026-12-14/2026-12-17_1700_carro/02.jpg
+  - medias/2026-12-14/2026-12-17_1700_carro/03.jpg
+  - medias/2026-12-14/2026-12-17_1700_carro/04.jpg
+  - medias/2026-12-14/2026-12-17_1700_carro/05.jpg
+  - medias/2026-12-14/2026-12-17_1700_carro/06.jpg
+  couverture: medias/2026-12-14/2026-12-17_1700_carro/01.jpg
+- id: 2026-12-17_2000_carro
+  jour: jeudi
+  date: '2026-12-17'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Lieux de France aux histoires étonnantes
+  contenu:
+    titre_couverture: Des lieux de [France] qui cachent des *secrets* incroyables
+    sous_titre: Villes englouties, îles fantômes et bizarreries vraies
+    slides:
+    - titre: '[Ys], la ville légendaire'
+      texte: Selon la légende bretonne, la cité d'*Ys* aurait sombré sous les flots près de Douarnenez. Une histoire
+        racontée depuis des siècles, sans preuve archéologique certaine.
+    - titre: Le *Mont* qui change de visage
+      texte: Le Mont-Saint-Michel est entouré par la marée, qui monte très vite sur les grèves. Les pêcheurs ont
+        longtemps dû connaître ces sables traîtres.
+    - titre: Une île *qui disparaît*
+      texte: Sur la côte atlantique, certaines dunes et plages bougent au fil des tempêtes. Le littoral français
+        n'est jamais tout à fait figé, il se redessine sans cesse.
+    - titre: Le village des *grottes*
+      texte: Dans certaines régions calcaires, des habitations ont été creusées directement dans la roche. Une façon
+        de vivre qui défie l'idée qu'une maison se construit toujours en surface.
+    - titre: La *source* qui pétrifie
+      texte: À Saint-Nectaire et ailleurs, des objets laissés sous certaines eaux se couvrent de calcaire. On parle
+        de pétrification, un phénomène chimique bien réel.
+    - titre: Un *paradis* en mouvement
+      texte: 'Les paysages français restent surprenants : mer, falaises, grottes et sources se transforment lentement.
+        Et si le plus étonnant était la nature elle-même ?'
+    question_fin: Quel lieu de France te *surprend* le plus ?
+  sujet: 'Lieux de France aux histoires étonnantes : villes englouties et bizarreries'
+  legende: 'Tu savais que la France cache des villes englouties ? 🌊
+
+
+    Entre légendes bretonnes, marées spectaculaires et pétrification naturelle, la France réserve des histoires
+    étonnantes. Swipe pour découvrir les plus bizarres.
+
+
+    La dernière slide change complètement de décor 👀
+
+
+    Tu connais un lieu bizarre près de chez toi ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces lieux le jour où tu voyages en France.
+
+
+    📤 Partage-le à un ami, il va adorer ces bizarreries du coin 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #lieuxinsolites #histoirevraie'
+  medias:
+  - medias/2026-12-14/2026-12-17_2000_carro/01.jpg
+  - medias/2026-12-14/2026-12-17_2000_carro/02.jpg
+  - medias/2026-12-14/2026-12-17_2000_carro/03.jpg
+  - medias/2026-12-14/2026-12-17_2000_carro/04.jpg
+  - medias/2026-12-14/2026-12-17_2000_carro/05.jpg
+  - medias/2026-12-14/2026-12-17_2000_carro/06.jpg
+  - medias/2026-12-14/2026-12-17_2000_carro/07.jpg
+  - medias/2026-12-14/2026-12-17_2000_carro/08.jpg
+  couverture: medias/2026-12-14/2026-12-17_2000_carro/01.jpg
+- id: 2026-12-17_2100_video
+  jour: jeudi
+  date: '2026-12-17'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Métiers impossibles qu''on aimerait voir exister'
+  accroche: Tu voudrais un [métier] *impossible* ?
+  legende: 'Un métier qui n''existe pas… mais on rêve de le voir 🌙☁️
+
+
+    Lequel de ces métiers tu embaucherais en premier, et pourquoi ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #CultureG #Curiosites #MetiersImpossibles #Reels #Insolite'
+  medias:
+  - medias/2026-12-14/2026-12-17_2100_video/reel.mp4
+  couverture: medias/2026-12-14/2026-12-17_2100_video/couverture.jpg
+  source: 2026-12-17_0800_carro
