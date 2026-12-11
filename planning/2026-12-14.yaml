@@ -9,7 +9,7 @@
 semaine: '2026-12-14'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-10T15:25
+genere_le: 2026-12-11T16:15
 posts:
 - id: 2026-12-14_0800_carro
   jour: lundi
@@ -1432,3 +1432,364 @@ posts:
   - medias/2026-12-14/2026-12-17_2100_video/reel.mp4
   couverture: medias/2026-12-14/2026-12-17_2100_video/couverture.jpg
   source: 2026-12-17_0800_carro
+- id: 2026-12-18_0800_carro
+  jour: vendredi
+  date: '2026-12-18'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des inventions totalement inutiles mais magnifiques
+  contenu:
+    titre_couverture: Des [inventions] totalement inutiles mais *magnifiques*
+    sous_titre: Quatre machines qui ne servent à rien, et c'est tout leur charme
+    slides:
+    - titre: Le [parapluie] à pluie inversée
+      texte: Un parapluie qui s'ouvre *sous* la pluie pour te garder au sec... en arrosant tes chaussures. Le *chef-d'œuvre*
+        de l'inutile.
+    - titre: La [montre] qui compte les secondes
+      texte: Une horloge en cristal qui affiche chaque seconde avec une *lenteur* majestueuse, sans jamais indiquer
+        l'heure. Tu la regardes juste pour *rêver*.
+    - titre: Le [fauteuil] pour observer la lune
+      texte: Un fauteuil en velours monté sur un bras télescopique qui pointe vers le ciel. Confortable, magnifique,
+        et *jamais* utilisé par personne.
+    - titre: Le [sablier] qui ne mesure rien
+      texte: Des grains de sable dorés tombent dans un globe de verre, sans jamais rien chronométrer. Pourquoi ?
+        Parce que c'est *beau*, tout simplement.
+    question_fin: Laquelle de ces inventions aimerais-tu *poser* dans ton salon ?
+  sujet: Inventions inutiles mais magnifiques, angle absurde
+  legende: 'Des machines inutiles, mais tellement belles 🤌
+
+
+    Un parapluie qui t''arrose les pieds, une horloge qui ne dit jamais l''heure, un fauteuil qui vise la lune...
+    On a sélectionné quatre inventions qui ne servent strictement à rien. Et c''est justement ce qui les rend géniales.
+
+
+    La dernière slide est celle que tu voudras absolument accrocher chez toi 👀
+
+
+    Tu aurais craqué pour laquelle ? 👇
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces idées les jours où tu as besoin d''un peu d''inutile.
+
+
+    📤 Partage-le à un ami, pour qu''il ou elle découvre la dernière invention, celle qui ne sert vraiment à rien
+    😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #inventions #insolite #absurde'
+  medias:
+  - medias/2026-12-14/2026-12-18_0800_carro/01.jpg
+  - medias/2026-12-14/2026-12-18_0800_carro/02.jpg
+  - medias/2026-12-14/2026-12-18_0800_carro/03.jpg
+  - medias/2026-12-14/2026-12-18_0800_carro/04.jpg
+  - medias/2026-12-14/2026-12-18_0800_carro/05.jpg
+  - medias/2026-12-14/2026-12-18_0800_carro/06.jpg
+  couverture: medias/2026-12-14/2026-12-18_0800_carro/01.jpg
+- id: 2026-12-18_1100_carro
+  jour: vendredi
+  date: '2026-12-18'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : l''école et les enfants'
+  contenu:
+    titre_couverture: 'Le duel : [École] et *cartables* France vs Portugal'
+    sous_titre: Qui gagne la bataille de la rentrée ?
+    slides:
+    - titre: Le [goûter] sous contrôle
+      texte: En France, la cantine sert souvent le repas de midi, alors que le goûter est plutôt préparé à la maison.
+        Et au Portugal ? Je te laisse découvrir la slide suivante, tu verras que les habitudes ne sont pas si différentes.
+    - titre: '*Cantine* contre *lanche*'
+      texte: Le repas scolaire fait partie du quotidien dans les deux pays. Ce qui change, c'est le rythme de la
+        journée. Partager le déjeuner en famille reste avant tout une question de culture, pas de bon ou mauvais
+        choix.
+    - titre: Les *cartables* en débat
+      texte: Le poids du cartable fait souvent débat chez les parents. Certains préfèrent le sac à dos, d'autres
+        la valise à roulettes. À mon avis, les deux duellistes ne sont pas près de se mettre d'accord.
+    - titre: Le *tableau* qui chante
+      texte: 'Dans certaines classes, on apprend des comptines et des chansons pour retenir les leçons. Mon opinion
+        : mémoriser en musique peut aider, et cette idée n''appartient à aucun pays.'
+    - titre: Le *recreio* vs la *récré*
+      texte: La récréation est un moment important partout, avec ses jeux et ses cris. Au Portugal comme en France,
+        le ballon a de sérieux fans, et nos deux duellistes se disputent encore le terrain.
+    - titre: Le *devoir* à la maison
+      texte: 'Les devoirs du soir occupent beaucoup de familles, et chacune les gère à sa façon. Mon idée : le plus
+        important reste la curiosité de l''enfant, plutôt que la pile de feuilles.'
+    question_fin: Lequel de ces duels te met le plus *mal à l'aise* ?
+  sujet: 'Le duel France vs Portugal : l''école et les enfants'
+  legende: 'Rentrée, cartables et ballon : qui gagne le duel France vs Portugal ? 🎒
+
+
+    On compare le goûter, la cantine, les cartables et la récré, avec un regard complice et sans jugement. Certaines
+    différences vont peut-être te surprendre.
+
+
+    La dernière slide pose une question que beaucoup de parents se posent en secret 👀
+
+
+    Dans ton école, c''était quoi le meilleur moment de la journée ? 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces comparaisons à la prochaine rentrée.
+
+
+    📤 Partage-le à un ami, pour voir qui de vous deux gagne la bataille du goûter.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #portugal #ecole'
+  medias:
+  - medias/2026-12-14/2026-12-18_1100_carro/01.jpg
+  - medias/2026-12-14/2026-12-18_1100_carro/02.jpg
+  - medias/2026-12-14/2026-12-18_1100_carro/03.jpg
+  - medias/2026-12-14/2026-12-18_1100_carro/04.jpg
+  - medias/2026-12-14/2026-12-18_1100_carro/05.jpg
+  - medias/2026-12-14/2026-12-18_1100_carro/06.jpg
+  - medias/2026-12-14/2026-12-18_1100_carro/07.jpg
+  - medias/2026-12-14/2026-12-18_1100_carro/08.jpg
+  couverture: medias/2026-12-14/2026-12-18_1100_carro/01.jpg
+- id: 2026-12-18_1300_devin
+  jour: vendredi
+  date: '2026-12-18'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 2 + 9 × 10 − 2 = ?'
+  reponse: '90 (piège : 108)'
+  legende: 'La réponse n''est pas 108 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-14/2026-12-18_1300_devin/reel.mp4
+  couverture: medias/2026-12-14/2026-12-18_1300_devin/couverture.jpg
+- id: 2026-12-18_1400_carro
+  jour: vendredi
+  date: '2026-12-18'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Ces choses qu'on trouvait normales il y a 20-30 ans (format qui marche chez Opulancia, exemples neufs)
+  contenu:
+    titre_couverture: Ces choses qu'on trouvait [normales] il y a *20-30 ans*
+    sous_titre: Tu vas te dire « attends, ça existait ? »
+    slides:
+    - titre: Le [répondeur] à *cassette*
+      texte: Tu rentrais chez toi et le petit voyant clignotait. Un message, ou dix, enregistrés sur une cassette
+        qu'il fallait rembobiner à la main. Le suspense avant d'appuyer sur *play*.
+    - titre: Le *Minitel* qui sifflait
+      texte: Avant Internet, on se connectait avec un boîtier qui grésillait au téléphone. On tapait 3615 pour réserver
+        un billet ou chercher un numéro, et la facture suivait. Pas de *Wi-Fi*, juste un bip.
+    - titre: Le *plan papier* routier
+      texte: Avant le GPS, on dépliait une carte routière entière sur le siège passager. Des pliures impossibles
+        à refermer, une mère qui crie « tourne à droite » et le trajet qui devient une épreuve de *origami*.
+    - titre: La [cabine] téléphonique
+      texte: Pas de portable ? Il fallait trouver une cabine, glisser une *carte téléphonique* dans la fente et
+        compter les unités qui défilaient. Si ta carte était vide, tu étais coincé sur le trottoir.
+    - titre: Le [baladeur] à *piles*
+      texte: Des piles qui s'usaient en plein morceau, une cassette qui s'emmêlait et qu'il fallait réparer avec
+        un crayon. Le baladeur était ton seul compagnon de métro, et tu le gardais précieusement.
+    - titre: Le [ticket] de *photo argentique*
+      texte: Pellicule de 24 poses, pas de droit à l'erreur. Il fallait attendre des jours pour voir le résultat
+        au labo. Chaque cliché comptait, et on se demandait toujours ce qu'il y avait dessus.
+    question_fin: Lequel t'a le plus *fait sourire* ou t'a rappelé ton *enfance* ?
+  sujet: Choses normales il y a 20-30 ans, aujourd'hui disparues
+  legende: 'Tu te souviens de ça, toi ? 📼
+
+
+    Répondeur à cassette, Minitel qui sifflait, cartes routières dépliées dans la voiture : des objets normaux pour
+    toute une génération, et pour beaucoup aujourd''hui introuvables. Swipe pour replonger dans ton enfance.
+
+
+    Le dernier objet est celui que tu as sûrement gardé sans le savoir 👀
+
+
+    Lequel de ces objets tu as le plus regretté ? 💬
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu veux replonger dans ton enfance.
+
+
+    📤 Partage-le à un ami, qu''il/elle se reconnaisse dans ces souvenirs de l''époque.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #culturegenerale #souvenirs #curiosites'
+  medias:
+  - medias/2026-12-14/2026-12-18_1400_carro/01.jpg
+  - medias/2026-12-14/2026-12-18_1400_carro/02.jpg
+  - medias/2026-12-14/2026-12-18_1400_carro/03.jpg
+  - medias/2026-12-14/2026-12-18_1400_carro/04.jpg
+  - medias/2026-12-14/2026-12-18_1400_carro/05.jpg
+  - medias/2026-12-14/2026-12-18_1400_carro/06.jpg
+  - medias/2026-12-14/2026-12-18_1400_carro/07.jpg
+  - medias/2026-12-14/2026-12-18_1400_carro/08.jpg
+  couverture: medias/2026-12-14/2026-12-18_1400_carro/01.jpg
+- id: 2026-12-18_1700_carro
+  jour: vendredi
+  date: '2026-12-18'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des aliments géants posés au milieu de paysages naturels
+  contenu:
+    titre_couverture: Et si ton [burger] dominait *la forêt* ?
+    sous_titre: Quand la bouffe prend la taille des montagnes
+    slides:
+    - titre: Une [pomme] au sommet
+      texte: Une pomme géante posée sur un *sommet enneigé*, comme si un géant l'avait oubliée après son goûter.
+        Ça donne envie de grimper pour la croquer.
+    - titre: Un *croissant* dans la vallée
+      texte: Un croissant aussi grand qu'une colline, couché dans une *prairie verte*. Franchement, on le verrait
+        bien en petit-déj' version paysage, à taille réelle dans ton imagination.
+    - titre: Des [cerises] dans le lac
+      texte: Des cerises géantes flottent sur un *lac immobile*, leurs queues dépassant de l'eau comme des bouées.
+        Sur la rive, personne n'ose encore plonger.
+    - titre: Un *fromage* dans le désert
+      texte: Une meule de fromage géante trône au milieu des *dunes dorées*, avec des trous qui donnent envie de
+        savoir qui l'a déposée là. Et surtout pourquoi ?
+    - titre: Une [pastèque] en forêt
+      texte: Une pastèque énorme est coincée entre les *troncs d'arbres*, comme un ballon oublié par un enfant.
+        Les écureuils, eux, ont l'air d'avoir trouvé la porte d'entrée.
+    question_fin: Laquelle de ces gourmandises te donnerait le plus *envie de grimper* ?
+  sujet: Aliments géants posés dans des paysages naturels
+  legende: 'Ta bouffe préférée vient de tomber sur la montagne 🍔
+
+
+    Un burger qui écrase la forêt, une pomme posée sur un sommet, un fromage au milieu des dunes : la nature devient
+    ton buffet géant. Swipe pour voir le reste du festin.
+
+
+    Sur la dernière slide, une pastèque a choisi un endroit très bizarre pour faire la sieste 👀
+
+
+    Tu choisis quel aliment géant pour ton prochain pique-nique ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces images quand tu auras faim de n''importe quoi 🍉.
+
+
+    📤 Partage-le à un ami, pour qu''il réfléchisse à deux fois avant de finir ses restes 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #absurde #imagination'
+  medias:
+  - medias/2026-12-14/2026-12-18_1700_carro/01.jpg
+  - medias/2026-12-14/2026-12-18_1700_carro/02.jpg
+  - medias/2026-12-14/2026-12-18_1700_carro/03.jpg
+  - medias/2026-12-14/2026-12-18_1700_carro/04.jpg
+  - medias/2026-12-14/2026-12-18_1700_carro/05.jpg
+  - medias/2026-12-14/2026-12-18_1700_carro/06.jpg
+  - medias/2026-12-14/2026-12-18_1700_carro/07.jpg
+  couverture: medias/2026-12-14/2026-12-18_1700_carro/01.jpg
+- id: 2026-12-18_2000_carro
+  jour: vendredi
+  date: '2026-12-18'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les règles de politesse invisibles que tout le monde suit
+  contenu:
+    titre_couverture: Les [règles] que personne n'a écrites mais que *tout le monde* suit
+    sous_titre: 'Psychologie du quotidien : et si ton corps suivait des codes sans que tu le décides ?'
+    slides:
+    - titre: Le [silence] de l'ascenseur
+      texte: Tu montes dans un ascenseur plein ? Tu fixes les numéros d'étage. Personne ne t'a jamais dit de le
+        faire, mais *tout le monde* semble le faire, comme un pacte muet. Et toi, tu y crois ?
+    - titre: Le [regard] baissé du couloir
+      texte: Tu croises quelqu'un dans un couloir étroit et tu baisses les yeux ? Ce petit réflexe pourrait *protéger*
+        ton espace, sans aucun mot échangé. On peut y voir une question de politesse, ou de pudeur.
+    - titre: Le [tour] de la file d'attente
+      texte: Dans une file, on laisse souvent un espace avant la personne devant, et on sent *vite* quand quelqu'un
+        franchit la limite invisible. Une impression plus qu'une règle, mais elle est bien là.
+    - titre: Le [pas] de côté
+      texte: Deux personnes qui marchent face à face s'écartent souvent du même côté ? Selon nous, cette habitude
+        vient surtout de ce qu'on a *appris* en marchant, sans savoir quand.
+    question_fin: Laquelle de ces règles *tu* respectes sans jamais y penser ?
+  sujet: Règles de politesse invisibles que tout le monde suit
+  legende: 'Personne ne t''a jamais expliqué ces règles, pourtant tu les suis tous les jours 🤫
+
+
+    Ascenseur, file d''attente, couloir étroit : ton corps semble appliquer des codes invisibles en une fraction
+    de seconde. Swipe pour voir ce qui se cache derrière ces réflexes.
+
+
+    La dernière règle est celle que tu fais sans même réaliser qu''elle existe 👀
+
+
+    Tu as déjà remarqué une de ces règles chez toi ? 🤔
+
+
+    💾 Enregistre ce carrousel pour les retrouver quand tu veux comprendre tes propres réflexes sociaux.
+
+
+    📤 Partage-le à un ami, il va sûrement se reconnaître dans au moins une situation 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #psychologie #curiosites #cerveau #savoirinutile'
+  medias:
+  - medias/2026-12-14/2026-12-18_2000_carro/01.jpg
+  - medias/2026-12-14/2026-12-18_2000_carro/02.jpg
+  - medias/2026-12-14/2026-12-18_2000_carro/03.jpg
+  - medias/2026-12-14/2026-12-18_2000_carro/04.jpg
+  - medias/2026-12-14/2026-12-18_2000_carro/05.jpg
+  - medias/2026-12-14/2026-12-18_2000_carro/06.jpg
+  couverture: medias/2026-12-14/2026-12-18_2000_carro/01.jpg
+- id: 2026-12-18_2100_video
+  jour: vendredi
+  date: '2026-12-18'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Inventions inutiles mais magnifiques, angle absurde'
+  accroche: Une [INVENTION] *absurde* qui ne sert à RIEN… et pourtant
+  legende: 'Ta pluie tombe vers le haut, ta montre compte des secondes sans rien mesurer ☂️
+
+
+    Quelle invention inutile mais magnifique tu garderais chez toi, et pourquoi ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #inventionsinutiles #insolite #fundetails'
+  medias:
+  - medias/2026-12-14/2026-12-18_2100_video/reel.mp4
+  couverture: medias/2026-12-14/2026-12-18_2100_video/couverture.jpg
+  source: 2026-12-18_0800_carro
