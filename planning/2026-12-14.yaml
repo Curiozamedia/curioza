@@ -9,7 +9,7 @@
 semaine: '2026-12-14'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-11T16:15
+genere_le: 2026-12-12T15:36
 posts:
 - id: 2026-12-14_0800_carro
   jour: lundi
@@ -1793,3 +1793,358 @@ posts:
   - medias/2026-12-14/2026-12-18_2100_video/reel.mp4
   couverture: medias/2026-12-14/2026-12-18_2100_video/couverture.jpg
   source: 2026-12-18_0800_carro
+- id: 2026-12-19_0800_carro
+  jour: samedi
+  date: '2026-12-19'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des lieux célèbres du monde transformés en matière inattendue (gelée, Lego-like, glace, pâte à modeler…),
+    sans marque
+  contenu:
+    titre_couverture: Et si les [monuments] du monde étaient faits de *gelée* ou de pâte à modeler ?
+    sous_titre: Le Taj Mahal en gelée, ça donnerait quoi ?
+    slides:
+    - titre: La *Tour Eiffel* en pâte à modeler
+      texte: Imagine le fer forgé remplacé par des boudins de pâte à modeler colorée. Les poutres deviendraient
+        des bâtons de plasticine molle, prêts à s'affaisser au moindre coup de vent.
+    - titre: Le [Colisée] en glace
+      texte: Les arcades romaines sculptées dans une glace bleutée qui fond doucement au soleil. Le spectacle serait
+        magnifique, mais on imagine mal les gladiateurs tenir debout sur le sable glissant.
+    - titre: Les *pyramides* en briques géantes
+      texte: Des milliers de petits blocs empilés en escalier, sans avoir besoin de tailler la pierre. Une idée
+        de chantier qui ferait rêver n'importe quel enfant.
+    - titre: Le [Mont Fuji] en gelée
+      texte: Un sommet tremblotant qui se déforme au moindre vent, avec un lac translucide à ses pieds. À mon avis,
+        cette montagne ferait plutôt *rire* que *trembler* les randonneurs.
+    question_fin: Quel monument en matière bizarre te donnerait le plus *envie de le lécher* ?
+  sujet: Lieux célèbres transformés en matière inattendue
+  legende: 'Et si la Tour Eiffel était en pâte à modeler ? 🗼
+
+
+    On a imaginé quelques lieux mythiques en gelée, glace, briques géantes ou pâte à modeler. Certains seraient
+    magnifiques, d''autres carrément ingérables. Swipe pour voir lesquels tiendraient debout !
+
+
+    La dernière slide est la plus fragile de toutes... 👀
+
+
+    Lequel tu aurais *osé* goûter en premier ? 😋
+
+
+    💾 Enregistre ce carrousel pour pour le revoir quand tu veux et l''ajouter à tes idées de quiz culture G.
+
+
+    📤 Partage-le à un ami, pour savoir qui préfère la gelée au Colisée 🤪.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #monde #imaginaire'
+  medias:
+  - medias/2026-12-14/2026-12-19_0800_carro/01.jpg
+  - medias/2026-12-14/2026-12-19_0800_carro/02.jpg
+  - medias/2026-12-14/2026-12-19_0800_carro/03.jpg
+  - medias/2026-12-14/2026-12-19_0800_carro/04.jpg
+  - medias/2026-12-14/2026-12-19_0800_carro/05.jpg
+  - medias/2026-12-14/2026-12-19_0800_carro/06.jpg
+  couverture: medias/2026-12-14/2026-12-19_0800_carro/01.jpg
+- id: 2026-12-19_1100_carro
+  jour: samedi
+  date: '2026-12-19'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : le supermarché'
+  contenu:
+    titre_couverture: 'LE DUEL [FRANCE] VS *NORVÈGE* : LE SUPERMARCHÉ'
+    sous_titre: 'Caddie, sacs et petite monnaie : qui gagne ?'
+    slides:
+    - titre: LE [CADDIE] ET LA PIÈCE
+      texte: En Norvège, certains caddies demandent une pièce pour être détachés. Pratique, mais on te conseille
+        d'avoir de la petite monnaie dans la poche avant même d'entrer.
+    - titre: 'SACS : *APPORTER* LE SIEN'
+      texte: Ici, on râle parfois pour payer un sac. Là-bas, on a l'impression que beaucoup de gens arrivent avec
+        leur propre sac en tissu, et c'est une habitude qui semble très naturelle.
+    - titre: LE [TRI] DES DÉCHETS
+      texte: Au passage en caisse, certains supermarchés norvégiens ont des machines pour rendre les *bouteilles
+        consignées*. Le Français regarde, impressionné, et se demande où il a rangé son ticket.
+    - titre: LE [TICKET] DE CAISSE
+      texte: 'Une idée à débattre : certains préfèrent le *paiement par carte* sans rien dire, d''autres aiment
+        *tout compter à la main*. Le duel dépend surtout de ta patience à la file.'
+    question_fin: Lequel de ces détails te met le plus *mal à l'aise* au supermarché ?
+  sujet: 'Le duel France vs Norvège : le supermarché'
+  legende: 'Le supermarché, champ de bataille du quotidien 🛒
+
+
+    Pièces pour les caddies, sacs en tissu, bouteilles consignées : le Français et son cousin norvégien ne font
+    pas les mêmes courses. Qui gagne le duel ?
+
+
+    La dernière slide va te faire réfléchir à ta façon de payer 👀
+
+
+    Tu es team caddie à pièce ou team caddie gratuit ? 🤔
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu fais tes courses sans savoir quoi rapporter.
+
+
+    📤 Partage-le à un ami, celui qui oublie toujours son sac en tissu 🛍️.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #norvege #supermarche'
+  medias:
+  - medias/2026-12-14/2026-12-19_1100_carro/01.jpg
+  - medias/2026-12-14/2026-12-19_1100_carro/02.jpg
+  - medias/2026-12-14/2026-12-19_1100_carro/03.jpg
+  - medias/2026-12-14/2026-12-19_1100_carro/04.jpg
+  - medias/2026-12-14/2026-12-19_1100_carro/05.jpg
+  - medias/2026-12-14/2026-12-19_1100_carro/06.jpg
+  couverture: medias/2026-12-14/2026-12-19_1100_carro/01.jpg
+- id: 2026-12-19_1300_devin
+  jour: samedi
+  date: '2026-12-19'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 7 + 7 × 7 − 7 = ?'
+  reponse: '49 (piège : 91)'
+  legende: 'La réponse n''est pas 91 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-14/2026-12-19_1300_devin/reel.mp4
+  couverture: medias/2026-12-14/2026-12-19_1300_devin/couverture.jpg
+- id: 2026-12-19_1400_carro
+  jour: samedi
+  date: '2026-12-19'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Et si la gravité s'inversait une minute dans des lieux du quotidien
+  contenu:
+    titre_couverture: Et si la [gravité] s'inversait *une minute* ?
+    sous_titre: Le chaos commence dans ta cuisine 🙃
+    slides:
+    - titre: LA [CUISINE] FLOTTE
+      texte: Les *œufs* se décrochent du frigo, les *pâtes* remontent dans leur paquet et la bouilloire s'envole.
+        Ton petit-déj' devient un ballet.
+    - titre: LA PISCINE [RENVERSÉE]
+      texte: L'eau reste collée au plafond comme une bâche bleue géante. Les *nageurs* flottent vers le ciel, et
+        le *plongeoir* devient un toboggan vers les nuages.
+    - titre: LE SUPERMARCHÉ *À L'ENVERS*
+      texte: Les *conserves* montent des étagères, les *sacs de riz* s'élèvent comme des ballons. Les caddies restent
+        plaqués au plafond, vides et tristes.
+    - titre: LE [MÉTRO] DÉCOLLE
+      texte: Les *voyageurs* restent accrochés aux barres, les *sacs* grimpent au plafond. Un quai où les pieds
+        ne touchent plus rien, c'est l'enfer du lundi matin.
+    - titre: LE CIEL *TOMBE* SUR LA PLAGE
+      texte: Le *sable* remonte vers le ciel en nuage doré, les *vagues* restent suspendues comme des rideaux. Et
+        si la mer tombait sur ta serviette ?
+    question_fin: Quel lieu te ferait le plus *paniquer* pendant ces soixante secondes ?
+  sujet: Gravité inversée une minute dans des lieux du quotidien
+  legende: 'Et si la gravité lâchait pendant 60 secondes ? 🙃
+
+
+    Cuisine, piscine, supermarché, métro, plage : chaque lieu devient un petit chaos. Swipe pour voir ce qui décolle
+    en premier.
+
+
+    La dernière slide change tout, même la plage n''est plus à l''abri 👀
+
+
+    Tu choisis quel endroit pour ta minute sans gravité ? 😜
+
+
+    💾 Enregistre ce carrousel pour retrouver cette idée le jour où ton café décide de partir sans toi.
+
+
+    📤 Partage-le à un ami, il rira avec toi en imaginant ses cornichons au plafond 🤣.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #absurde #faitsinsolites #imagination'
+  medias:
+  - medias/2026-12-14/2026-12-19_1400_carro/01.jpg
+  - medias/2026-12-14/2026-12-19_1400_carro/02.jpg
+  - medias/2026-12-14/2026-12-19_1400_carro/03.jpg
+  - medias/2026-12-14/2026-12-19_1400_carro/04.jpg
+  - medias/2026-12-14/2026-12-19_1400_carro/05.jpg
+  - medias/2026-12-14/2026-12-19_1400_carro/06.jpg
+  - medias/2026-12-14/2026-12-19_1400_carro/07.jpg
+  couverture: medias/2026-12-14/2026-12-19_1400_carro/01.jpg
+- id: 2026-12-19_1700_carro
+  jour: samedi
+  date: '2026-12-19'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Pourquoi les objets du quotidien ont cette forme (vraies raisons)
+  contenu:
+    titre_couverture: POURQUOI TON [CROISSANT] ... *FORME* ?
+    sous_titre: Les raisons possibles derrière la forme de ce que tu touches chaque jour
+    slides:
+    - titre: LA BOÎTE DE CONSERVE [RONDE] ?
+      texte: Et si la forme ronde n'était pas qu'une question de beauté ? Un cylindre peut sembler plus solide face
+        à la pression, et il se range facilement dans un placard. C'est une piste à creuser, pas une certitude.
+    - titre: LES *ciseaux* ET LE [GAUCHER]
+      texte: 'Beaucoup de ciseaux classiques semblent pensés pour la main droite. Pour un gaucher, la lame du dessus
+        peut gêner la vue : une forme qui ne sert vraiment qu''un seul côté.'
+    - titre: LE *manche* DE LA CASSEROLE
+      texte: Le manche est souvent placé pour garder la main à distance de la chaleur. On peut y voir un détail
+        d'ergonomie, et pas forcément un hasard.
+    - titre: LA *poignée* DE LA PORTE
+      texte: Pourquoi tant de poignées sont longues et horizontales ? On peut les actionner avec le coude ou une
+        valise dans la main. Selon toi, la forme suit-elle le geste ?
+    question_fin: Lequel de ces objets t'a fait le plus *réfléchir* sans que tu le saches ?
+  sujet: Pourquoi les objets du quotidien ont cette forme
+  legende: 'Ta casserole n''a peut-être pas la forme qu''elle a par hasard 🍳
+
+
+    Une boîte ronde, des ciseaux, une poignée de porte : chaque forme cache peut-être une logique précise. Quatre
+    exemples simples, à swiper pour les découvrir.
+
+
+    La dernière slide est celle à laquelle tu n''avais sans doute jamais pensé 👀
+
+
+    Tu avais déjà remarqué un de ces détails ? 🤔
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu ouvres un tiroir de cuisine.
+
+
+    📤 Partage-le à un ami, il regardera sa cuisine autrement ce soir.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #anecdotes #saviezvous #insolite'
+  medias:
+  - medias/2026-12-14/2026-12-19_1700_carro/01.jpg
+  - medias/2026-12-14/2026-12-19_1700_carro/02.jpg
+  - medias/2026-12-14/2026-12-19_1700_carro/03.jpg
+  - medias/2026-12-14/2026-12-19_1700_carro/04.jpg
+  - medias/2026-12-14/2026-12-19_1700_carro/05.jpg
+  - medias/2026-12-14/2026-12-19_1700_carro/06.jpg
+  couverture: medias/2026-12-14/2026-12-19_1700_carro/01.jpg
+- id: 2026-12-19_2000_carro
+  jour: samedi
+  date: '2026-12-19'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des animaux qui ont adopté nos pires habitudes humaines (scroller, faire la queue, râler au volant)
+  contenu:
+    titre_couverture: Des [animaux] qui ont adopté nos *pires habitudes* humaines
+    sous_titre: 'Scroll, queue, klaxon : la faune a tout copié'
+    slides:
+    - titre: Le [pigeon] accro au scroll
+      texte: Il picore les miettes, la tête penchée sur un écran, et ignore les gens autour de lui. Tu le reconnais,
+        non ?
+    - titre: La *file d'attente* des pingouins
+      texte: Une bonne vingtaine de pingouins alignés sur la banquise, serrés, qui regardent leur montre. Personne
+        ne veut être le premier à plonger.
+    - titre: Le [hérisson] au volant
+      texte: Il colle au pare-chocs de la tortue, klaxonne à chaque feu et double en hurlant. Le code de la route,
+        c'est peut-être une idée vague pour lui.
+    - titre: Le *chat* qui râle au guichet
+      texte: Il tape du coussinet sur le comptoir de la poste, soupire et réclame le responsable. On dirait presque
+        un humain en fin de journée.
+    - titre: Les *corbeaux* qui se garent en double file
+      texte: Trois corbeaux bloquent la rue à la sortie de l'école, moteur qui tourne, regard noir. Ils ont appris
+        ça vite, on dirait.
+    - titre: Le [renard] qui *coupe la file*
+      texte: Il se glisse devant le poulailler sans rien demander, museau fier. Les poules le regardent, déjà épuisées.
+    - titre: La *tortue* qui râle en boucle
+      texte: Elle lit les avis en ligne, soupire et veut parler au gérant de l'étang. Lente, mais déterminée à râler
+        jusqu'au bout.
+    question_fin: Lequel t'a le plus *mal à l'aise* en te reconnaissant ?
+  sujet: Animaux qui ont adopté nos pires habitudes humaines
+  legende: 'Les animaux ont copié nos pires travers… et nos pires gestes 🦔
+
+
+    Scroll, file d''attente, klaxon : la faune a tout adopté. Swipe pour voir qui fait le pire, et qui te ressemble
+    le plus 😅
+
+
+    Les dernières slides sont les plus mauvaises pour l''ego 👀
+
+
+    Quel animal est le plus toi, dans tes galères du quotidien ? 😂
+
+
+    💾 Enregistre ce carrousel pour tes prochaines séances de râlage en file d''attente 📌.
+
+
+    📤 Partage-le à un ami, celui qui klaxonne à chaque feu vert 🚗.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #humour #animaux'
+  medias:
+  - medias/2026-12-14/2026-12-19_2000_carro/01.jpg
+  - medias/2026-12-14/2026-12-19_2000_carro/02.jpg
+  - medias/2026-12-14/2026-12-19_2000_carro/03.jpg
+  - medias/2026-12-14/2026-12-19_2000_carro/04.jpg
+  - medias/2026-12-14/2026-12-19_2000_carro/05.jpg
+  - medias/2026-12-14/2026-12-19_2000_carro/06.jpg
+  - medias/2026-12-14/2026-12-19_2000_carro/07.jpg
+  - medias/2026-12-14/2026-12-19_2000_carro/08.jpg
+  - medias/2026-12-14/2026-12-19_2000_carro/09.jpg
+  couverture: medias/2026-12-14/2026-12-19_2000_carro/01.jpg
+- id: 2026-12-19_2100_video
+  jour: samedi
+  date: '2026-12-19'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Lieux célèbres transformés en matière inattendue'
+  accroche: Le monument que tu croyais connaître en [PÂTE] et en *glace* ?
+  legende: 'Ta cathédrale de l''histoire fondue en version culture G ? 🧊
+
+
+    Quel monument tu rêves de voir transformé en matière bizarre, la pyramide en brique ou le Fuji en gelée ? 👀
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #lieuxcelebres #insolite #ia'
+  medias:
+  - medias/2026-12-14/2026-12-19_2100_video/reel.mp4
+  couverture: medias/2026-12-14/2026-12-19_2100_video/couverture.jpg
+  source: 2026-12-19_0800_carro
