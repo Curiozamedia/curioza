@@ -9,7 +9,7 @@
 semaine: '2026-12-14'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-12T15:36
+genere_le: 2026-12-13T14:22
 posts:
 - id: 2026-12-14_0800_carro
   jour: lundi
@@ -2148,3 +2148,365 @@ posts:
   - medias/2026-12-14/2026-12-19_2100_video/reel.mp4
   couverture: medias/2026-12-14/2026-12-19_2100_video/couverture.jpg
   source: 2026-12-19_0800_carro
+- id: 2026-12-20_0800_carro
+  jour: dimanche
+  date: '2026-12-20'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Mots français qui viennent d'une autre langue (et pourquoi)
+  contenu:
+    titre_couverture: 'Ton français est un *voyageur* : [MOTS] venus d''ailleurs'
+    sous_titre: Swipe, tu vas te faire piéger 😏
+    slides:
+    - titre: '[CAFÉ] venu de *Turquie*'
+      texte: Le mot café est passé par l'italien caffè, issu du turc kahve, lui-même tiré de l'arabe qahwa. On pense
+        que le breuvage a voyagé avant son nom.
+    - titre: '*Bazar* venu de Perse'
+      texte: 'Le mot bazar vient du persan bâzâr, marché. Il a gardé l''idée de désordre joyeux : on y entasse tout,
+        sans ordre.'
+    - titre: Le *divan* a changé de sens
+      texte: Le divan, ce canapé qu'on adore, vient du turc divan, qui désignait un conseil ou une salle de réunion.
+        Le repos est arrivé plus tard.
+    - titre: '[Pyjama] et ses racines persanes'
+      texte: Le pyjama vient du persan pay (jambe) et jama (vêtement). Un vêtement de nuit venu d'Inde ou de Perse,
+        adopté par les Européens.
+    - titre: '*Ketchup* voyage depuis l''Asie'
+      texte: Selon une hypothèse souvent citée, le mot ketchup viendrait d'un mot du sud-est asiatique désignant
+        une sauce de poisson fermentée. Le condiment a ensuite changé de recette en changeant de continent.
+    - titre: Et toi, quel *mot* t'a surpris ?
+      texte: 'Chaque mot du quotidien garde une trace de voyage. À mon avis, le français n''a jamais été une langue
+        fermée : il a toujours emprunté.'
+    question_fin: Lequel de ces mots t'a le plus *surpris* ?
+  sujet: Mots français venus d'autres langues et leur histoire
+  legende: 'Ton café du matin a un passeport 🌍☕
+
+
+    Derrière des mots que tu dis chaque jour se cachent des routes, des marchés et des voyages oubliés. Certains
+    ont changé de sens en traversant les frontières. Swipe pour découvrir les plus surprenants.
+
+
+    La dernière slide cache un mot que tu utilises sans doute en ce moment 👀
+
+
+    Tu connaissais l''origine de quel mot ? 💬
+
+
+    💾 Enregistre ce carrousel pour retrouver ces origines quand tu briseras la glace en soirée.
+
+
+    📤 Partage-le à un ami, il sera ravi d''apprendre un mot venu d''ailleurs.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #etymologie #francais #curiosites #motsfrancais'
+  medias:
+  - medias/2026-12-14/2026-12-20_0800_carro/01.jpg
+  - medias/2026-12-14/2026-12-20_0800_carro/02.jpg
+  - medias/2026-12-14/2026-12-20_0800_carro/03.jpg
+  - medias/2026-12-14/2026-12-20_0800_carro/04.jpg
+  - medias/2026-12-14/2026-12-20_0800_carro/05.jpg
+  - medias/2026-12-14/2026-12-20_0800_carro/06.jpg
+  - medias/2026-12-14/2026-12-20_0800_carro/07.jpg
+  - medias/2026-12-14/2026-12-20_0800_carro/08.jpg
+  couverture: medias/2026-12-14/2026-12-20_0800_carro/01.jpg
+- id: 2026-12-20_1100_carro
+  jour: dimanche
+  date: '2026-12-20'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les valeurs à transmettre à un enfant (format qui marche chez Opulancia, formulation neuve)
+  contenu:
+    titre_couverture: Tes *valeurs* d'enfance viennent de [trois] phrases que tu répètes sans le savoir
+    sous_titre: Psychologie du quotidien, version décodée
+    slides:
+    - titre: Le [modèle] *invisible*
+      texte: 'À mon avis, un enfant apprend souvent plus de ce qu''il voit que de ce qu''on lui dit. Les psychologues
+        appellent ça l''apprentissage par observation : on peut penser que c''est l''un des moyens les plus puissants
+        de transmettre une valeur.'
+    - titre: Le *bonjour* qui compte
+      texte: Et si les valeurs passaient surtout par de petits gestes répétés ? Dire merci, ranger ses chaussures,
+        s'excuser. À force, ces rituels peuvent devenir des réflexes.
+    - titre: L'*erreur* qui apprend
+      texte: Montrer qu'on se trompe puis qu'on répare, c'est peut-être la leçon la plus utile. Un enfant qui voit
+        un adulte s'excuser peut comprendre que se tromper n'est pas une honte.
+    - titre: Le *temps* qu'on donne
+      texte: Et si la valeur la plus transmise était le temps partagé ? Une discussion de dix minutes sans écran
+        dit peut-être plus qu'un long discours sur le respect.
+    question_fin: Quelle phrase de tes parents tu *répètes* aujourd'hui sans y penser ?
+  sujet: 'Valeurs à transmettre à un enfant : mécanismes et conseils concrets'
+  legende: 'Tu ne transmets pas tes valeurs avec des discours, mais avec des gestes 👀
+
+
+    À mon avis, un enfant copie ce qu''il voit plus que ce qu''il entend. Dans ce carrousel, on décode les petits
+    gestes qui forment des valeurs sans qu''on s''en rende compte. Le plus surprenant ? La façon dont on répare
+    nos erreurs.
+
+
+    La dernière slide change peut-être la façon dont tu vois les soirées en famille 👀
+
+
+    Quelle valeur tes parents t''ont transmise sans jamais la nommer ? 💬
+
+
+    💾 Enregistre ce carrousel pour relire la prochaine fois que tu te demandes comment être un bon modèle.
+
+
+    📤 Partage-le à un ami, parce que chacun a une valeur transmise sans le savoir 🤍.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #psychologie #éducationenfants #parentalité #culturegenerale #curiosites'
+  medias:
+  - medias/2026-12-14/2026-12-20_1100_carro/01.jpg
+  - medias/2026-12-14/2026-12-20_1100_carro/02.jpg
+  - medias/2026-12-14/2026-12-20_1100_carro/03.jpg
+  - medias/2026-12-14/2026-12-20_1100_carro/04.jpg
+  - medias/2026-12-14/2026-12-20_1100_carro/05.jpg
+  - medias/2026-12-14/2026-12-20_1100_carro/06.jpg
+  couverture: medias/2026-12-14/2026-12-20_1100_carro/01.jpg
+- id: 2026-12-20_1300_devin
+  jour: dimanche
+  date: '2026-12-20'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 7 + 7 × 7 − 7 = ?'
+  reponse: '49 (piège : 91)'
+  legende: 'La réponse n''est pas 91 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-14/2026-12-20_1300_devin/reel.mp4
+  couverture: medias/2026-12-14/2026-12-20_1300_devin/couverture.jpg
+- id: 2026-12-20_1400_carro
+  jour: dimanche
+  date: '2026-12-20'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: 'Les vacances chez les grands-parents : ce qu''on y faisait'
+  contenu:
+    titre_couverture: 'Les vacances chez [Mamie] : ce qu''on faisait *sans jamais s''ennuyer*'
+    sous_titre: 'Spoiler : la télé n''était pas le sujet principal'
+    slides:
+    - titre: Le [goûter] *rituel*
+      texte: 'Chez les grands-parents, le goûter n''était pas un produit : c''était un rituel. Pain, beurre, confiture
+        maison, et une tartine qu''on mangeait debout dehors.'
+    - titre: Fouiller le *tiroir à bazar*
+      texte: 'Le tiroir à bazar valait mieux qu''un coffre au trésor, à notre avis. Boutons, élastiques, piles usées
+        et vieilles pièces : on jouait à la marchande pendant des heures.'
+    - titre: Le jardin, *terrain de jeu* illimité
+      texte: 'Cabane de fortune sous un drap, cueillette de mûres et guerres de cailloux : aucun écran, juste une
+        bande de cousins et une grande liberté.'
+    - titre: Le [silence] du soir à la campagne
+      texte: 'Pas de wifi, pas de bruit de ville : juste les grillons, la radio qui grésille et le bruit des volets
+        qu''on ferme. Et si les souvenirs les plus solides venaient de là ?'
+    question_fin: Quel souvenir de *chez mamie ou papy* te revient en premier ?
+  sujet: 'Vacances chez les grands-parents : ce qu''on y faisait (85-05)'
+  legende: 'Tu te souviens des vacances chez mamie et papy ? 🏡
+
+
+    Confiture maison, tiroir à bazar et cabane de drap dans le jardin : on n''avait pas grand-chose, et pourtant
+    on s''occupait toute la journée. Swipe pour replonger dans ces étés-là.
+
+
+    La dernière slide pose une question sur un détail que personne ne remarquait à l''époque 👀
+
+
+    Raconte-nous ton meilleur souvenir de vacances chez les grands-parents 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu voudras les raconter à tes enfants.
+
+
+    📤 Partage-le à un ami, il va sûrement reconnaître son enfance dans au moins une slide.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #souvenirsdenfance #culturegenerale #vacancesdenfance'
+  medias:
+  - medias/2026-12-14/2026-12-20_1400_carro/01.jpg
+  - medias/2026-12-14/2026-12-20_1400_carro/02.jpg
+  - medias/2026-12-14/2026-12-20_1400_carro/03.jpg
+  - medias/2026-12-14/2026-12-20_1400_carro/04.jpg
+  - medias/2026-12-14/2026-12-20_1400_carro/05.jpg
+  - medias/2026-12-14/2026-12-20_1400_carro/06.jpg
+  couverture: medias/2026-12-14/2026-12-20_1400_carro/01.jpg
+- id: 2026-12-20_1700_carro
+  jour: dimanche
+  date: '2026-12-20'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des objets d'autrefois réinventés en version futuriste absurde
+  contenu:
+    titre_couverture: '[PAPY] *ROBOTISÉ* : quand les vieux objets font leur rentrée dans le futur'
+    sous_titre: Le retour du passé, version 2150 (et complètement barrée)
+    slides:
+    - titre: '[RÉVEIL] *SONNERIE* 3000'
+      texte: Et si le réveil à aiguilles devenait un *hologramme* qui te secoue par vibrations ? Et s'il te reprochait
+        de rester au lit ?
+    - titre: '[MACHINE] *À COUDRE* spatiale'
+      texte: Imagine une machine à coudre antique montée sur un bras robotique, qui tisse des *combinaisons spatiales*
+        en plein vol, avec des fils de lumière.
+    - titre: '[LAMPE] *TEMPÊTE* à réaction'
+      texte: Et si la lampe à pétrole devenait une *lanterne plasma* qui suit ton ombre comme un chien fidèle ?
+        Pratique, mais un peu flippant, non ?
+    - titre: '[CHAISE] *À BASCULE* volante'
+      texte: Imagine le rocking-chair de grand-mère flottant au-dessus des toits, à quelques dizaines de centimètres
+        du sol, pour un balancement en *apesanteur*.
+    - titre: '[MACHINE] *À ÉCRIRE* quantique'
+      texte: Et si la vieille machine à écrire tapait toute seule tes idées dans une *mémoire cristal* ? Le ding
+        de fin de ligne, lui, resterait intact, à l'ancienne.
+    question_fin: Lequel de ces objets tu *ressortirais* du grenier demain ?
+  sujet: Objets d'autrefois réinventés en version futuriste absurde
+  legende: 'Et si ta vieille lampe devenait un drone flippant ? 🛸
+
+
+    On a repris cinq objets d''autrefois et on les a imaginés dans le futur, version absurde. Entre réveil holographique
+    et rocking-chair qui vole, certains sont plus bizarres que d''autres.
+
+
+    La dernière slide a une chaise qui pourrait bien te donner le vertige 👀
+
+
+    Tu préfères le passé ou le futur, toi ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces idées le jour où tu rangeras le grenier.
+
+
+    📤 Partage-le à un ami, il a sûrement une vieille machine à écrire qui attend sa version spatiale.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #absurde #futur #insolite'
+  medias:
+  - medias/2026-12-14/2026-12-20_1700_carro/01.jpg
+  - medias/2026-12-14/2026-12-20_1700_carro/02.jpg
+  - medias/2026-12-14/2026-12-20_1700_carro/03.jpg
+  - medias/2026-12-14/2026-12-20_1700_carro/04.jpg
+  - medias/2026-12-14/2026-12-20_1700_carro/05.jpg
+  - medias/2026-12-14/2026-12-20_1700_carro/06.jpg
+  - medias/2026-12-14/2026-12-20_1700_carro/07.jpg
+  couverture: medias/2026-12-14/2026-12-20_1700_carro/01.jpg
+- id: 2026-12-20_2000_carro
+  jour: dimanche
+  date: '2026-12-20'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les goûters d'école des années 90-2000 (sans marques)
+  contenu:
+    titre_couverture: Ton [goûter] d'école des années 90 était *plus bizarre* que tu ne crois
+    sous_titre: 'Spoiler : y''avait sûrement du sucre dans pas mal de trucs'
+    slides:
+    - titre: Le [pain] au chocolat pliant
+      texte: Tu mangeais ton goûter *plié en deux* dans le cartable, pour qu'il arrive intact à la récré. Le chocolat
+        laissait sûrement des traces sur tes cahiers.
+    - titre: La [tartine] du matin
+      texte: 'Beurre et *sucre en poudre* étalés à la main, parfois avec de la confiture maison. Souvent sans papier
+        d''alu : juste un bout de torchon ou de sac en papier.'
+    - titre: Le goûter [sous cloche] de la cantine
+      texte: Dans certaines écoles, on pouvait acheter des *petits sachets* de bonbons à la pesée. On choisissait
+        au gramme près, sous le regard de la surveillante.
+    - titre: La [gourde] en plastique
+      texte: Ton jus de fruit *dilué* dans une gourde qui, à notre avis, sentait le plastique après quelques jours.
+        Tu la remplissais au robinet des toilettes, et personne ne se posait de question.
+    - titre: Le goûter [partagé] en échange
+      texte: 'Au centre de la cour, on troquait : un *biscuit contre un bonbon*, une pomme contre une part de gâteau.
+        Le troc était, selon nous, la vraie monnaie de la récré.'
+    - titre: Le goûter [roi] du mercredi
+      texte: Le mercredi, on mangeait parfois un *gâteau fait maison* au lieu du paquet acheté. Les parents le coupaient
+        en parts inégales, histoire d'éviter les disputes.
+    question_fin: Lequel de ces goûters t'a le plus *marqué* ?
+  sujet: Goûters d'école des années 90-2000 et leurs bizarreries
+  legende: 'Ton goûter d''école des 90s était sans doute plus bizarre qu''il n''en a l''air 🍪
+
+
+    Pain au chocolat plié dans le cartable, troc de biscuits à la récré, bonbons pesés au gramme près. On a tous
+    connu ça, mais personne n''y pensait vraiment. Swipe pour replonger dans ton cartable d''enfant.
+
+
+    La dernière slide pourrait bien te faire grincer des dents 👀
+
+
+    Quel goûter d''école te manque le plus aujourd''hui ? 🍫
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu veux replonger dans les années 90-2000.
+
+
+    📤 Partage-le à un ami, qui a forcément troqué son goûter un jour à la récré 🤝.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #annees2000 #souvenirsdenfance #culturegenerale'
+  medias:
+  - medias/2026-12-14/2026-12-20_2000_carro/01.jpg
+  - medias/2026-12-14/2026-12-20_2000_carro/02.jpg
+  - medias/2026-12-14/2026-12-20_2000_carro/03.jpg
+  - medias/2026-12-14/2026-12-20_2000_carro/04.jpg
+  - medias/2026-12-14/2026-12-20_2000_carro/05.jpg
+  - medias/2026-12-14/2026-12-20_2000_carro/06.jpg
+  - medias/2026-12-14/2026-12-20_2000_carro/07.jpg
+  - medias/2026-12-14/2026-12-20_2000_carro/08.jpg
+  couverture: medias/2026-12-14/2026-12-20_2000_carro/01.jpg
+- id: 2026-12-20_2100_video
+  jour: dimanche
+  date: '2026-12-20'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Objets d''autrefois réinventés en version futuriste absurde'
+  accroche: 'Ton réveil du futur : [RÉVEIL] *SONNERIE* 3000'
+  legende: 'Ton réveil pourrait bien atterrir sur Mars 🚀⏰
+
+
+    Tu te lèverais à l''heure avec un réveil qui flotte et clignote, ou tu préfères le bon vieux "bip" qui te fait
+    détester la vie ? 😏
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #CultureG #Curiosites #Futur #Insolite #ObjetsDAutrefois'
+  medias:
+  - medias/2026-12-14/2026-12-20_2100_video/reel.mp4
+  couverture: medias/2026-12-14/2026-12-20_2100_video/couverture.jpg
+  source: 2026-12-20_1700_carro
