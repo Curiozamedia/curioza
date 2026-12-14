@@ -1,0 +1,377 @@
+# PLANNING DE LA SEMAINE — à vérifier avant publication
+# Pour chaque post, change la ligne 'statut' :
+#   a_valider -> pas encore vérifié (NE SERA PAS publié si validation_requise: true)
+#   ok        -> validé, sera publié automatiquement à l'heure prévue
+#   refuse    -> ne sera jamais publié
+# Raccourci : mets 'tout_valider: true' pour valider d'un coup tous les posts 'a_valider'.
+# Tu peux aussi modifier 'legende' ou 'heure' directement ici.
+
+semaine: '2026-12-21'
+phase: normal
+tout_valider: false
+genere_le: 2026-12-14T15:30
+posts:
+- id: 2026-12-21_0800_carro
+  jour: lundi
+  date: '2026-12-21'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les objets de ta chambre d'ado que tu as forcément eus (sans marques)
+  contenu:
+    titre_couverture: Les [OBJETS] de ta chambre d'ado que tu as *forcément* eus
+    sous_titre: Version 1985-2005, sans marques, promis
+    slides:
+    - titre: Le [BALADEUR] des nuits blanches
+      texte: Piles qui s'épuisent au pire moment, cassettes rembobinées au crayon, et une *cassette enregistrée*
+        d'émission radio qu'on écoutait en boucle.
+    - titre: Le *poster* qui cachait le mur
+      texte: Des posters scotchés aux quatre coins, des coins qui se décollent, et parfois de la peinture qui part
+        avec eux quand on déménage.
+    - titre: Le [CAHIER] à couverture plastifiée
+      texte: Couverture recouverte de papier kraft, des dessins au stylo bille sur chaque page, et des *mots doux*
+        glissés entre deux cours de maths.
+    - titre: Le *téléphone* à fil du salon
+      texte: Fil tendu jusqu'au couloir pour parler en cachette, et des parents qui décrochaient sur la ligne en
+        pleine conversation. Tu connais la scène.
+    question_fin: Lequel t'a fait le plus *replonger* ?
+  sujet: Objets de chambre d'ado que tu as forcément eus, 1985-2005
+  legende: 'Ta chambre d''ado te fait replonger ? 📼
+
+
+    Baladeur, posters, cahiers couverts de kraft et téléphone à fil : des objets que beaucoup de ados de 1985 à
+    2005 ont eus. Swipe pour retrouver les détails oubliés.
+
+
+    La dernière slide a un détail que personne n''avoue avoir fait au fil du téléphone 👀
+
+
+    Quel objet de ta chambre d''ado tu regrettes encore ? 💬
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu voudras les raconter.
+
+
+    📤 Partage-le à un ami, lui rappeler sa propre chambre d''ado et les cassettes au crayon.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #generation2000 #souvenirs #culturegenerale'
+  medias:
+  - medias/2026-12-21/2026-12-21_0800_carro/01.jpg
+  - medias/2026-12-21/2026-12-21_0800_carro/02.jpg
+  - medias/2026-12-21/2026-12-21_0800_carro/03.jpg
+  - medias/2026-12-21/2026-12-21_0800_carro/04.jpg
+  - medias/2026-12-21/2026-12-21_0800_carro/05.jpg
+  - medias/2026-12-21/2026-12-21_0800_carro/06.jpg
+  couverture: medias/2026-12-21/2026-12-21_0800_carro/01.jpg
+- id: 2026-12-21_1100_carro
+  jour: lundi
+  date: '2026-12-21'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Lieux de France aux histoires étonnantes
+  contenu:
+    titre_couverture: Des [villes] *englouties* sous la France ?
+    sous_titre: Lieux de France aux histoires étonnantes
+    slides:
+    - titre: Le *Mont* qui devient île
+      texte: 'Le Mont-Saint-Michel n''est une île que par la marée : à marée haute, la mer l''encercle, à marée
+        basse on peut le rejoindre à pied. Une ville fortifiée qui change de statut deux fois par jour.'
+    - titre: Une église sous les *flots*
+      texte: Au large de la Bretagne, la cité d'Ys occupe une légende célèbre. Et si les côtes bretonnes cachaient,
+        elles aussi, des vestiges que la mer révèle parfois à marée basse ?
+    - titre: Des villages *disparus* dans les dunes
+      texte: Dans les Landes, des dunes en mouvement ont englouti des hameaux. Certains clochers ressortent encore
+        du sable, comme des points d'interrogation plantés dans la forêt.
+    - titre: Un lac qui *cache* une ville
+      texte: En France, la création de retenues d'eau pour l'électricité ou l'eau potable a parfois noyé des villages.
+        Leurs maisons dorment sous la surface, invisibles depuis la berge.
+    - titre: La ville *sous* la mer
+      texte: Selon nous, le long des côtes normandes et bretonnes, la mer a sans doute avalé bien plus qu'on ne
+        le croit. Les légendes de cloches sous les vagues, elles, circulent encore.
+    - titre: Le [secret] des *bizarreries* locales
+      texte: 'Une idée à creuser : et si chaque ville française cachait une histoire sous ses pavés ? Les archives
+        locales sont pleines de surprises, à condition de savoir les chercher.'
+    question_fin: Quelle ville *cachée* aimerais-tu voir ressortir de l'eau ?
+  sujet: 'Lieux de France aux histoires étonnantes : villes englouties et bizarreries'
+  legende: 'Il existe des villes que la mer ou l''eau ont avalées 🌊
+
+
+    Le Mont-Saint-Michel, les villages noyés sous des retenues et les hameaux ensevelis par les dunes : la France
+    cache des histoires qui surprennent. Swipe pour les découvrir.
+
+
+    Le dernier slide change le regard sur tout ce qu''on croit connaître 👀
+
+
+    Tu connaissais l''un de ces lieux ? Dis-le en commentaire 🏝️
+
+
+    💾 Enregistre ce carrousel pour pour retrouver ces lieux lors de ton prochain week-end en bord de mer.
+
+
+    📤 Partage-le à un ami, pour qu''il découvre que la France a aussi ses villes perdues.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #France #histoire #curiosites #patrimoine'
+  medias:
+  - medias/2026-12-21/2026-12-21_1100_carro/01.jpg
+  - medias/2026-12-21/2026-12-21_1100_carro/02.jpg
+  - medias/2026-12-21/2026-12-21_1100_carro/03.jpg
+  - medias/2026-12-21/2026-12-21_1100_carro/04.jpg
+  - medias/2026-12-21/2026-12-21_1100_carro/05.jpg
+  - medias/2026-12-21/2026-12-21_1100_carro/06.jpg
+  - medias/2026-12-21/2026-12-21_1100_carro/07.jpg
+  - medias/2026-12-21/2026-12-21_1100_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-21_1100_carro/01.jpg
+- id: 2026-12-21_1300_devin
+  jour: lundi
+  date: '2026-12-21'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 12 + 9 × 10 − 11 = ?'
+  reponse: '91 (piège : 199)'
+  legende: 'La réponse n''est pas 199 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-21/2026-12-21_1300_devin/reel.mp4
+  couverture: medias/2026-12-21/2026-12-21_1300_devin/couverture.jpg
+- id: 2026-12-21_1400_carro
+  jour: lundi
+  date: '2026-12-21'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : le supermarché'
+  contenu:
+    titre_couverture: 'LE DUEL [FRANCE] VS *DANEMARK* : LE SUPERMARCHÉ'
+    sous_titre: 'Caddie, sac, chariot et pièce : qui gagne le match des courses ?'
+    slides:
+    - titre: LA [PIÈCE] DU CADDIE
+      texte: Au Danemark, il faut parfois une pièce pour détacher un caddie, qu'on récupère en le ramenant. Chez
+        toi, ce serait une bonne idée ? Peut-être que la petite pièce est déjà devenue ton *meilleur ami*.
+    - titre: LE SAC, UN [COMBAT]
+      texte: En France, on oublie souvent son sac réutilisable. Au Danemark, beaucoup viennent avec le leur, et
+        certains *trient* même leurs déchets à la caisse. Un duel de discipline, et toi, tu fais quoi ?
+    - titre: FILE D'ATTENTE *SILENCIEUSE*
+      texte: 'Idée à creuser : dans certains pays nordiques, on fait souvent la file sans trop parler, et chacun
+        range ses courses vite. Ton *réflexe* en caisse, c''est plutôt blague ou silence ?'
+    - titre: LE CHARIOT *RANGÉ*
+      texte: Beaucoup de Français laissent le chariot n'importe où après les courses. Dans certaines villes du nord
+        de l'Europe, on le ramène au bon endroit, souvent sans y penser. Un petit geste qui en dit long.
+    - titre: LE PANIER *ÉCO-TRI*
+      texte: 'Le tri des emballages varie beaucoup selon les pays et les communes. Ce qui est sûr : un bon réflexe,
+        c''est de lire les consignes locales. Et toi, tu trouves ça *facile* ou un vrai casse-tête ?'
+    - titre: LE VERDICT DES *CAISSES*
+      texte: Match nul ? Peut-être. Entre pièces, sacs et chariots, chaque pays a ses petites manies. Et si la vraie
+        victoire, c'était de rendre la course *plus agréable* pour tout le monde ?
+    question_fin: Lequel de ces réflexes te paraît le plus *naturel* au supermarché ?
+  sujet: 'Le duel France vs Danemark : le supermarché'
+  legende: 'Le caddie, la pièce et le sac : qui gagne le duel des courses ? 🛒
+
+
+    Entre pièce de caddie, sac réutilisable et chariot rangé, le supermarché cache plein de petites habitudes qui
+    changent d''un pays à l''autre. Swipe pour voir le match complet.
+
+
+    La dernière slide tranche le duel avec une idée un peu inattendue 👀
+
+
+    Tu es team sac réutilisable ou team oubli express ? 😏
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu fais tes courses et que tu veux briller à la caisse.
+
+
+    📤 Partage-le à un ami, celui qui oublie toujours son sac et qui a besoin de se faire chambrer 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #danemark #supermarche #quotidien'
+  medias:
+  - medias/2026-12-21/2026-12-21_1400_carro/01.jpg
+  - medias/2026-12-21/2026-12-21_1400_carro/02.jpg
+  - medias/2026-12-21/2026-12-21_1400_carro/03.jpg
+  - medias/2026-12-21/2026-12-21_1400_carro/04.jpg
+  - medias/2026-12-21/2026-12-21_1400_carro/05.jpg
+  - medias/2026-12-21/2026-12-21_1400_carro/06.jpg
+  - medias/2026-12-21/2026-12-21_1400_carro/07.jpg
+  - medias/2026-12-21/2026-12-21_1400_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-21_1400_carro/01.jpg
+- id: 2026-12-21_1700_carro
+  jour: lundi
+  date: '2026-12-21'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Et si la gravité s'inversait une minute dans des lieux du quotidien
+  contenu:
+    titre_couverture: Et si la [gravité] s'inversait *une minute* ?
+    sous_titre: Le chaos domestique version ciel
+    slides:
+    - titre: '[Lavabo] à l''envers'
+      texte: Et si l'eau du lavabo remontait en gouttes vers le plafond ? Ton *shampooing* deviendrait un petit
+        astéroïde blanc qui te fixe, non ?
+    - titre: Le *métro* en apesanteur
+      texte: Imagine le métro où les voyageurs décollent du sol vers le plafond. Les sacs à dos partiraient vers
+        le haut, et personne ne saurait où poser *son coude*.
+    - titre: La [boulangerie] sens dessus dessous
+      texte: Les baguettes monteraient vers le ciel comme des fusées. Le pain *décollerait* de la vitrine, et la
+        caissière aurait un vrai casse-tête avec la monnaie.
+    - titre: La piscine *à l'envers*
+      texte: Et si l'eau restait collée au plafond comme une immense méduse liquide ? Les nageurs flotteraient vers
+        le haut, pieds en l'air, sans jamais toucher *le fond*.
+    question_fin: Lequel t'a mis le plus *mal à l'aise* ?
+  sujet: Gravité inversée une minute dans des lieux du quotidien, angle inédit
+  legende: 'Imagine ta cuisine qui se retourne le temps d''une minute 🙃
+
+
+    Ton bol de céréales, ta baguette et même la piscine du coin pourraient décoller vers le plafond. Swipe pour
+    voir le chaos complet, c''est plus drôle que ça en a l''air.
+
+
+    La dernière slide est celle qui ferait vraiment paniquer tout le monde 👀
+
+
+    Tu te mets quoi au pied du mur en premier, dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour t''as besoin de ce délire absurde pour tes prochaines soirées entre potes.
+
+
+    📤 Partage-le à un ami, qu''il imagine avec toi ce qui tomberait vers le plafond chez lui 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #absurde #imaginetonmonde #gravite'
+  medias:
+  - medias/2026-12-21/2026-12-21_1700_carro/01.jpg
+  - medias/2026-12-21/2026-12-21_1700_carro/02.jpg
+  - medias/2026-12-21/2026-12-21_1700_carro/03.jpg
+  - medias/2026-12-21/2026-12-21_1700_carro/04.jpg
+  - medias/2026-12-21/2026-12-21_1700_carro/05.jpg
+  - medias/2026-12-21/2026-12-21_1700_carro/06.jpg
+  couverture: medias/2026-12-21/2026-12-21_1700_carro/01.jpg
+- id: 2026-12-21_2000_carro
+  jour: lundi
+  date: '2026-12-21'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: L'origine d'expressions françaises que tu dis tous les jours
+  contenu:
+    titre_couverture: Tu dis ça tous les jours, mais tu sais *d'où ça vient* ?
+    sous_titre: Les expressions françaises et leurs origines bizarres
+    slides:
+    - titre: '[Poser] un lapin'
+      texte: 'Ça veut dire ne pas venir à un rendez-vous. L''origine exacte n''est pas certaine : une piste évoque
+        l''idée de « laisser un lapin » en gage, une autre une vieille histoire de lièvre. À toi de choisir ta version
+        préférée.'
+    - titre: Avoir *les yeux plus gros que le ventre*
+      texte: L'expression décrit quelqu'un qui se sert trop au moment du repas. Le *ventre* fait la morale aux *yeux*
+        gourmands.
+    - titre: Tomber dans les *pommes*
+      texte: S'évanouir, ça se disait déjà au XIXe siècle. Certains pensent que l'expression vient des cris des
+        marchands de pommes... une idée plausible, mais non prouvée.
+    - titre: Mettre son grain de *sel*
+      texte: Donner son avis même quand personne ne l'a demandé. Le *sel* était autrefois précieux, et son commerce
+        a longtemps été surveillé et taxé.
+    - titre: Une expression [bonus]
+      texte: 'Pas de répétition ici : juste une idée fun. Chaque expression garde une trace de la vie d''autrefois,
+        entre cuisine, marché et campagne.'
+    - titre: Ton *avis* compte, mais *pas trop*
+      texte: Ces expressions sont des petites capsules d'histoire. La prochaine fois que tu les dis, tu sauras qu'elles
+        ont un passé.
+    question_fin: Laquelle de ces expressions tu utilises *sans y penser* ?
+  sujet: Origine d'expressions françaises qu'on dit tous les jours
+  legende: 'Tu la dis tous les jours, mais tu connais son histoire ? 🤔
+
+
+    On passe en revue des expressions françaises du quotidien et leurs origines souvent surprenantes. Certaines
+    ont des explications plausibles, d''autres restent des hypothèses. Swipe pour voir !
+
+
+    Les dernières slides réservent une expression que tu ne soupçonnes pas... 👀
+
+
+    Quelle expression tu dis sans t''en rendre compte ? 😄
+
+
+    💾 Enregistre ce carrousel pour retrouver ces expressions la prochaine fois que tu les entends.
+
+
+    📤 Partage-le à un ami, ton pote qui dit « tomber dans les pommes » sans rien savoir d''autre.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #expressionsfrancaises #curiosites #histoirefrancaise #savoirinutile'
+  medias:
+  - medias/2026-12-21/2026-12-21_2000_carro/01.jpg
+  - medias/2026-12-21/2026-12-21_2000_carro/02.jpg
+  - medias/2026-12-21/2026-12-21_2000_carro/03.jpg
+  - medias/2026-12-21/2026-12-21_2000_carro/04.jpg
+  - medias/2026-12-21/2026-12-21_2000_carro/05.jpg
+  - medias/2026-12-21/2026-12-21_2000_carro/06.jpg
+  - medias/2026-12-21/2026-12-21_2000_carro/07.jpg
+  - medias/2026-12-21/2026-12-21_2000_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-21_2000_carro/01.jpg
+- id: 2026-12-21_2100_video
+  jour: lundi
+  date: '2026-12-21'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Gravité inversée une minute dans des lieux du quotidien, angle inédit'
+  accroche: Ton [lavabo] tient à l'envers... *tu n'y crois pas*
+  legende: 'Ton lavabo peut remonter à l''envers, le métro peut flotter : la gravité prend des vacances 🙃
+
+
+    Quel lieu du quotidien tu voudrais voir en apesanteur, et pourquoi ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #gravite #apesanteur #illustrationIA'
+  medias:
+  - medias/2026-12-21/2026-12-21_2100_video/reel.mp4
+  couverture: medias/2026-12-21/2026-12-21_2100_video/couverture.jpg
+  source: 2026-12-21_1700_carro
