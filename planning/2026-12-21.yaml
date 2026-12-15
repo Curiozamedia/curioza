@@ -9,7 +9,7 @@
 semaine: '2026-12-21'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-14T15:30
+genere_le: 2026-12-15T20:17
 posts:
 - id: 2026-12-21_0800_carro
   jour: lundi
@@ -375,3 +375,363 @@ posts:
   - medias/2026-12-21/2026-12-21_2100_video/reel.mp4
   couverture: medias/2026-12-21/2026-12-21_2100_video/couverture.jpg
   source: 2026-12-21_1700_carro
+- id: 2026-12-22_0800_carro
+  jour: mardi
+  date: '2026-12-22'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Et si les animaux de compagnie avaient la taille d'un immeuble en pleine ville (malaise drôle garanti)
+  contenu:
+    titre_couverture: Et si ton [chat] pesait plus lourd que ton *immeuble* ?
+    sous_titre: Le malaise commence à la boulangerie du coin
+    slides:
+    - titre: Le [facteur] de la rue
+      texte: Ton chien géant ne rentre plus par la porte. Il attend *sagement* devant l'immeuble, la langue qui
+        pend comme un toboggan.
+    - titre: Le *hamster* qui gère la mairie
+      texte: Un hamster de la taille d'une tour de bureaux ronge tranquillement les câbles du quartier. Personne
+        n'ose lui demander de s'arrêter.
+    - titre: Le *poisson rouge* sur le toit
+      texte: Un poisson rouge géant nage dans une piscine posée sur un toit. Les voisins du dessous se demandent
+        pourquoi leur balcon ressemble soudain à un aquarium.
+    - titre: La *tortue* qui traverse [la ville]
+      texte: Une tortue de la taille d'un immeuble avance à la vitesse d'un escargot. On se demande si le feu aura
+        le temps de repasser au vert avant qu'elle atteigne le trottoir.
+    - titre: Le *lapin* qui [réveille] tout le quartier
+      texte: 'Un lapin géant tape du pied à 3 heures du matin. Les immeubles tremblent, et la seule question qui
+        reste est : qui va le nourrir ?'
+    question_fin: Lequel t'a mis le plus *mal à l'aise* ?
+  sujet: Animaux de compagnie géants à la taille d'un immeuble en ville, angle inédit
+  legende: 'Ton animal de compagnie n''a plus le droit de rentrer dans l''ascenseur 🐾
+
+
+    Imagine ton chat, ton chien ou ton lapin à la taille d''un immeuble en plein centre-ville. Chaque slide pose
+    un scénario plus absurde que le précédent, entre voisins paniqués et services municipaux dépassés.
+
+
+    La dernière slide pose une question que personne n''a envie de se poser un mardi matin 👀
+
+
+    Quel animal géant te ferait déménager en urgence ? 😅
+
+
+    💾 Enregistre ce carrousel pour les prochaines fois où tu auras besoin d''une excuse absurde pour ton chat.
+
+
+    📤 Partage-le à un ami, à celui ou celle qui a un lapin qui fait trop de bruit la nuit 🐇.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #absurde #ettsi #animauxdecompagnie'
+  medias:
+  - medias/2026-12-21/2026-12-22_0800_carro/01.jpg
+  - medias/2026-12-21/2026-12-22_0800_carro/02.jpg
+  - medias/2026-12-21/2026-12-22_0800_carro/03.jpg
+  - medias/2026-12-21/2026-12-22_0800_carro/04.jpg
+  - medias/2026-12-21/2026-12-22_0800_carro/05.jpg
+  - medias/2026-12-21/2026-12-22_0800_carro/06.jpg
+  - medias/2026-12-21/2026-12-22_0800_carro/07.jpg
+  couverture: medias/2026-12-21/2026-12-22_0800_carro/01.jpg
+- id: 2026-12-22_1100_carro
+  jour: mardi
+  date: '2026-12-22'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Petites habitudes qui changent une journée (avec explication simple)
+  contenu:
+    titre_couverture: 'Ta journée tient à [5 minutes] : les *petites habitudes* qui la font basculer'
+    sous_titre: Psychologie au quotidien, avec un conseil à tester dès demain
+    slides:
+    - titre: '[Le] *premier geste* compte'
+      texte: 'Ton cerveau aime les routines simples. Et si un verre d''eau au réveil lançait une série de petits
+        choix plus sains ? À toi de tester : c''est une idée, pas une règle.'
+    - titre: Le *téléphone* hors de portée
+      texte: 'Poser ton téléphone dans une autre pièce la nuit pourrait réduire la tentation de scroller. L''idée
+        : ce qui est loin est moins tentant, parce qu''il faut un petit effort pour le prendre.'
+    - titre: Ranger *un seul objet* par jour
+      texte: Ranger un petit truc chaque soir, et l'espace se reprend petit à petit. Et si ça améliorait aussi ton
+        humeur du lendemain ? Une opinion à vérifier sur toi-même.
+    - titre: Marcher *deux minutes* après le repas
+      texte: Une courte marche après manger pourrait t'aider à éviter le coup de barre de l'après-midi. C'est une
+        habitude minuscule, mais elle peut transformer ta journée.
+    - titre: Dire *merci* à voix haute
+      texte: Remercier quelqu'un à voix haute, même pour un petit service, peut rendre la journée plus agréable
+        pour les deux. Teste-le pendant une semaine et observe ce qui change.
+    question_fin: Quelle habitude t'a *fait changer* ta journée sans que tu t'en rendes compte ?
+  sujet: Petites habitudes qui changent une journée, expliquées simplement
+  legende: 'Ta journée se joue parfois à 5 minutes près 🌅
+
+
+    Un verre d''eau, un téléphone loin du lit, une petite marche : rien de spectaculaire, mais ça peut tout changer.
+    Swipe pour tester les 5 habitudes qui font la différence.
+
+
+    La dernière habitude est la plus simple de toutes, et pourtant beaucoup l''oublient 👀
+
+
+    Laquelle tu vas tester demain ? 💬
+
+
+    💾 Enregistre ce carrousel pour pour la tester pendant une semaine.
+
+
+    📤 Partage-le à un ami, qui a besoin d''une journée un peu plus douce.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #psychologie #cerveau #habitudes #developpementpersonnel #culturegenerale'
+  medias:
+  - medias/2026-12-21/2026-12-22_1100_carro/01.jpg
+  - medias/2026-12-21/2026-12-22_1100_carro/02.jpg
+  - medias/2026-12-21/2026-12-22_1100_carro/03.jpg
+  - medias/2026-12-21/2026-12-22_1100_carro/04.jpg
+  - medias/2026-12-21/2026-12-22_1100_carro/05.jpg
+  - medias/2026-12-21/2026-12-22_1100_carro/06.jpg
+  - medias/2026-12-21/2026-12-22_1100_carro/07.jpg
+  couverture: medias/2026-12-21/2026-12-22_1100_carro/01.jpg
+- id: 2026-12-22_1300_devin
+  jour: mardi
+  date: '2026-12-22'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 4 − 3 × 3 + 7 × 5 = ?'
+  reponse: '30 (piège : 50)'
+  legende: 'La réponse n''est pas 50 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-21/2026-12-22_1300_devin/reel.mp4
+  couverture: medias/2026-12-21/2026-12-22_1300_devin/couverture.jpg
+- id: 2026-12-22_1400_carro
+  jour: mardi
+  date: '2026-12-22'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des maisons construites dans des endroits impossibles
+  contenu:
+    titre_couverture: Des [maisons] qui défient la gravité, le bon sens et les *architectes*
+    sous_titre: Tu habiterais là, toi ?
+    slides:
+    - titre: Maison [suspendue] à la falaise
+      texte: Certaines maisons sont accrochées à des falaises, parfois au-dessus du vide. Selon nous, il faut une
+        sacrée confiance dans la roche pour dormir là. Les *fondations* sont creusées dans la pierre, pas posées
+        sur du sol.
+    - titre: Maison [dans] l'arbre géant
+      texte: 'Dans certaines forêts, on a construit des cabanes perchées entre les branches. Idée folle : et si
+        la maison bougeait avec le vent, *comme un bateau* ?'
+    - titre: Maison [flottante] sur l'eau
+      texte: Des maisons sur pilotis ou sur pontons existent depuis très longtemps. Elles suivent le niveau de l'eau,
+        mais *tu dois* aimer le clapotis, non ?
+    - titre: Maison [creusée] dans la montagne
+      texte: 'Des habitations ont été taillées directement dans la roche, à l''abri du vent et de la chaleur. Pas
+        besoin de *briques* : la montagne fait le travail.'
+    - titre: Maison [au-dessus] du vide
+      texte: 'Imagine une maison posée sur une colonne au milieu d''un lac gelé. L''idée est absurde, mais elle
+        pose une vraie question : jusqu''où peut-on *construire* ?'
+    - titre: Maison [insolite] sous la terre
+      texte: Des maisons enterrées existent, avec un toit recouvert de verdure. Elles se fondent dans le paysage,
+        comme si elles *disparaissaient* sous la colline.
+    question_fin: Laquelle tu *habiterais* sans une seconde d'hésitation ?
+  sujet: Maisons construites dans des endroits impossibles, angle inédit
+  legende: 'Ta maison, elle tient sur un rocher ? 🏔️
+
+
+    Falaises, arbres géants, lacs gelés : on a construit des maisons dans des endroits qui semblent impossibles.
+    Certaines sont vraiment habitées, d''autres sont des idées folles. Swipe pour voir lesquelles.
+
+
+    La dernière slide pose une question que personne ne se pose jamais 👀
+
+
+    Tu choisis quel endroit, la falaise ou le lac gelé ? 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces idées de maisons le jour où tu rêves d''ailleurs.
+
+
+    📤 Partage-le à un ami, il rêve peut-être déjà de vivre au bord du vide 🏡.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #architecture #insolite #maisons'
+  medias:
+  - medias/2026-12-21/2026-12-22_1400_carro/01.jpg
+  - medias/2026-12-21/2026-12-22_1400_carro/02.jpg
+  - medias/2026-12-21/2026-12-22_1400_carro/03.jpg
+  - medias/2026-12-21/2026-12-22_1400_carro/04.jpg
+  - medias/2026-12-21/2026-12-22_1400_carro/05.jpg
+  - medias/2026-12-21/2026-12-22_1400_carro/06.jpg
+  - medias/2026-12-21/2026-12-22_1400_carro/07.jpg
+  - medias/2026-12-21/2026-12-22_1400_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-22_1400_carro/01.jpg
+- id: 2026-12-22_1700_carro
+  jour: mardi
+  date: '2026-12-22'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : les transports du quotidien'
+  contenu:
+    titre_couverture: 'LE DUEL [FRANCE] VS *CORÉE DU SUD* : QUI GAGNE LE TRAJET DU MATIN ?'
+    sous_titre: 'Métro, bus, tickets et escalators : on compare sans prendre parti'
+    slides:
+    - titre: LE [MÉTRO] DE SÉOUL
+      texte: À Séoul, on a l'impression que le métro est d'une ponctualité redoutable. Côté France, on a plutôt
+        l'habitude de surveiller les grèves avant de partir.
+    - titre: LE [TICKET] QUI CHANGE TOUT
+      texte: En Corée, une même carte de transport peut aussi servir à payer un café ou des courses. En France,
+        on jongle encore souvent entre l'appli et le carnet de tickets.
+    - titre: LE [BUS] ET LE SILENCE
+      texte: Dans certaines villes françaises, on aime discuter dans le bus, et la météo fait souvent office de
+        sujet de secours. Ailleurs, le *silence* semble être la règle, et on finit vite par la suivre.
+    - titre: LE [TAPIS] ROULANT DU QUOTIDIEN
+      texte: Sur un escalator, on ne se place pas toujours du même côté selon les villes. Le vrai duel ? Savoir
+        *où se placer* sans gêner personne.
+    question_fin: Lequel de ces trajets te mettrait le plus *mal à l'aise* ?
+  sujet: 'Le duel France vs Corée du Sud : les transports du quotidien'
+  legende: 'Métro, bus ou escalator : qui gagne le duel du quotidien ? 🚇
+
+
+    On compare les habitudes de transport entre la France et la Corée du Sud, sans dire qui fait mieux. Entre tickets,
+    silence dans le bus et côté de l''escalator, il y a plus de surprises qu''on croit.
+
+
+    La dernière slide va te faire rire jaune, promis 👀
+
+
+    Tu prends plutôt le bus, le métro ou la trottinette ? 💬
+
+
+    💾 Enregistre ce carrousel pour pour le retrouver avant ton prochain trajet 🚆.
+
+
+    📤 Partage-le à un ami, pour savoir qui de vous deux garde le meilleur tempo dans le métro 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #coree #transportencommun'
+  medias:
+  - medias/2026-12-21/2026-12-22_1700_carro/01.jpg
+  - medias/2026-12-21/2026-12-22_1700_carro/02.jpg
+  - medias/2026-12-21/2026-12-22_1700_carro/03.jpg
+  - medias/2026-12-21/2026-12-22_1700_carro/04.jpg
+  - medias/2026-12-21/2026-12-22_1700_carro/05.jpg
+  - medias/2026-12-21/2026-12-22_1700_carro/06.jpg
+  couverture: medias/2026-12-21/2026-12-22_1700_carro/01.jpg
+- id: 2026-12-22_2000_carro
+  jour: mardi
+  date: '2026-12-22'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les métiers et commerces qui ont disparu de nos rues
+  contenu:
+    titre_couverture: Ces [métiers] qui ont *disparu* de nos rues
+    sous_titre: Ceux que tu as peut-être croisés sans jamais y faire attention
+    slides:
+    - titre: Le [rémouleur] ambulant
+      texte: Il passait dans les rues avec sa meule à pédale et aiguisait couteaux et ciseaux directement sur le
+        trottoir. Aujourd'hui, on jette plutôt que de réparer ? Peut-être, et c'est bien dommage.
+    - titre: Le *porteur d'eau* oublié
+      texte: Avant l'eau courante dans chaque logement, certains foyers ruraux dépendaient encore de porteurs qui
+        livraient seaux et bidons à domicile. Une idée de métier qui semble venir d'un autre siècle.
+    - titre: La *cabine* téléphonique
+      texte: Elle était là, au coin de la rue, avec ses jetons et ses cartes à puce. Beaucoup de jeunes d'aujourd'hui
+        ne savent sans doute plus à quoi elle servait.
+    - titre: Le *marchand de glaces* à vélo
+      texte: 'Il sonnait sa clochette dans les parcs et les plages, avec sa glacière en bois sur le guidon. Une
+        question à se poser : où sont passés ces petits *rendez-vous sucrés* du quotidien ?'
+    - titre: Le *ressemeleur* de quartier
+      texte: Il redonnait vie à tes chaussures en quelques minutes, dans une échoppe qui sentait le cuir et la colle.
+        Selon nous, réparer était alors la norme, pas l'exception.
+    question_fin: Lequel de ces métiers te *manque* le plus, ou lequel tu n'as jamais connu ?
+  sujet: Métiers et commerces disparus de nos rues, angle inédit des 85-05
+  legende: 'Tu as peut-être croisé ces métiers sans y penser 🛠️
+
+
+    Aiguiseur sur trottoir, porteur d''eau, cabine téléphonique, marchand de glaces à vélo... Certains ont disparu
+    sans bruit. Swipe pour les redécouvrir.
+
+
+    Le dernier exemple est celui qu''on oublie toujours, et il dit beaucoup sur nos habitudes 👀
+
+
+    Tu en as connu combien, toi ? 💬
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces métiers à la prochaine balade en ville.
+
+
+    📤 Partage-le à un ami, qui a grandi avec ces petits commerces de quartier.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #culturegenerale #annees90 #souvenirs #curiosites'
+  medias:
+  - medias/2026-12-21/2026-12-22_2000_carro/01.jpg
+  - medias/2026-12-21/2026-12-22_2000_carro/02.jpg
+  - medias/2026-12-21/2026-12-22_2000_carro/03.jpg
+  - medias/2026-12-21/2026-12-22_2000_carro/04.jpg
+  - medias/2026-12-21/2026-12-22_2000_carro/05.jpg
+  - medias/2026-12-21/2026-12-22_2000_carro/06.jpg
+  - medias/2026-12-21/2026-12-22_2000_carro/07.jpg
+  couverture: medias/2026-12-21/2026-12-22_2000_carro/01.jpg
+- id: 2026-12-22_2100_video
+  jour: mardi
+  date: '2026-12-22'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Animaux de compagnie géants à la taille d''un immeuble en ville, angle inédit'
+  accroche: Le [FACTEUR] qui *gère* la rue ?
+  legende: 'Un hamster géant qui fait la loi en mairie, ça te dérange ? 🐹
+
+
+    Quel animal géant tu voudrais voir débarquer dans ta ville ?
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #CultureG #Curiosites #AnimauxGeants #InsolitePlanet #IA'
+  medias:
+  - medias/2026-12-21/2026-12-22_2100_video/reel.mp4
+  couverture: medias/2026-12-21/2026-12-22_2100_video/couverture.jpg
+  source: 2026-12-22_0800_carro
