@@ -9,7 +9,7 @@
 semaine: '2026-12-21'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-15T20:17
+genere_le: 2026-12-16T12:32
 posts:
 - id: 2026-12-21_0800_carro
   jour: lundi
@@ -735,3 +735,363 @@ posts:
   - medias/2026-12-21/2026-12-22_2100_video/reel.mp4
   couverture: medias/2026-12-21/2026-12-22_2100_video/couverture.jpg
   source: 2026-12-22_0800_carro
+- id: 2026-12-23_0800_carro
+  jour: mercredi
+  date: '2026-12-23'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: 'Records naturels fous : animaux, plantes, phénomènes'
+  contenu:
+    titre_couverture: LA NATURE A DES [RECORDS] DE FOU
+    sous_titre: Des *champions* que tu ne croiras jamais
+    slides:
+    - titre: Le [champion] de la lenteur
+      texte: Certains lichens poussent de quelques millimètres par an. Une croûte grise sur un rocher peut donc
+        avoir des siècles, sans jamais se presser.
+    - titre: Une plante qui *sent* la charogne
+      texte: Le titan arum, grande fleur d'Indonésie, dégage une odeur de chair en décomposition pour attirer les
+        insectes. Il ne fleurit que rarement, et son nom fait déjà peur.
+    - titre: Le [record] du plus lourd *volant*
+      texte: Le mâle de l'outarde kori, oiseau africain, figure parmi les oiseaux volants les plus lourds. Il doit
+        prendre beaucoup d'élan pour décoller.
+    - titre: Un phénomène qui *défie* la logique
+      texte: Les aurores boréales naissent de particules solaires qui heurtent la haute atmosphère. Ce sont des
+        collisions invisibles, transformées en rideaux de lumière.
+    question_fin: Lequel t'a le plus *surpris* ?
+  sujet: 'Records naturels fous : animaux, plantes et phénomènes'
+  legende: 'La nature a des records qui défient toute logique 🌿
+
+
+    Un lichen qui attend des siècles, une fleur qui sent la charogne, un oiseau lourd qui peine à décoller… Swipe
+    pour voir les champions les plus bizarres.
+
+
+    Les dernières slides vont te faire réviser tes idées sur le ciel 👀
+
+
+    Quel record naturel te semble le plus fou ? 🌍
+
+
+    💾 Enregistre ce carrousel pour retrouver ces records quand tu en auras besoin en soirée quiz.
+
+
+    📤 Partage-le à un ami, qui adore les trucs bizarres de la nature.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #nature #anecdotes #saviezvous'
+  medias:
+  - medias/2026-12-21/2026-12-23_0800_carro/01.jpg
+  - medias/2026-12-21/2026-12-23_0800_carro/02.jpg
+  - medias/2026-12-21/2026-12-23_0800_carro/03.jpg
+  - medias/2026-12-21/2026-12-23_0800_carro/04.jpg
+  - medias/2026-12-21/2026-12-23_0800_carro/05.jpg
+  - medias/2026-12-21/2026-12-23_0800_carro/06.jpg
+  couverture: medias/2026-12-21/2026-12-23_0800_carro/01.jpg
+- id: 2026-12-23_1100_carro
+  jour: mercredi
+  date: '2026-12-23'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des inventions totalement inutiles mais magnifiques
+  contenu:
+    titre_couverture: Des [INVENTIONS] *inutiles* mais tellement *magnifiques*
+    sous_titre: Le génie qui ne sert à rien, et c'est justement ça le charme
+    slides:
+    - titre: Le [parapluie] troué
+      texte: Un parapluie *percé* exprès pour laisser passer la pluie en fines gouttes sur ton visage. Magnifique,
+        trempé, et franchement inutile.
+    - titre: Le *grille-pain* à ombres
+      texte: Il ne grille rien, il projette sur le mur des silhouettes de toasts dansants. Le petit-déjeuner devient
+        un petit théâtre d'ombres.
+    - titre: Le [sablier] à bulles
+      texte: Au lieu de sable, il laisse couler des bulles de savon irisées. À notre avis, le temps n'a jamais été
+        aussi léger.
+    - titre: La *chaise* pour nuages
+      texte: Un fauteuil suspendu à des ballons à hélium, pensé pour flotter au-dessus des arbres. Pas pour s'asseoir,
+        juste pour contempler.
+    - titre: L'[horloge] qui ralentit la pluie
+      texte: Un cadran d'argent qui ferait tomber chaque goutte au rythme d'une valse. Idée poétique, avouons-le,
+        parfaitement inutile.
+    - titre: Le *miroir* qui murmure
+      texte: Il ne reflète rien, il projette à la place un coucher de soleil sur les murs. Une fenêtre sur un ciel
+        qui n'existe pas.
+    question_fin: Laquelle de ces inventions *inutiles* voudrais-tu avoir chez toi ?
+  sujet: Inventions totalement inutiles mais magnifiques, angle absurde
+  legende: 'Des machines qui ne servent à rien, et on les adorerait quand même 🎩
+
+
+    Un parapluie troué exprès, un grille-pain qui fait du théâtre d''ombres, un sablier à bulles... Le génie sans
+    utilité, c''est parfois le plus beau. Swipe pour tout voir.
+
+
+    La dernière invention est celle qu''on aimerait vraiment acheter 👀
+
+
+    Tu prendrais laquelle, toi, sans hésiter ? 💭
+
+
+    💾 Enregistre ce carrousel pour te souvenir que l''inutile peut être magnifique ✨.
+
+
+    📤 Partage-le à un ami, il rêve sûrement d''un grille-pain à ombres 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #inventions #insolite #absurde'
+  medias:
+  - medias/2026-12-21/2026-12-23_1100_carro/01.jpg
+  - medias/2026-12-21/2026-12-23_1100_carro/02.jpg
+  - medias/2026-12-21/2026-12-23_1100_carro/03.jpg
+  - medias/2026-12-21/2026-12-23_1100_carro/04.jpg
+  - medias/2026-12-21/2026-12-23_1100_carro/05.jpg
+  - medias/2026-12-21/2026-12-23_1100_carro/06.jpg
+  - medias/2026-12-21/2026-12-23_1100_carro/07.jpg
+  - medias/2026-12-21/2026-12-23_1100_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-23_1100_carro/01.jpg
+- id: 2026-12-23_1300_devin
+  jour: mercredi
+  date: '2026-12-23'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 2 − 2 × 12 + 10 × 4 = ?'
+  reponse: '18 (piège : 40)'
+  legende: 'La réponse n''est pas 40 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-21/2026-12-23_1300_devin/reel.mp4
+  couverture: medias/2026-12-21/2026-12-23_1300_devin/couverture.jpg
+- id: 2026-12-23_1400_carro
+  jour: mercredi
+  date: '2026-12-23'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les phrases que tous les parents disaient
+  contenu:
+    titre_couverture: Tes parents disaient [Ça] sans savoir pourquoi… on *décode* tout
+    sous_titre: Les phrases de parents des années 85-05, version décodée
+    slides:
+    - titre: '[Pas] *de* bêtises'
+      texte: '« Pas de bêtises ! » voulait peut-être dire : je ne sais pas trop quoi faire de toi, alors je te fixe
+        une règle floue. Et si le vrai sens tenait en un seul mot ? *Fatigue*.'
+    - titre: « Va jouer *dehors* »
+      texte: 'Pas de téléphone, pas d''écran, juste un ballon et la rue. Cette phrase était peut-être une manière
+        discrète de dire : laisse-nous tranquilles deux heures, on a du linge à plier.'
+    - titre: Mange *ton* assiette
+      texte: On ne mangeait pas forcément parce qu'on avait faim, mais peut-être parce que le repas comptait et
+        qu'on n'avait pas le droit de le gâcher. Une idée de famille, pas une règle de médecin.
+    - titre: « Attends *ta* tour »
+      texte: Le téléphone fixe ne sonnait qu'une fois à la fois, et le répondeur ne se libérait pas tout seul. Cette
+        phrase apprenait peut-être la patience avant même qu'on sache ce qu'était une file d'attente.
+    - titre: « On verra *plus tard* »
+      texte: Le fameux « on verra » était souvent, à mon avis, la version polie de « non », mais on l'entendait
+        comme une promesse. Une phrase qui a peut-être fabriqué pas mal d'optimistes un peu naïfs.
+    - titre: « Tu me *remercieras* »
+      texte: 'Quand on râlait pour un pull ou une coupe de cheveux, la réponse tombait souvent : un jour tu me remercieras.
+        Et parfois, on le faisait vraiment, des années plus tard.'
+    question_fin: Laquelle de ces phrases t'a fait le plus *lever les yeux au ciel* ?
+  sujet: Phrases que tous les parents disaient, décodées pour les 85-05
+  legende: 'Tes parents disaient ça et tu ne comprenais rien 😅
+
+
+    On a décodé six phrases que beaucoup de parents des années 85-05 répétaient. Derrière chaque « non » se cachait
+    peut-être une vraie logique, parfois assez drôle. Swipe pour voir ce que voulaient dire vraiment tes parents.
+
+
+    La dernière phrase est celle que tu as forcément entendue, et elle cache peut-être une vérité bien gênante 👀
+
+
+    Quelle phrase de ton enfance tu entends encore dans ta tête ? 👇
+
+
+    💾 Enregistre ce carrousel pour pour la ressortir à ton prochain repas de famille 🍽️.
+
+
+    📤 Partage-le à un ami, à celui qui se reconnaîtra dans la phrase « Attends ta tour » 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #enfance #culturegenerale #souvenirs'
+  medias:
+  - medias/2026-12-21/2026-12-23_1400_carro/01.jpg
+  - medias/2026-12-21/2026-12-23_1400_carro/02.jpg
+  - medias/2026-12-21/2026-12-23_1400_carro/03.jpg
+  - medias/2026-12-21/2026-12-23_1400_carro/04.jpg
+  - medias/2026-12-21/2026-12-23_1400_carro/05.jpg
+  - medias/2026-12-21/2026-12-23_1400_carro/06.jpg
+  - medias/2026-12-21/2026-12-23_1400_carro/07.jpg
+  - medias/2026-12-21/2026-12-23_1400_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-23_1400_carro/01.jpg
+- id: 2026-12-23_1700_carro
+  jour: mercredi
+  date: '2026-12-23'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des aliments géants posés au milieu de paysages naturels
+  contenu:
+    titre_couverture: Et si ton *goûter* débarquait en [géant] au milieu des montagnes ?
+    sous_titre: Le pique-nique version film d'aventure... mais délicieux
+    slides:
+    - titre: Une [pizza] géante sur la lagune
+      texte: Et si une pizza grande comme un village flottait sur une lagune calme ? Les *mouettes* feraient la
+        queue pour une part, et on se demanderait qui paie l'addition.
+    - titre: Un *fromage* qui sort de la falaise
+      texte: Imagine une meule de fromage géante encastrée dans une falaise, comme si la roche avait décidé de goûter.
+        Les *randonneurs* lèveraient les yeux, perplexes, sandwich à la main.
+    - titre: Des [cerises] sur le désert
+      texte: 'Des cerises rouges, gigantesques, pendraient entre les dunes dorées. Une idée absurde qui pose une
+        question simple : *qui* a planté le dessert ?'
+    - titre: Un *œuf au plat* sur le lac
+      texte: Et si un œuf au plat géant se posait sur un lac gelé ? Son jaune brillerait au milieu de la glace,
+        comme si le lac avait son propre petit soleil.
+    question_fin: Lequel de ces [festins] te donnerait le plus *envie* de sortir de chez toi ?
+  sujet: Aliments géants posés dans des paysages naturels
+  legende: 'Et si ton pique-nique devenait un paysage entier ? 🥐
+
+
+    Croissant sur les montagnes, pizza sur une lagune, fromage encastré dans une falaise : on a imaginé des aliments
+    à taille de décor naturel. Le concept est absurde, mais les images sont franchement belles.
+
+
+    La dernière slide est la plus bizarre, et elle pose une question que personne n''avait osée 👀
+
+
+    Tu choisis quel aliment géant pour ton prochain pique-nique ? 🍳
+
+
+    💾 Enregistre ce carrousel pour retrouver cette idée absurde le jour où tu fais un pique-nique.
+
+
+    📤 Partage-le à un ami, pour qu''il t''explique enfin pourquoi il rêve de fromage sur une falaise.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #absurde #insolite #illustrationIA'
+  medias:
+  - medias/2026-12-21/2026-12-23_1700_carro/01.jpg
+  - medias/2026-12-21/2026-12-23_1700_carro/02.jpg
+  - medias/2026-12-21/2026-12-23_1700_carro/03.jpg
+  - medias/2026-12-21/2026-12-23_1700_carro/04.jpg
+  - medias/2026-12-21/2026-12-23_1700_carro/05.jpg
+  - medias/2026-12-21/2026-12-23_1700_carro/06.jpg
+  couverture: medias/2026-12-21/2026-12-23_1700_carro/01.jpg
+- id: 2026-12-23_2000_carro
+  jour: mercredi
+  date: '2026-12-23'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les petites choses que ton cerveau fait pour te protéger sans te prévenir
+  contenu:
+    titre_couverture: Ton [cerveau] triche pour te *protéger* sans rien dire
+    sous_titre: Cinq petits réflexes invisibles qui pilotent ta journée
+    slides:
+    - titre: Le [flou] du matin
+      texte: Tu oublies vite les détails d'un rêve. Et si ton cerveau *triait* ce qui compte pour ne pas saturer
+        ta mémoire ? Une hypothèse séduisante, pas encore une certitude.
+    - titre: Le *sursaut* du couloir
+      texte: Un bruit bizarre et ton cœur accélère avant même que tu saches pourquoi. Ton cerveau semble *réagir
+        d'abord, réfléchir ensuite*. Un vieux réflexe d'alerte, sans doute.
+    - titre: Ton [GPS] de la peur
+      texte: Tu évites parfois une route où tu as eu une mauvaise surprise, sans trop y penser. Le cerveau semble
+        *retenir les dangers* et te pousser à contourner les zones à risque.
+    - titre: Le *filtre* des mauvaises nouvelles
+      texte: 'Tu remarques soudain toutes les voitures de la même marque après en avoir acheté une. C''est le *biais
+        d''attention* : ton cerveau repère ce qui te concerne.'
+    - titre: Le [pilote] automatique
+      texte: Tu conduis parfois sans te souvenir du trajet. Ton cerveau semble *économiser son énergie* en lançant
+        des habitudes, ce qui libère de la place pour le reste.
+    question_fin: Lequel de ces réflexes t'a le plus *surpris* ?
+  sujet: Mécanismes du cerveau qui te protègent sans prévenir
+  legende: 'Ton cerveau agit en coulisses, et tu ne t''en rends jamais vraiment compte 🧠
+
+
+    Oubli du rêve, sursaut dans le couloir, détours inconscients : cinq mécanismes discrets qui semblent te protéger
+    chaque jour. Et une idée concrète à tester dès ce soir.
+
+
+    La dernière slide pourrait changer la façon dont tu vois tes propres trajets 👀
+
+
+    Tu t''es déjà surpris à éviter un endroit sans savoir pourquoi ? 💬
+
+
+    💾 Enregistre ce carrousel pour pour retrouver ces petits mécanismes quand tu te demandes pourquoi tu réagis
+    comme ça.
+
+
+    📤 Partage-le à un ami, il sera sûrement curieux de voir lequel le concerne le plus.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #psychologie #cerveau #biais #culturegenerale #curiosites'
+  medias:
+  - medias/2026-12-21/2026-12-23_2000_carro/01.jpg
+  - medias/2026-12-21/2026-12-23_2000_carro/02.jpg
+  - medias/2026-12-21/2026-12-23_2000_carro/03.jpg
+  - medias/2026-12-21/2026-12-23_2000_carro/04.jpg
+  - medias/2026-12-21/2026-12-23_2000_carro/05.jpg
+  - medias/2026-12-21/2026-12-23_2000_carro/06.jpg
+  - medias/2026-12-21/2026-12-23_2000_carro/07.jpg
+  couverture: medias/2026-12-21/2026-12-23_2000_carro/01.jpg
+- id: 2026-12-23_2100_video
+  jour: mercredi
+  date: '2026-12-23'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Inventions totalement inutiles mais magnifiques, angle absurde'
+  accroche: Le [parapluie] troué qui garde *les nuages* au sec ?
+  legende: 'Une invention inutile mais magnifique, et tu vas vouloir la voir en entier ☔
+
+
+    Tu achèterais le parapluie troué, ou tu préfères te faire tremper par principe ?
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #curiosites #cultureG #inventions #absurde #reels'
+  medias:
+  - medias/2026-12-21/2026-12-23_2100_video/reel.mp4
+  couverture: medias/2026-12-21/2026-12-23_2100_video/couverture.jpg
+  source: 2026-12-23_1100_carro
