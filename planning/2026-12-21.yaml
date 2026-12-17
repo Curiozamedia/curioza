@@ -9,7 +9,7 @@
 semaine: '2026-12-21'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-16T12:32
+genere_le: 2026-12-17T07:15
 posts:
 - id: 2026-12-21_0800_carro
   jour: lundi
@@ -1095,3 +1095,363 @@ posts:
   - medias/2026-12-21/2026-12-23_2100_video/reel.mp4
   couverture: medias/2026-12-21/2026-12-23_2100_video/couverture.jpg
   source: 2026-12-23_1100_carro
+- id: 2026-12-24_0800_carro
+  jour: jeudi
+  date: '2026-12-24'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des métiers qui n'existent pas mais qu'on aimerait voir
+  contenu:
+    titre_couverture: Des [MÉTIERS] qui n'existent pas, mais qu'on *rêve* de voir
+    sous_titre: Swipe si tu postules déjà 👀
+    slides:
+    - titre: Le [réveilleur] de nuages
+      texte: 'Son job, en théorie : pousser les nuages paresseux vers les régions qui manquent de pluie. Il grimpe
+        sur une échelle en bois, *muni d''un balai géant*, et siffle pour les faire avancer.'
+    - titre: Le *goûteur* de rêves
+      texte: Il goûte les rêves de ses clients le matin pour repérer les mauvais. Un rêve trop amer ? Il le rince
+        à l'eau de source avant le petit-déjeuner.
+    - titre: L'*arrosteur* de chaussettes
+      texte: Une chaussette perdue au lavage ? Il fouille les tambours, les tiroirs et les dessous de lit, puis
+        la ramène à sa paire.
+    - titre: Le [gardien] des silences
+      texte: Dans les bibliothèques, il veille à ce que personne ne fasse de bruit. Son sifflet ne sert jamais,
+        mais *tout le monde* chuchote quand il passe.
+    question_fin: Lequel de ces métiers te paraît le plus *indispensable* ?
+  sujet: Métiers imaginaires absurdes qu'on aimerait voir exister
+  legende: 'Ton CV n''a jamais été aussi original 🧐
+
+
+    Un réveilleur de nuages, un goûteur de rêves, un chasseur de chaussettes... Des métiers que personne n''a jamais
+    vus, mais qu''on aimerait tous voir exister. Swipe pour découvrir la liste complète.
+
+
+    La dernière slide est celle qui pourrait vraiment te faire postuler 👀
+
+
+    Quel métier imaginaire tu prendrais dès demain ? 😄
+
+
+    💾 Enregistre ce carrousel pour retrouver ces idées absurdes quand tu voudras briller en soirée.
+
+
+    📤 Partage-le à un ami, il rêve sûrement d''un job de goûteur de rêves 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #absurde #metiers #imaginaire'
+  medias:
+  - medias/2026-12-21/2026-12-24_0800_carro/01.jpg
+  - medias/2026-12-21/2026-12-24_0800_carro/02.jpg
+  - medias/2026-12-21/2026-12-24_0800_carro/03.jpg
+  - medias/2026-12-21/2026-12-24_0800_carro/04.jpg
+  - medias/2026-12-21/2026-12-24_0800_carro/05.jpg
+  - medias/2026-12-21/2026-12-24_0800_carro/06.jpg
+  couverture: medias/2026-12-21/2026-12-24_0800_carro/01.jpg
+- id: 2026-12-24_1100_carro
+  jour: jeudi
+  date: '2026-12-24'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Phénomènes de la nature qui semblent truqués mais sont réels
+  contenu:
+    titre_couverture: Ce [ciel] qui semble *truqué* et pourtant bien réel
+    sous_titre: La nature en mode effets spéciaux
+    slides:
+    - titre: Le [ciel] en miroir
+      texte: Sur les salars de Bolivie, après la pluie, une fine couche d'eau transforme le sol en miroir. Le ciel
+        semble tomber sous tes pieds, *sans trucage*.
+    - titre: Les *arcs-en-ciel* blancs
+      texte: Le halo, ce cercle lumineux autour du soleil, peut dessiner des arcs de lumière blanche. Les cristaux
+        de glace dans l'air semblent faire tout le travail, *sans filtre*.
+    - titre: Les *nuages* qui ondulent
+      texte: Certains nuages en forme de vagues, comme les altocumulus, naissent quand l'air se déplace en couches.
+        Ce ne sont pas des vagues d'eau, mais ils en ont *l'allure*.
+    - titre: Le [lac] qui *tue*
+      texte: Le lac Nyos, au Cameroun, a libéré en 1986 un nuage de gaz mortel. Ce drame réel rappelle que la nature
+        n'a rien de décoratif. On en reparle dans la suite de cette série, *sans sensationnalisme*.
+    - titre: Les *colonnes* de neige
+      texte: Les « colonnes de neige » se forment quand le vent fait rouler des bandes de neige sur les champs agricoles.
+        On dirait des sculptures tombées du ciel, *bien réelles*.
+    question_fin: Lequel te semble le plus *irréel* ?
+  sujet: Phénomènes naturels qui semblent truqués mais sont réels
+  legende: 'Non, ce n''est pas du Photoshop 🌍
+
+
+    La nature a des effets spéciaux qui font douter tes yeux. Des miroirs de sel aux nuages en vagues, tout ça existe
+    vraiment. Swipe pour les voir !
+
+
+    La dernière slide parle d''un lac qui a mal tourné 👀
+
+
+    Lequel te paraît le plus faux alors qu''il est vrai ? 🤔
+
+
+    💾 Enregistre ce carrousel pour les montrer à tes amis sceptiques 📌.
+
+
+    📤 Partage-le à un ami, qui doute de tout ce qu''il voit en ligne 😏.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #nature #phenomenesnaturels #saviezvous'
+  medias:
+  - medias/2026-12-21/2026-12-24_1100_carro/01.jpg
+  - medias/2026-12-21/2026-12-24_1100_carro/02.jpg
+  - medias/2026-12-21/2026-12-24_1100_carro/03.jpg
+  - medias/2026-12-21/2026-12-24_1100_carro/04.jpg
+  - medias/2026-12-21/2026-12-24_1100_carro/05.jpg
+  - medias/2026-12-21/2026-12-24_1100_carro/06.jpg
+  - medias/2026-12-21/2026-12-24_1100_carro/07.jpg
+  couverture: medias/2026-12-21/2026-12-24_1100_carro/01.jpg
+- id: 2026-12-24_1300_devin
+  jour: jeudi
+  date: '2026-12-24'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 6 + 6 × 6 − 6 = ?'
+  reponse: '36 (piège : 66)'
+  legende: 'La réponse n''est pas 66 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-21/2026-12-24_1300_devin/reel.mp4
+  couverture: medias/2026-12-21/2026-12-24_1300_devin/couverture.jpg
+- id: 2026-12-24_1400_carro
+  jour: jeudi
+  date: '2026-12-24'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Ta salle de bain, ta cuisine, ton bureau… envahis par une seule chose absurde (ballons, sable, gelée,
+    plumes…)
+  contenu:
+    titre_couverture: Et si ton [appart] était envahi par du *fromage fondu* ?
+    sous_titre: Cinq pièces, cinq invasions absurdes
+    slides:
+    - titre: '[Salle] de bain *flottante*'
+      texte: Tu ouvres la porte et ta baignoire déborde de *ballons rouges* gonflés à l'hélium. Le savon flotte,
+        la brosse à dents aussi. Tu cherches encore le robinet.
+    - titre: Cuisine *pleine* de sable
+      texte: Les casseroles sont enterrées sous des *dunes beige* et le frigo ressemble à une oasis. Ton café, tu
+        le boirais presque à la paille, non ?
+    - titre: Bureau couvert de *plumes*
+      texte: Ton ordinateur disparaît sous des *plumes blanches* qui tournoient dès qu'on ouvre la fenêtre. Impossible
+        de retrouver le moindre post-it.
+    - titre: Salon en *gelée* rose
+      texte: Le canapé est figé dans une *gelée rose tremblotante* qui brille comme un bonbon géant. Tu t'assois,
+        et tu ne ressors plus avant le dîner.
+    - titre: Couloir rempli de *mousse* verte
+      texte: 'Une mousse verte et douce grimpe jusqu''aux plafonds et avale les chaussures. Mon conseil : ne t''y
+        jette pas pour dormir, elle a l''air très gourmande.'
+    question_fin: Laquelle de ces invasions tu *choisirais* pour ton appart ?
+  sujet: Ton quotidien envahi par une seule chose absurde
+  legende: 'Ton appart version absurde, ça donne quoi ? 🎈
+
+
+    Ballons dans la salle de bain, sable dans la cuisine, plumes sur le bureau : cinq pièces, cinq invasions surréalistes.
+    Swipe pour voir jusqu''où le délire peut aller.
+
+
+    La dernière pièce est la plus collante de toutes 👀
+
+
+    Tu préfères vivre avec quelle invasion, sérieux ? 😂
+
+
+    💾 Enregistre ce carrousel pour retrouver ces idées le jour où ton appart manque de piquant.
+
+
+    📤 Partage-le à un ami, il rêve sûrement d''une maison en gelée rose.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #absurde #savaistu #illustrationia'
+  medias:
+  - medias/2026-12-21/2026-12-24_1400_carro/01.jpg
+  - medias/2026-12-21/2026-12-24_1400_carro/02.jpg
+  - medias/2026-12-21/2026-12-24_1400_carro/03.jpg
+  - medias/2026-12-21/2026-12-24_1400_carro/04.jpg
+  - medias/2026-12-21/2026-12-24_1400_carro/05.jpg
+  - medias/2026-12-21/2026-12-24_1400_carro/06.jpg
+  - medias/2026-12-21/2026-12-24_1400_carro/07.jpg
+  couverture: medias/2026-12-21/2026-12-24_1400_carro/01.jpg
+- id: 2026-12-24_1700_carro
+  jour: jeudi
+  date: '2026-12-24'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Ce que tu faisais quand il n'y avait pas internet à la maison
+  contenu:
+    titre_couverture: 'Avant internet, tu faisais [ça] sans le savoir : 12 trucs *qui ont disparu*'
+    sous_titre: 'Spoiler : tu as sûrement fait au moins 4 de ces choses'
+    slides:
+    - titre: Le [répondeur] et ses messages
+      texte: 'Tu rentrais, tu appuyais sur *play* et tu attendais la voix de ta copine. Le bip, le silence, le rembobinage
+        : pas de notification, juste de la patience.'
+    - titre: Le *Minitel* et son bip
+      texte: Pour réserver un train ou checker les horaires, tu tapais des codes sur un écran vert. Chaque connexion
+        se payait à la minute, l'oreille collée au combiné.
+    - titre: Les *cartes* à collectionner
+      texte: Tu échangeais des images dans la cour, tu négociais à coups de doubles, et tu gardais tout dans une
+        boîte à chaussures sous ton lit.
+    - titre: Le *plan papier* des vacances
+      texte: Avant le GPS, ton père dépliait une carte routière immense sur le capot. Se perdre était normal, et
+        demander son chemin à un inconnu faisait partie du voyage.
+    - titre: L'*ennui* qui créait tout
+      texte: Sans écran, tu dessinais, tu inventais des jeux avec des bouts de bois, tu lisais le même livre dix
+        fois. L'ennui était la pièce maîtresse de ton enfance.
+    question_fin: Lequel t'a le plus *fait sourire* ou t'a rappelé une vraie galère ?
+  sujet: Ce que tu faisais sans internet à la maison (85-05)
+  legende: 'Tu te souviens de ça, toi ? 📞
+
+
+    Répondeur, Minitel, cartes à collectionner, plan papier : cinq souvenirs d''une époque où rien ne se rechargeait
+    tout seul. Certains te feront sourire, d''autres te paraîtront carrément fous.
+
+
+    La dernière slide change complètement de ton, tu vas voir 👀
+
+
+    Quel objet de ta jeunesse tu regrettes le plus ? 💬
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces trucs à ton prochain dîner de famille 📌.
+
+
+    📤 Partage-le à un ami, qui a grandi avec un Minitel et qui va halluciner 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #souvenirs #culturegenerale #enfance'
+  medias:
+  - medias/2026-12-21/2026-12-24_1700_carro/01.jpg
+  - medias/2026-12-21/2026-12-24_1700_carro/02.jpg
+  - medias/2026-12-21/2026-12-24_1700_carro/03.jpg
+  - medias/2026-12-21/2026-12-24_1700_carro/04.jpg
+  - medias/2026-12-21/2026-12-24_1700_carro/05.jpg
+  - medias/2026-12-21/2026-12-24_1700_carro/06.jpg
+  - medias/2026-12-21/2026-12-24_1700_carro/07.jpg
+  couverture: medias/2026-12-21/2026-12-24_1700_carro/01.jpg
+- id: 2026-12-24_2000_carro
+  jour: jeudi
+  date: '2026-12-24'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des objets du quotidien vivants avec des émotions humaines (expressions de visage seulement)
+  contenu:
+    titre_couverture: Et si tes *objets* avaient une [tête] à toi ?
+    sous_titre: Ta grille-pain fait peut-être la tête depuis ce matin
+    slides:
+    - titre: Le [frigo] boude
+      texte: À mon avis, ton frigo ouvre ses *portes* en soupirant, comme s'il savait ce que tu as mangé hier soir.
+        Il ne juge pas, il regarde.
+    - titre: La *lampe* qui a peur
+      texte: Quand tu entres dans la pièce, l'ampoule a l'air de sursauter et de clignoter. Elle n'a jamais été
+        allumée avec autant de douceur.
+    - titre: Le [sac] à dos stressé
+      texte: Il grince à chaque fermeture éclair, serre ses bretelles et fronce les coutures. On dirait qu'il a
+        peur que tu oublies quelque chose.
+    - titre: Le *miroir* qui ment
+      texte: Il te renvoie une tête fatiguée, puis, si on en croit ton imagination, sourit en douce. Il a l'air
+        de s'amuser à te jouer des tours le matin.
+    - titre: La [chaise] qui pleure
+      texte: Elle craque sous ton poids avec une petite mine triste. À mon avis, son dossier tremble un peu, mais
+        elle ne dit rien.
+    - titre: Le *stylo* jaloux
+      texte: Il se cache quand tu prends le crayon, bave un peu d'encre et boude au fond du tiroir. Il a l'air de
+        vouloir qu'on le remarque, lui aussi.
+    question_fin: Lequel de tes *objets* te regarde déjà de travers ?
+  sujet: Objets du quotidien avec des émotions humaines
+  legende: 'Ton grille-pain te juge, tu le savais ? 🍞
+
+
+    Frigo qui boude, lampe qui sursaute, sac à dos stressé : ton quotidien a des émotions que tu ne lui avais jamais
+    prêtées. Swipe pour voir qui te fixe le plus.
+
+
+    Les dernières slides vont te faire regarder ton miroir d''un autre œil 👀
+
+
+    Quel objet de chez toi a déjà une tête de coupable ? 😏
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que ton frigo fera la tête 🧊.
+
+
+    📤 Partage-le à un ami, celui qui range toujours ses affaires dans le mauvais sens 🎒.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #absurde #objetsdumquotidien #insolite'
+  medias:
+  - medias/2026-12-21/2026-12-24_2000_carro/01.jpg
+  - medias/2026-12-21/2026-12-24_2000_carro/02.jpg
+  - medias/2026-12-21/2026-12-24_2000_carro/03.jpg
+  - medias/2026-12-21/2026-12-24_2000_carro/04.jpg
+  - medias/2026-12-21/2026-12-24_2000_carro/05.jpg
+  - medias/2026-12-21/2026-12-24_2000_carro/06.jpg
+  - medias/2026-12-21/2026-12-24_2000_carro/07.jpg
+  - medias/2026-12-21/2026-12-24_2000_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-24_2000_carro/01.jpg
+- id: 2026-12-24_2100_video
+  jour: jeudi
+  date: '2026-12-24'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Métiers imaginaires absurdes qu''on aimerait voir exister'
+  accroche: Tu VEUX vraiment un [réveilleur] de nuages ?
+  legende: 'Un métier qui n''existe pas, mais qui devrait déjà exister ☁️⏰
+
+
+    Si tu pouvais embaucher un de ces métiers absurdes, lequel choisirais-tu et pourquoi ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #CultureG #Curiosites #MetiersImaginaires #Insolite #IA'
+  medias:
+  - medias/2026-12-21/2026-12-24_2100_video/reel.mp4
+  couverture: medias/2026-12-21/2026-12-24_2100_video/couverture.jpg
+  source: 2026-12-24_0800_carro
