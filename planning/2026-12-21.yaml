@@ -9,7 +9,7 @@
 semaine: '2026-12-21'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-17T07:15
+genere_le: 2026-12-18T06:26
 posts:
 - id: 2026-12-21_0800_carro
   jour: lundi
@@ -1455,3 +1455,359 @@ posts:
   - medias/2026-12-21/2026-12-24_2100_video/reel.mp4
   couverture: medias/2026-12-21/2026-12-24_2100_video/couverture.jpg
   source: 2026-12-24_0800_carro
+- id: 2026-12-25_0800_carro
+  jour: vendredi
+  date: '2026-12-25'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: 'Les vacances chez les grands-parents : ce qu''on y faisait'
+  contenu:
+    titre_couverture: 'Les [vacances] chez mamie : ce qu''on y *faisait* vraiment'
+    sous_titre: 'Spoiler : pas de Wi-Fi, et on s''en sortait très bien'
+    slides:
+    - titre: Le [carnet] de *cartes postales*
+      texte: Chez mamie, on écrivait des cartes postales pour dire qu'on s'amusait. Le timbre coûtait moins cher
+        qu'un appel longue distance, et ça, beaucoup de gens s'en souviennent encore.
+    - titre: Le *tiroir* à bonbons secret
+      texte: Dans le buffet du salon, il y avait souvent un tiroir de friandises interdites. On ne demandait pas,
+        on attendait que mamie ait le dos tourné.
+    - titre: Les *cartes* qui se jouaient en silence
+      texte: La belote et le rami tenaient les soirées. Perdre contre son grand-père, c'était une petite humiliation
+        qu'on adorait recommencer.
+    - titre: Le *jardin* et les fruits volés
+      texte: Les cerises du verger de grand-père disparaissaient plus vite que prévu. Le panier était sacré, mais
+        la poche du short, beaucoup moins.
+    - titre: Le *silence* de la campagne
+      texte: 'Pas de tablette, pas d''écran : on s''ennuyait, et c''est peut-être là que les meilleures idées arrivaient.
+        Une cabane, un vélo, une rivière, et le reste pouvait attendre.'
+    question_fin: Lequel te rappelle le plus *ta* enfance chez mamie ?
+  sujet: 'Vacances chez les grands-parents : ce qu''on y faisait (1985-2005)'
+  legende: 'Les vacances chez mamie, c''était un autre monde 📮
+
+
+    Cartes postales, tiroir à bonbons interdit, belote qui finissait en drame et cerises chapardées. Des souvenirs
+    que les 85-05 reconnaîtront tout de suite.
+
+
+    La dernière slide parle d''un truc que tu faisais sans même y penser 👀
+
+
+    Tu y faisais quoi, toi, chez tes grands-parents ? 👇
+
+
+    💾 Enregistre ce carrousel pour te replonger dans tes souvenirs de vacances.
+
+
+    📤 Partage-le à un ami, qui a passé l''été chez ses grands-parents.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #souvenirs #enfance #culturegenerale'
+  medias:
+  - medias/2026-12-21/2026-12-25_0800_carro/01.jpg
+  - medias/2026-12-21/2026-12-25_0800_carro/02.jpg
+  - medias/2026-12-21/2026-12-25_0800_carro/03.jpg
+  - medias/2026-12-21/2026-12-25_0800_carro/04.jpg
+  - medias/2026-12-21/2026-12-25_0800_carro/05.jpg
+  - medias/2026-12-21/2026-12-25_0800_carro/06.jpg
+  - medias/2026-12-21/2026-12-25_0800_carro/07.jpg
+  couverture: medias/2026-12-21/2026-12-25_0800_carro/01.jpg
+- id: 2026-12-25_1100_carro
+  jour: vendredi
+  date: '2026-12-25'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les valeurs à transmettre à un enfant (format qui marche chez Opulancia, formulation neuve)
+  contenu:
+    titre_couverture: Tu transmets des [valeurs] sans le *vouloir* ?
+    sous_titre: Ton enfant ne retient pas tes discours, il copie tes gestes
+    slides:
+    - titre: Le *modèle* qui compte
+      texte: Les enfants apprennent beaucoup en observant. Le geste que tu répètes sans y penser en dit parfois
+        plus que ta plus belle phrase sur le respect.
+    - titre: Le *ton* avant les mots
+      texte: Un enfant perçoit ton humeur avant d'entendre ton message. Une voix calme face à une erreur lui montre,
+        à notre avis, la patience mieux qu'une leçon entière.
+    - titre: Le *rituel* qui reste
+      texte: Les petits rituels du quotidien, comme dire bonjour au voisin ou remercier le livreur, peuvent marquer
+        davantage que les grands discours. C'est une idée défendue par plusieurs pédagogues, à creuser.
+    - titre: Laisse-le *se tromper*
+      texte: Éviter tout échec ne protège pas vraiment un enfant, ça peut le priver d'apprendre à rebondir. Selon
+        nous, une erreur réparée vaut souvent plus qu'une réussite offerte.
+    question_fin: Quelle valeur tu transmets sans t'en rendre compte ?
+  sujet: Les valeurs à transmettre à un enfant, vues par le cerveau
+  legende: 'Ton enfant ne retient pas tes discours, il copie tes gestes 🧒
+
+
+    Ton ton, tes rituels et même tes erreurs façonnent sans doute ce qu''il croit important. Quatre idées simples
+    pour transmettre des valeurs sans faire la morale.
+
+
+    La dernière slide va te faire repenser ta façon de réagir à une bêtise 👀
+
+
+    Quelle valeur t''a été transmise sans que personne ne la nomme ? 💬
+
+
+    💾 Enregistre ce carrousel pour relire ces idées le jour où ton enfant t''imite un peu trop 📌.
+
+
+    📤 Partage-le à un ami, parce qu''il a sûrement déjà copié un de tes gestes sans le savoir 😅.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #education #parentalite #psychologie #culturegenerale #famille'
+  medias:
+  - medias/2026-12-21/2026-12-25_1100_carro/01.jpg
+  - medias/2026-12-21/2026-12-25_1100_carro/02.jpg
+  - medias/2026-12-21/2026-12-25_1100_carro/03.jpg
+  - medias/2026-12-21/2026-12-25_1100_carro/04.jpg
+  - medias/2026-12-21/2026-12-25_1100_carro/05.jpg
+  - medias/2026-12-21/2026-12-25_1100_carro/06.jpg
+  couverture: medias/2026-12-21/2026-12-25_1100_carro/01.jpg
+- id: 2026-12-25_1300_devin
+  jour: vendredi
+  date: '2026-12-25'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 12 + 6 × 7 − 6 = ?'
+  reponse: '48 (piège : 120)'
+  legende: 'La réponse n''est pas 120 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-21/2026-12-25_1300_devin/reel.mp4
+  couverture: medias/2026-12-21/2026-12-25_1300_devin/couverture.jpg
+- id: 2026-12-25_1400_carro
+  jour: vendredi
+  date: '2026-12-25'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Inventions nées d'un accident ou d'une erreur
+  contenu:
+    titre_couverture: 'Les [ratés] qui ont changé le monde : ces inventions nées d''une *erreur*'
+    sous_titre: Le hasard fait parfois mieux que les génies, non ?
+    slides:
+    - titre: Le [micro-onde] né d'un hasard
+      texte: 'On raconte qu''un ingénieur travaillant sur des radars aurait vu une barre de chocolat fondre dans
+        sa poche. Cette anecdote circule beaucoup, mais elle reste une légende : le four à micro-ondes doit surtout
+        à l''étude des ondes radar. Et si le hasard avait tout de même joué son rôle ?'
+    - titre: Le *Post-it* qui ne collait pas
+      texte: 'Une colle jugée trop faible a longtemps semblé inutile. Des années plus tard, elle a trouvé une utilité
+        : des petits papiers qu''on peut décoller et replacer. Un raté devenu *indispensable au bureau*, à ta façon
+        de voir.'
+    - titre: Le *Téflon* par accident
+      texte: Une recherche sur un nouveau gaz réfrigérant a conduit à un tube couvert d'une matière étonnamment
+        glissante. Ce hasard est à l'origine du *revêtement antiadhésif*, qui se trouve peut-être déjà dans ta cuisine.
+    - titre: La [pénicilline] oubliée
+      texte: Une boîte de cultures laissée ouverte, une moisissure et un savant distrait. Ce désordre a mené à la
+        *première grande avancée contre les infections bactériennes*, une révolution médicale qui a marqué le XXe
+        siècle.
+    question_fin: Quelle erreur du quotidien t'a déjà *rapporté* quelque chose d'inattendu ?
+  sujet: Inventions nées d'un accident ou d'une erreur
+  legende: 'Ton gâteau brûlé pourrait bien être la prochaine invention 🔥
+
+
+    Un chocolat fondu, une colle trop faible, une poêle qui ne colle plus : le hasard a parfois fait plus de bien
+    que bien des plans parfaits. Swipe pour voir comment des ratés ont changé la donne.
+
+
+    Sur la dernière slide, une découverte qui a sauvé d''innombrables vies grâce à un simple désordre de laboratoire
+    👀
+
+
+    Quelle est ta plus belle erreur qui a fini par bien tourner ? 🤔
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces histoires la prochaine fois que tu rates une recette.
+
+
+    📤 Partage-le à un ami, pour qu''il arrête de paniquer quand il casse un truc 😅.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #histoire #inventions #anecdotes'
+  medias:
+  - medias/2026-12-21/2026-12-25_1400_carro/01.jpg
+  - medias/2026-12-21/2026-12-25_1400_carro/02.jpg
+  - medias/2026-12-21/2026-12-25_1400_carro/03.jpg
+  - medias/2026-12-21/2026-12-25_1400_carro/04.jpg
+  - medias/2026-12-21/2026-12-25_1400_carro/05.jpg
+  - medias/2026-12-21/2026-12-25_1400_carro/06.jpg
+  couverture: medias/2026-12-21/2026-12-25_1400_carro/01.jpg
+- id: 2026-12-25_1700_carro
+  jour: vendredi
+  date: '2026-12-25'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : le logement'
+  contenu:
+    titre_couverture: 'Le duel [FRANCE] vs *GRÈCE* : le logement'
+    sous_titre: 'Balcon, volets, climatisation : qui gagne ?'
+    slides:
+    - titre: Le [balcon] qui sert à tout
+      texte: En France, le balcon ressemble souvent à une petite terrasse avec un pot de basilic. En Grèce, il peut
+        devenir salon, coin repas et bureau d'été. Et si c'était le vrai critère pour bien vivre ?
+    - titre: Les *volets* qui racontent
+      texte: Chez nous, les volets sont souvent surtout décoratifs. Sur les îles grecques, ils servent surtout à
+        filtrer la lumière quand le soleil tape. Une façon simple de vivre avec la chaleur.
+    - titre: La [clim] ou le *bon sens*
+      texte: Beaucoup d'appartements français n'ont pas de climatisation. En Grèce, on mise souvent sur l'ombre,
+        la ventilation et les murs épais. Et si le bon sens valait mieux que le gadget ?
+    - titre: Les *toits* qui brillent
+      texte: 'Sur les îles, beaucoup de maisons sont blanchies à la chaux. L''idée : renvoyer la lumière et garder
+        la maison plus fraîche. Un vieux truc malin, qui semble plus simple qu''une mode.'
+    - titre: Les *escaliers* et les voisins
+      texte: Dans beaucoup d'immeubles français, on croise ses voisins surtout au courrier. En Grèce, on se croise
+        souvent dans les ruelles et les escaliers extérieurs, avec un bonjour qui traîne. Tellement plus convivial,
+        non ?
+    - titre: 'Le [vrai] luxe : *l''ombre*'
+      texte: Au final, le meilleur équipement n'est peut-être pas une piscine. C'est peut-être une ombre bien placée,
+        une porte ouverte et une sieste assumée. Et toi, tu fais quoi ?
+    question_fin: Lequel de ces détails te donne le plus *envie de déménager* ?
+  sujet: 'Le duel France vs Grèce : le logement'
+  legende: 'Le duel France vs Grèce : qui gagne sur le logement ? ☀️
+
+
+    Balcon, volets, toits blanchis et escaliers pleins de voisins : chaque slide compare une façon de vivre chez
+    soi. Et si le meilleur logement était celui qui sait gérer la chaleur ?
+
+
+    La dernière slide pose une question qui va diviser les commentaires 👀
+
+
+    Tu préfères quel logement, le balcon à basilic ou la terrasse ombragée ? 🤔
+
+
+    💾 Enregistre ce carrousel pour pour le retrouver le jour où tu chercheras un appart avec du soleil.
+
+
+    📤 Partage-le à un ami, à quelqu''un qui rêve de déménager au soleil ou qui se plaint de sa clim 😅.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegénérale #curiosités #grèce #france #logement'
+  medias:
+  - medias/2026-12-21/2026-12-25_1700_carro/01.jpg
+  - medias/2026-12-21/2026-12-25_1700_carro/02.jpg
+  - medias/2026-12-21/2026-12-25_1700_carro/03.jpg
+  - medias/2026-12-21/2026-12-25_1700_carro/04.jpg
+  - medias/2026-12-21/2026-12-25_1700_carro/05.jpg
+  - medias/2026-12-21/2026-12-25_1700_carro/06.jpg
+  - medias/2026-12-21/2026-12-25_1700_carro/07.jpg
+  - medias/2026-12-21/2026-12-25_1700_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-25_1700_carro/01.jpg
+- id: 2026-12-25_2000_carro
+  jour: vendredi
+  date: '2026-12-25'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les galères technologiques d'avant (attendre, rembobiner, charger…)
+  contenu:
+    titre_couverture: Ces [galères] que tu as *vécues* sans jamais les nommer
+    sous_titre: Les gestes perdus de la génération 85-05
+    slides:
+    - titre: Le [rembobinage] au crayon
+      texte: Tu coinçais un *crayon* dans la cassette pour tourner la bobine à la main. Personne ne t'a jamais vraiment
+        expliqué ce geste, il était juste là.
+    - titre: Le *fil* qui te retenait
+      texte: Le téléphone fixe avait un cordon en spirale qui s'emmêlait dès qu'on marchait. Tu tournais autour
+        de la cuisine, prisonnier d'un fil tendu à l'extrême.
+    - titre: Le *Minitel* qui chauffait
+      texte: À l'époque, on avait parfois l'impression que certains appareils chauffaient beaucoup. Le bruit de
+        la connexion faisait partie du rituel, et tout le monde s'en souvient.
+    - titre: Attendre, c'était *la règle*
+      texte: Une photo se développait parfois des jours après, et un film se terminait avant qu'on puisse voir le
+        résultat. Attendre faisait partie du plaisir, et de la frustration.
+    question_fin: Quelle galère t'a le plus *fait enrager* à l'époque ?
+  sujet: 'Galères technologiques d''avant vues par les 85-05 : gestes perdus'
+  legende: 'Tu te souviens du crayon dans la cassette ? ✏️
+
+
+    Rembobiner au crayon, attendre ses photos, se battre avec un fil de téléphone : la génération 85-05 a connu
+    des gestes qui n''existent plus. Swipe pour les retrouver.
+
+
+    La dernière slide est celle qui fait toujours débat 👀
+
+
+    Laquelle de ces galères tu as vécue ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour te rappeler ces gestes à montrer à tes petits frères et sœurs.
+
+
+    📤 Partage-le à un ami, il va sûrement reconnaître au moins deux galères 📼.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #culturegenerale #souvenirs #anneesdeuxmille'
+  medias:
+  - medias/2026-12-21/2026-12-25_2000_carro/01.jpg
+  - medias/2026-12-21/2026-12-25_2000_carro/02.jpg
+  - medias/2026-12-21/2026-12-25_2000_carro/03.jpg
+  - medias/2026-12-21/2026-12-25_2000_carro/04.jpg
+  - medias/2026-12-21/2026-12-25_2000_carro/05.jpg
+  - medias/2026-12-21/2026-12-25_2000_carro/06.jpg
+  couverture: medias/2026-12-21/2026-12-25_2000_carro/01.jpg
+- id: 2026-12-25_2100_video
+  jour: vendredi
+  date: '2026-12-25'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance nostalgique (tube des années 90-2000 de la bibliothèque Instagram) — dans l''app
+    : choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: nostalgie
+  sujet: 'Vidéo IA : Vacances chez les grands-parents : ce qu''on y faisait (1985-2005)'
+  accroche: 'Les vacances chez [mamie] : ce qu''on faisait *vraiment* en *secret*'
+  legende: 'Qui n''a jamais fouillé le tiroir de mamie en cachette ? 🍬
+
+
+    Toi, c''était quoi ta cachette secrète chez tes grands-parents ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #nostalgie #annees90 #grandsparents'
+  medias:
+  - medias/2026-12-21/2026-12-25_2100_video/reel.mp4
+  couverture: medias/2026-12-21/2026-12-25_2100_video/couverture.jpg
+  source: 2026-12-25_0800_carro
