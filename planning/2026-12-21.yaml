@@ -9,7 +9,7 @@
 semaine: '2026-12-21'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-18T06:26
+genere_le: 2026-12-19T06:18
 posts:
 - id: 2026-12-21_0800_carro
   jour: lundi
@@ -1811,3 +1811,369 @@ posts:
   - medias/2026-12-21/2026-12-25_2100_video/reel.mp4
   couverture: medias/2026-12-21/2026-12-25_2100_video/couverture.jpg
   source: 2026-12-25_0800_carro
+- id: 2026-12-26_0800_carro
+  jour: samedi
+  date: '2026-12-26'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des insectes agrandis à taille humaine dans des scènes banales du quotidien (dérangeant-drôle)
+  contenu:
+    titre_couverture: Et si les [insectes] mesuraient *ta taille* ?
+    sous_titre: Le quotidien version XXL, en mode cauchemar drôle
+    slides:
+    - titre: '[Fourmi] au bureau'
+      texte: Une *fourmi* de deux mètres qui trie les dossiers, ça aurait de quoi faire rougir ton open space, non
+        ?
+    - titre: Le *coléoptère* au supermarché
+      texte: Un scarabée géant pousse son caddie entre les rayons, tranquille, pendant que tu cherches encore les
+        pâtes.
+    - titre: Une [libellule] sur ton balcon
+      texte: Ses ailes transparentes font trembler le linge étendu, et elle attend patiemment que tu rentres de
+        la fête.
+    - titre: La *mante* dans le métro
+      texte: Assise en face de toi, elle lit ton journal par-dessus son épaule. Personne ne bronche, c'est ça le
+        plus dérangeant.
+    question_fin: Lequel t'a mis le plus *mal à l'aise* ?
+  sujet: Insectes géants à taille humaine dans le quotidien
+  legende: 'Imagine ton quotidien, mais avec des insectes à taille humaine 🪲
+
+
+    Bureau, supermarché, balcon, métro : ces bestioles sont là, tranquilles, comme si de rien n''était. Swipe si
+    tu oses les regarder en face.
+
+
+    La dernière slide est celle que tu ne verras plus jamais de la même façon 👀
+
+
+    Tu l''aurais pris comme collègue ou tu changes de wagon ? 🐜
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces scènes la prochaine fois qu''une mouche te frôle.
+
+
+    📤 Partage-le à un ami, qu''il sache enfin pourquoi tu évites les balcons l''été 🦗.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insectes #imaginaire #illustrationIA'
+  medias:
+  - medias/2026-12-21/2026-12-26_0800_carro/01.jpg
+  - medias/2026-12-21/2026-12-26_0800_carro/02.jpg
+  - medias/2026-12-21/2026-12-26_0800_carro/03.jpg
+  - medias/2026-12-21/2026-12-26_0800_carro/04.jpg
+  - medias/2026-12-21/2026-12-26_0800_carro/05.jpg
+  - medias/2026-12-21/2026-12-26_0800_carro/06.jpg
+  couverture: medias/2026-12-21/2026-12-26_0800_carro/01.jpg
+- id: 2026-12-26_1100_carro
+  jour: samedi
+  date: '2026-12-26'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Mots français qui viennent d'une autre langue (et pourquoi)
+  contenu:
+    titre_couverture: Ces mots *français* qui sont en fait [étrangers]
+    sous_titre: Swipe, tu vas te faire piéger
+    slides:
+    - titre: Le [bifteck] vient de l'anglais
+      texte: Le mot vient de l'anglais *beefsteak*, formé de *beef* (bœuf) et *steak*. Il est entré dans le français
+        au XIXe siècle, à une époque où les modes anglaises faisaient fureur à Paris.
+    - titre: Le *tennis* vient d'un ordre
+      texte: Au Moyen Âge, « tenez ! » (« prenez ! ») était crié avant de servir la balle au jeu de paume. Selon
+        une idée souvent avancée, ce cri aurait fini par donner le nom du sport.
+    - titre: Le [rosbif] et les Anglais
+      texte: Le mot *rosbif* sert de surnom moqueur aux Anglais, sans doute à cause de leur réputation pour la viande
+        rôtie. Il vient de l'anglais *roast beef*, selon l'idée la plus courante.
+    - titre: Le *yaourt* vient de Turquie
+      texte: Le mot *yaourt* vient du turc *yoğurt*. Il est passé en français au XXe siècle, avec l'arrivée de ce
+        produit dans l'Hexagone.
+    - titre: Le *caramel* et le sucre de canne
+      texte: Le mot *caramel* vient de l'espagnol *caramelo*, lui-même rattaché au latin *calamellus*. Pour certains,
+        la piste du sucre de canne reste une idée intéressante à creuser.
+    - titre: Ton [week-end] est anglais
+      texte: Le mot *week-end* vient de l'anglais, formé de *week* (semaine) et *end* (fin). Il a été emprunté au
+        XXe siècle, comme une habitude venue d'ailleurs.
+    question_fin: Lequel de ces mots t'a fait le plus *halluciner* ?
+  sujet: Mots français venus d'une autre langue, et pourquoi
+  legende: 'Ton vocabulaire français est en fait un voyage 🌍
+
+
+    Tu dis ces mots tous les jours sans savoir d''où ils viennent. Certains ont traversé les siècles, d''autres
+    sont arrivés avec une mode ou une recette. Swipe pour les découvrir.
+
+
+    Dans les dernières slides, un mot que tu prononces forcément ce week-end 👀
+
+
+    Tu connaissais lequel de ces mots avant ? 🤔
+
+
+    💾 Enregistre ce carrousel pour les réutiliser pour épater tes potes au prochain apéro.
+
+
+    📤 Partage-le à un ami, à celui qui dit toujours que le français est une langue pure 😏.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #francais #etymologie #saviezvous'
+  medias:
+  - medias/2026-12-21/2026-12-26_1100_carro/01.jpg
+  - medias/2026-12-21/2026-12-26_1100_carro/02.jpg
+  - medias/2026-12-21/2026-12-26_1100_carro/03.jpg
+  - medias/2026-12-21/2026-12-26_1100_carro/04.jpg
+  - medias/2026-12-21/2026-12-26_1100_carro/05.jpg
+  - medias/2026-12-21/2026-12-26_1100_carro/06.jpg
+  - medias/2026-12-21/2026-12-26_1100_carro/07.jpg
+  - medias/2026-12-21/2026-12-26_1100_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-26_1100_carro/01.jpg
+- id: 2026-12-26_1300_devin
+  jour: samedi
+  date: '2026-12-26'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 5 + 5 × 5 − 5 = ?'
+  reponse: '25 (piège : 45)'
+  legende: 'La réponse n''est pas 45 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-21/2026-12-26_1300_devin/reel.mp4
+  couverture: medias/2026-12-21/2026-12-26_1300_devin/couverture.jpg
+- id: 2026-12-26_1400_carro
+  jour: samedi
+  date: '2026-12-26'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les règles de politesse invisibles que tout le monde suit
+  contenu:
+    titre_couverture: Les [RÈGLES] *invisibles* que tout le monde suit sans le savoir
+    sous_titre: Psychologie du quotidien, version sans bla-bla
+    slides:
+    - titre: Le [SENS] *de la file*
+      texte: Dans une file d'attente, on regarde souvent les gens devant nous comme si un ticket invisible réglait
+        l'ordre. Personne ne l'a signé, pourtant *tout le monde* semble le respecter.
+    - titre: Le [PAS] *de côté*
+      texte: Dans un couloir étroit, deux personnes qui se croisent se décalent souvent du même côté. Ce réflexe
+        *semble s'apprendre* en grandissant, sans qu'on nous l'explique vraiment.
+    - titre: Le [SILENCE] *de l'ascenseur*
+      texte: Dans un ascenseur, on fixe les numéros d'étage et on évite le regard. Plus il y a de monde, plus le
+        silence devient *une règle* que personne n'a jamais écrite.
+    - titre: Le [PARAPLUIE] *du voisin*
+      texte: Sous une pluie battante, on se serre sous le même auvent sans rien dire. Personne ne décide de la règle,
+        elle s'installe toute seule, *le temps d'un orage*.
+    - titre: Le [MERCI] *au chauffeur*
+      texte: Dans un bus, on remercie souvent le conducteur en descendant, même sans le regarder. Ce petit geste
+        ne sert pas à grand-chose, et pourtant il *fait partie* du rituel.
+    - titre: Le [CHUCHOTEMENT] *au musée*
+      texte: Dans une grande salle silencieuse, on baisse la voix sans que personne ne le demande. Le cerveau repère
+        le contexte et *semble s'adapter* en une fraction de seconde.
+    question_fin: Laquelle de ces règles *tu suis* sans y penser, même quand personne ne te regarde ?
+  sujet: Règles de politesse invisibles que tout le monde suit
+  legende: 'Personne ne t''a jamais expliqué ces règles, et pourtant tu les suis tous les jours 🤫
+
+
+    File d''attente, couloir, ascenseur, pluie, bus, musée : on passe notre vie à obéir à des codes invisibles.
+    On a fait le tour de six situations où ton cerveau fait le travail à ta place.
+
+
+    La dernière slide touche à un détail que tu fais encore plus souvent que tu ne le crois 👀
+
+
+    Tu en connaissais combien avant de swiper ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour les relire la prochaine fois que tu te surprends à décaler ton sac dans le métro
+    🎒.
+
+
+    📤 Partage-le à un ami, pour voir qui fait exactement les mêmes gestes que toi 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegénérale #psychologie #curiosités #cerveau #savoirvivre'
+  medias:
+  - medias/2026-12-21/2026-12-26_1400_carro/01.jpg
+  - medias/2026-12-21/2026-12-26_1400_carro/02.jpg
+  - medias/2026-12-21/2026-12-26_1400_carro/03.jpg
+  - medias/2026-12-21/2026-12-26_1400_carro/04.jpg
+  - medias/2026-12-21/2026-12-26_1400_carro/05.jpg
+  - medias/2026-12-21/2026-12-26_1400_carro/06.jpg
+  - medias/2026-12-21/2026-12-26_1400_carro/07.jpg
+  - medias/2026-12-21/2026-12-26_1400_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-26_1400_carro/01.jpg
+- id: 2026-12-26_1700_carro
+  jour: samedi
+  date: '2026-12-26'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des objets d'autrefois réinventés en version futuriste absurde
+  contenu:
+    titre_couverture: '[Et si] nos vieux objets *avaient gardé* leur futur ?'
+    sous_titre: Le grille-pain de 1950 version 2150, et c'est déjà chaotique
+    slides:
+    - titre: '[Le] réveil *à réaction*'
+      texte: Ton vieux réveil à sonnerie devient un réacteur qui te tire du lit à 300 km/h. Plus besoin de snooze,
+        juste *une envolée* vers le plafond.
+    - titre: La machine à *écrire* quantique
+      texte: Chaque lettre tapée crée une version alternative de la phrase. Tu écris un message, il existe dans
+        trois univers, et *aucun* ne t'appartient vraiment.
+    - titre: Le téléphone à *cadran* galactique
+      texte: 'Le cadran rotatif compose des coordonnées au lieu d''un numéro. Résultat : ton cousin reçoit l''appel...
+        depuis une station spatiale en orbite.'
+    - titre: Le *tourne-disque* qui remonte le temps
+      texte: Le vinyle tourne à l'envers et ramène les vieilles chansons à leur place d'origine. Attention, certaines
+        ne veulent pas *revenir*.
+    question_fin: Lequel de ces objets tu *ferais* revenir du passé, et lequel tu laisserais *à la poubelle* ?
+  sujet: Objets d'autrefois réinventés en version futuriste absurde
+  legende: 'Ton grille-pain de grand-mère, version 2150 ? 🚀
+
+
+    On a pris des objets d''autrefois et on les a envoyés dans le futur, version absurde. Un réveil qui te propulse,
+    un téléphone qui appelle les étoiles... Et si on laissait ces machines décider ? Ça part en vrai n''importe
+    où.
+
+
+    La dernière slide change tout, et on ne sait pas si c''est une bonne idée 👀
+
+
+    Quel objet d''autrefois tu aurais voulu voir réinventé ? 💬
+
+
+    💾 Enregistre ce carrousel pour les idées absurdes à ressortir en soirée et te souvenir de ces objets.
+
+
+    📤 Partage-le à un ami, celui qui a encore un vieux téléphone à cadran dans sa cave.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #absurde #futurisme #retro'
+  medias:
+  - medias/2026-12-21/2026-12-26_1700_carro/01.jpg
+  - medias/2026-12-21/2026-12-26_1700_carro/02.jpg
+  - medias/2026-12-21/2026-12-26_1700_carro/03.jpg
+  - medias/2026-12-21/2026-12-26_1700_carro/04.jpg
+  - medias/2026-12-21/2026-12-26_1700_carro/05.jpg
+  - medias/2026-12-21/2026-12-26_1700_carro/06.jpg
+  couverture: medias/2026-12-21/2026-12-26_1700_carro/01.jpg
+- id: 2026-12-26_2000_carro
+  jour: samedi
+  date: '2026-12-26'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les goûters d'école des années 90-2000 (sans marques)
+  contenu:
+    titre_couverture: 'Le [goûter] d''avant : *13 heures* de souvenirs'
+    sous_titre: Ce qu'on mangeait à 16 h 30 sans jamais se poser de question
+    slides:
+    - titre: Le [sac] à dos *fourre-tout*
+      texte: Le goûter tenait souvent dans un sac plastique froissé, coincé entre le classeur et la trousse. Pas
+        de boîte isotherme, juste du papier qui craquait à chaque sortie.
+    - titre: Le *goûter* qui sentait le *pain*
+      texte: Une tartine de pain frais avec du chocolat en tablette, ou un bout de baguette beurré, était un classique.
+        Personne ne parlait de « snack healthy » à l'époque.
+    - titre: La *gourde* en plastique *tiède*
+      texte: Le jus de fruit dilué dans une gourde en plastique dur, qui avait goût de cartable après quelques heures.
+        Le bruit de la bouteille vide dans le sac restait gravé.
+    - titre: Le *troc* dans la cour
+      texte: 'Un biscuit contre un autre, une moitié de tartine échangée contre un bout de madeleine : la récré
+        était un vrai marché. On négociait comme sur un marché de village.'
+    - titre: Le *papier* qui *se déchire*
+      texte: L'emballage du goûter se gardait parfois en boule dans la poche, puis se défroissait en fin de journée.
+        Pas de recyclage sur le tri, juste une poche de jean qui débordait.
+    - titre: Le *mercredi* était *plus* *sucré*
+      texte: 'Le mercredi, quand on restait à la maison, le goûter prenait une autre dimension : crêpes, compote
+        maison, chocolat chaud. Une question à te poser : c''était mieux avant, ou on s''en souvient juste mieux
+        ?'
+    question_fin: Lequel de ces goûters te fait le plus *replonger* en enfance ?
+  sujet: Goûters d'école des années 90-2000 et leurs objets oubliés
+  legende: 'Tu te souviens de ton goûter d''école ? 🥖
+
+
+    Sac plastique froissé, gourde tiède, troc dans la cour : on passe en revue les goûters des années 90-2000. Certains
+    souvenirs vont te faire sourire, d''autres te donner envie d''appeler ta mère.
+
+
+    La dernière slide pose une question qui divise les générations 👀
+
+
+    Quel goûter d''école tu regrettes le plus ? 🥐
+
+
+    💾 Enregistre ce carrousel pour te replonger dans tes souvenirs quand tu veux rire un coup.
+
+
+    📤 Partage-le à un ami, il va sûrement reconnaître son propre sac plastique au fond de la classe 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #annees2000 #souvenirsdenfance #culturegenerale'
+  medias:
+  - medias/2026-12-21/2026-12-26_2000_carro/01.jpg
+  - medias/2026-12-21/2026-12-26_2000_carro/02.jpg
+  - medias/2026-12-21/2026-12-26_2000_carro/03.jpg
+  - medias/2026-12-21/2026-12-26_2000_carro/04.jpg
+  - medias/2026-12-21/2026-12-26_2000_carro/05.jpg
+  - medias/2026-12-21/2026-12-26_2000_carro/06.jpg
+  - medias/2026-12-21/2026-12-26_2000_carro/07.jpg
+  - medias/2026-12-21/2026-12-26_2000_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-26_2000_carro/01.jpg
+- id: 2026-12-26_2100_video
+  jour: samedi
+  date: '2026-12-26'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Insectes géants à taille humaine dans le quotidien'
+  accroche: '[INSECTES] géants : ton quotidien *envahi* en 16 secondes'
+  legende: 'Un coléoptère au supermarché, c''est déjà flippant... une mante dans le métro, c''est pire 🪲
+
+
+    Tu préfères croiser la fourmi au bureau ou la mante dans le métro ? Dis-le en commentaire 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #insectes #fourmi #mante'
+  medias:
+  - medias/2026-12-21/2026-12-26_2100_video/reel.mp4
+  couverture: medias/2026-12-21/2026-12-26_2100_video/couverture.jpg
+  source: 2026-12-26_0800_carro
