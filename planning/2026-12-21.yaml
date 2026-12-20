@@ -9,7 +9,7 @@
 semaine: '2026-12-21'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-19T06:18
+genere_le: 2026-12-20T06:19
 posts:
 - id: 2026-12-21_0800_carro
   jour: lundi
@@ -2177,3 +2177,371 @@ posts:
   - medias/2026-12-21/2026-12-26_2100_video/reel.mp4
   couverture: medias/2026-12-21/2026-12-26_2100_video/couverture.jpg
   source: 2026-12-26_0800_carro
+- id: 2026-12-27_0800_carro
+  jour: dimanche
+  date: '2026-12-27'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : où tu choisirais de vivre (format qui marche chez Opulancia, angle neuf)'
+  contenu:
+    titre_couverture: 'LE DUEL : OÙ TU CHOISIRAIS DE [VIVRE] ?'
+    sous_titre: France vs Australie, version café, plage et baguette
+    slides:
+    - titre: '[MATIN] *café* ou *flat white* ?'
+      texte: Pour beaucoup de Français, le café se savoure assis, lentement. En Australie, le flat white est une
+        institution qu'on commande vite, souvent debout. Et toi, tu prends quoi ?
+    - titre: '*Plage* ou *terrasse* ?'
+      texte: Certains rêvent d'un banc ombragé sur une place ancienne. D'autres préfèrent une serviette posée sur
+        le sable, à quelques pas des vagues. Ton style de weekend ?
+    - titre: '*Apéro* ou *barbecue* ?'
+      texte: Ici, l'apéro traîne avec quelques petits plats et de longues discussions. Là-bas, le barbecue du dimanche
+        peut réunir toute la famille autour du feu. Tu viens à quelle fête ?
+    - titre: '*Métro* ou *voiture* ?'
+      texte: En France, beaucoup de trajets se font à pied, en métro ou à vélo dans les grandes villes. En Australie,
+        la voiture semble souvent indispensable tant les distances sont grandes. Tu conduirais où ?
+    - titre: '*Vacances* ou *horizon* ?'
+      texte: Le Français part parfois en fin de semaine pour une petite échappée. L'Australien, lui, peut rouler
+        des heures pour admirer un paysage immense. Et toi, tu choisirais quel horizon ?
+    question_fin: Lequel de ces quotidiens te ferait *craquer* en premier ?
+  sujet: 'Le duel France vs Australie : où tu choisirais de vivre'
+  legende: 'Café, plage ou métro : où tu tiendrais le plus longtemps ? ☕🏖️
+
+
+    Un Français et un Australien se chamaillent sur leurs habitudes du quotidien, du petit-déj'' au weekend. Pas
+    de jugement, juste des différences qui font sourire. Swipe pour voir qui marque le plus de points.
+
+
+    La dernière slide pose une question que beaucoup se posent en secret 👀
+
+
+    Tu choisirais quelle vie, la française ou l''australienne ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour le jour où tu auras envie de changer d''air.
+
+
+    📤 Partage-le à un ami, pour savoir qui tiendrait le plus longtemps dans le duel.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #australie #lesduel'
+  medias:
+  - medias/2026-12-21/2026-12-27_0800_carro/01.jpg
+  - medias/2026-12-21/2026-12-27_0800_carro/02.jpg
+  - medias/2026-12-21/2026-12-27_0800_carro/03.jpg
+  - medias/2026-12-21/2026-12-27_0800_carro/04.jpg
+  - medias/2026-12-21/2026-12-27_0800_carro/05.jpg
+  - medias/2026-12-21/2026-12-27_0800_carro/06.jpg
+  - medias/2026-12-21/2026-12-27_0800_carro/07.jpg
+  couverture: medias/2026-12-21/2026-12-27_0800_carro/01.jpg
+- id: 2026-12-27_1100_carro
+  jour: dimanche
+  date: '2026-12-27'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Pourquoi les objets du quotidien ont cette forme (vraies raisons)
+  contenu:
+    titre_couverture: Pourquoi ton [couvercle] a la forme qu'il a ?
+    sous_titre: 'Spoiler : rien n''est vraiment joli par hasard'
+    slides:
+    - titre: LA *cuillère* BIEN PENSÉE
+      texte: Et si la forme du manche et du cuilleron n'était pas un hasard ? On peut penser qu'elle a été façonnée
+        pour bien tenir en bouche sans tout faire couler. Le design, c'est d'abord une histoire de main.
+    - titre: LE [trou] QUI SAUVE LA SERRURE
+      texte: Chaque clé a une forme précise parce que ses encoches correspondent aux pointes à l'intérieur de la
+        serrure. Une clé différente ne peut tout simplement pas tourner.
+    - titre: LA *bouteille* FAITE POUR LA MAIN
+      texte: Un col étroit et une panse ronde, ça se verse sans glouglou désordonné et ça se tient bien. Selon nous,
+        cette forme vient surtout du geste, pas du style.
+    - titre: LE *bouton* ROND DE TA SOURIS
+      texte: Les formes arrondies de ce qu'on tient en main adoucissent les angles et facilitent la prise. Ton pouce
+        a sans doute décidé de la forme avant toi.
+    - titre: LA *poignée* DE PORTE LOGIQUE
+      texte: Une poignée en barre se tire ou se pousse facilement avec la main entière, là où un bouton oblige à
+        pincer. On peut penser que certaines portes sont pensées pour les mains pleines, d'autres pour les mains
+        libres.
+    - titre: LE *tuyau* QUI SAIT COMPTER
+      texte: Beaucoup de tuyaux d'arrosage ont un diamètre standard pour s'emboîter entre eux. Une forme pleine
+        de bon sens, sans que personne ne te demande ton avis.
+    question_fin: Lequel de ces objets t'a le plus *surpris* en te disant « mais oui, évidemment » ?
+  sujet: Pourquoi les objets du quotidien ont cette forme
+  legende: 'Ton couvercle n''a pas la forme qu''il a par hasard 🥄
+
+
+    Cuillère, clé, bouteille, souris : chaque objet de ta cuisine ou de ton bureau a peut-être une logique cachée.
+    Swipe pour comprendre pourquoi ils ont cette tête-là.
+
+
+    La dernière slide va te faire regarder ta poignée de porte autrement 👀
+
+
+    Tu connaissais déjà l''une de ces explications ? 🤔
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu cherches comment tenir un objet sans le lâcher.
+
+
+    📤 Partage-le à un ami, il regardera sa cuillère avec d''autres yeux ce soir 😏.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #anecdotes #saviezvous #design'
+  medias:
+  - medias/2026-12-21/2026-12-27_1100_carro/01.jpg
+  - medias/2026-12-21/2026-12-27_1100_carro/02.jpg
+  - medias/2026-12-21/2026-12-27_1100_carro/03.jpg
+  - medias/2026-12-21/2026-12-27_1100_carro/04.jpg
+  - medias/2026-12-21/2026-12-27_1100_carro/05.jpg
+  - medias/2026-12-21/2026-12-27_1100_carro/06.jpg
+  - medias/2026-12-21/2026-12-27_1100_carro/07.jpg
+  - medias/2026-12-21/2026-12-27_1100_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-27_1100_carro/01.jpg
+- id: 2026-12-27_1300_devin
+  jour: dimanche
+  date: '2026-12-27'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 10 + 10 × 10 − 10 = ?'
+  reponse: '100 (piège : 190)'
+  legende: 'La réponse n''est pas 190 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-21/2026-12-27_1300_devin/reel.mp4
+  couverture: medias/2026-12-21/2026-12-27_1300_devin/couverture.jpg
+- id: 2026-12-27_1400_carro
+  jour: dimanche
+  date: '2026-12-27'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : le petit-déjeuner'
+  contenu:
+    titre_couverture: 'LE DUEL FRANCE VS PAYS-BAS : [PETIT-DÉJEUNER], *tartines* ou *tartines à la cannelle* ?'
+    sous_titre: Un Français, un Néerlandais, une table du matin
+    slides:
+    - titre: LE [CROISSANT] EN *DUEL*
+      texte: 'Côté France, le *croissant* a la cote le dimanche matin. Et si on le trouvait irrésistible ? Une chose
+        est sûre : il se croque vite, et il se savoure encore mieux.'
+    - titre: LES *VERMICELLES* SURPRENANTS
+      texte: Aux Pays-Bas, on tartine souvent du pain avec des *vermicelles de chocolat* ou du fromage. Selon nous,
+        le sucré au petit matin a de sacrés arguments !
+    - titre: LE [PETIT-DÉJ] *SANS PRESSE*
+      texte: En France, on prend souvent son petit-déj debout, en vitesse. Aux Pays-Bas, on a l'air de prendre le
+        temps, à table. Et si on mélangeait les deux rythmes ?
+    - titre: LE *BON* PETIT-DÉJ, C'EST LEQUEL ?
+      texte: Un café noir et une tartine pour l'un, un fromage et du chocolat pour l'autre. Aucun n'a forcément
+        tort, chacun a son rituel. Le vrai perdant, à notre avis, c'est celui qui saute le repas !
+    question_fin: Et toi, tu tartines *sucré* ou tu préfères le *salé* au réveil ?
+  sujet: 'Le duel France vs Pays-Bas : le petit-déjeuner'
+  legende: 'Croissant ou vermicelles de chocolat au réveil ? 🥐
+
+
+    Un Français et un Néerlandais comparent leur petit-déjeuner, entre tartines sucrées, fromage et rythme du matin.
+    Tu vas peut-être être surpris par certaines habitudes d''outre-Rhin… pardon, d''outre-Manche ! 😄
+
+
+    Dans la dernière slide, on pose la question qui fâche : qui gagne le duel du matin ? 👀
+
+
+    Tu prends ton petit-déj debout ou assis à table ? ☕
+
+
+    💾 Enregistre ce carrousel pour le prochain matin où tu voudras changer de routine 🥣.
+
+
+    📤 Partage-le à un ami, à celui qui ne jure que par son café noir ☕.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #petitdejeuner #paysbas #francevspaysbas'
+  medias:
+  - medias/2026-12-21/2026-12-27_1400_carro/01.jpg
+  - medias/2026-12-21/2026-12-27_1400_carro/02.jpg
+  - medias/2026-12-21/2026-12-27_1400_carro/03.jpg
+  - medias/2026-12-21/2026-12-27_1400_carro/04.jpg
+  - medias/2026-12-21/2026-12-27_1400_carro/05.jpg
+  - medias/2026-12-21/2026-12-27_1400_carro/06.jpg
+  couverture: medias/2026-12-21/2026-12-27_1400_carro/01.jpg
+- id: 2026-12-27_1700_carro
+  jour: dimanche
+  date: '2026-12-27'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: La météo d'une autre planète vue depuis une ville française
+  contenu:
+    titre_couverture: Et si la [MÉTÉO] de Vénus tombait sur *ta ville* ?
+    sous_titre: Six prévisions venues d'ailleurs, depuis ton balcon
+    slides:
+    - titre: 'Vénus : pluie d''[acide] ?'
+      texte: Les nuages de Vénus contiennent, selon les données connues, de l'acide sulfurique. Ta pluie du mardi,
+        à côté, te paraîtrait presque un luxe. Mais la planète a au moins le mérite d'être *constante*.
+    - titre: 'Mars : tempête de *poussière* rouge'
+      texte: Sur Mars, des tempêtes de poussière peuvent s'étendre sur une grande partie de la planète, parfois
+        pendant des semaines. Imagine ton marché du dimanche avalé par un désert *rouge orangé*.
+    - titre: 'Mercure : des jours *interminables*'
+      texte: Sur Mercure, un jour solaire dure environ 176 jours terrestres. Ton apéro pourrait donc s'étirer sur
+        une éternité, avec un soleil qui refuse de se coucher.
+    - titre: 'Jupiter : orage *géant* en vue'
+      texte: La Grande Tache rouge de Jupiter est une tempête plus large que la Terre, observée depuis plusieurs
+        siècles. Ton parapluie, lui, n'a aucune chance face à ça.
+    - titre: 'Neptune : vents *ultra rapides*'
+      texte: Sur Neptune, les vents sont parmi les plus rapides du Système solaire, et on pense qu'ils dépassent
+        largement ceux de nos trains les plus véloces. Ton sèche-linge, lui, serait ravi de ce spectacle.
+    - titre: 'Titan : pluie de *méthane* glacée'
+      texte: Sur Titan, la lune de Saturne, on pense qu'il pleut du méthane liquide et que des lacs d'hydrocarbures
+        existent. Une averse là-bas, et ta voiture ferait sûrement de la plongée.
+    question_fin: Quelle planète te ferait *annuler* ta sortie ce week-end ?
+  sujet: La météo d'une autre planète vue depuis une ville française
+  legende: 'Ta météo du lundi, version Vénus, Mars ou Titan ☔🪐
+
+
+    On imagine la pluie d''acide, les tempêtes rouges et les averses de méthane tombant sur des villes françaises.
+    Chaque slide mélange une réalité astronomique et une situation du quotidien, avec un peu d''humour.
+
+
+    La dernière planète est celle qui transformerait ta voiture en bateau 👀
+
+
+    Tu préfères une météo *constante* ou *imprévisible* ? 🌦️
+
+
+    💾 Enregistre ce carrousel pour pour la prochaine fois que tu regardes la météo en bâillant 🌍.
+
+
+    📤 Partage-le à un ami, pour qu''il comprenne enfin pourquoi tu regardes le ciel en pensant à Mars 🚀.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #espace #curiosites #astronomie #insolite'
+  medias:
+  - medias/2026-12-21/2026-12-27_1700_carro/01.jpg
+  - medias/2026-12-21/2026-12-27_1700_carro/02.jpg
+  - medias/2026-12-21/2026-12-27_1700_carro/03.jpg
+  - medias/2026-12-21/2026-12-27_1700_carro/04.jpg
+  - medias/2026-12-21/2026-12-27_1700_carro/05.jpg
+  - medias/2026-12-21/2026-12-27_1700_carro/06.jpg
+  - medias/2026-12-21/2026-12-27_1700_carro/07.jpg
+  - medias/2026-12-21/2026-12-27_1700_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-27_1700_carro/01.jpg
+- id: 2026-12-27_2000_carro
+  jour: dimanche
+  date: '2026-12-27'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les règles de la cour de récré que tout le monde connaissait
+  contenu:
+    titre_couverture: LES [RÈGLES] NON ÉCRITES DE LA *COUR DE RÉCRÉ* QUE TOUT LE MONDE CONNAISSAIT
+    sous_titre: Personne ne les a écrites, tout le monde les suivait
+    slides:
+    - titre: '[Le] *ballon* allait au plus rapide'
+      texte: Personne ne le demandait, on le courait. Celui qui touchait le ballon en premier le gardait, et à l'époque,
+        ça ne se discutait pas vraiment.
+    - titre: Le *coin du mur* était réservé
+      texte: Impossible de s'asseoir contre le mur du préau sans y être invité. Ce coin semblait appartenir aux
+        plus grands, et personne ne le disait à voix haute.
+    - titre: Le *mot « mort »* désignait l'élimination
+      texte: 'Élastique, corde à sauter, chiffon : au moment de jouer, un mot prononcé changeait la suite du jeu,
+        sans débat. Une règle qu''on acceptait sans trop la questionner.'
+    - titre: La *marelle* se jouait en silence
+      texte: Sauter sur une case en retenant son souffle, sans toucher la ligne. Toucher la ligne, c'était passer
+        son tour, et tout le monde le savait.
+    - titre: Le *goûter* se partageait
+      texte: Proposer la moitié de son goûter, rarement le tout. Partager pour être accepté, c'était une sorte de
+        contrat tacite entre copains de cour.
+    - titre: Le *cercle de la cour* se contournait
+      texte: Quand un groupe jouait à l'élastique ou aux billes, on ne passait pas au milieu. Une règle de politesse
+        muette, qu'on respectait sans trop y penser.
+    question_fin: Laquelle de ces règles tu *suivais* sans jamais te poser de question ?
+  sujet: Règles non écrites de la cour de récré des 85-05
+  legende: 'Personne ne les a écrites, pourtant tout le monde les connaissait 🏫
+
+
+    Le ballon, le goûter, le coin du mur : des règles que personne n''a jamais affichées et que tout le monde suivait.
+    Certaines paraissent plus étranges aujourd''hui qu''à l''époque.
+
+
+    La dernière règle est celle qui faisait le plus de drame, et tu vas peut-être la reconnaître 👀
+
+
+    Quelle règle de récré tu appliquais sans même y penser ? 👇
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces règles la prochaine fois que tu croises une cour d''école.
+
+
+    📤 Partage-le à un ami, qui a passé ses récrés entre élastique et marelle 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #recre #souvenirsdenfance #culturegenerale'
+  medias:
+  - medias/2026-12-21/2026-12-27_2000_carro/01.jpg
+  - medias/2026-12-21/2026-12-27_2000_carro/02.jpg
+  - medias/2026-12-21/2026-12-27_2000_carro/03.jpg
+  - medias/2026-12-21/2026-12-27_2000_carro/04.jpg
+  - medias/2026-12-21/2026-12-27_2000_carro/05.jpg
+  - medias/2026-12-21/2026-12-27_2000_carro/06.jpg
+  - medias/2026-12-21/2026-12-27_2000_carro/07.jpg
+  - medias/2026-12-21/2026-12-27_2000_carro/08.jpg
+  couverture: medias/2026-12-21/2026-12-27_2000_carro/01.jpg
+- id: 2026-12-27_2100_video
+  jour: dimanche
+  date: '2026-12-27'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : La météo d''une autre planète vue depuis une ville française'
+  accroche: '[MÉTÉO] d''une planète : Vénus pleut *acide* !'
+  legende: 'Une pluie qui ronge le métal, bienvenue sur Vénus 🌧️☁️
+
+
+    Tu prendrais ton parapluie ou ta combinaison si Vénus faisait la météo de ta ville ?
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #culturegenerale #espace #curiosites #venus #meteo'
+  medias:
+  - medias/2026-12-21/2026-12-27_2100_video/reel.mp4
+  couverture: medias/2026-12-21/2026-12-27_2100_video/couverture.jpg
+  source: 2026-12-27_1700_carro
