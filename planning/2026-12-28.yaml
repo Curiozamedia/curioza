@@ -1,0 +1,374 @@
+# PLANNING DE LA SEMAINE — à vérifier avant publication
+# Pour chaque post, change la ligne 'statut' :
+#   a_valider -> pas encore vérifié (NE SERA PAS publié si validation_requise: true)
+#   ok        -> validé, sera publié automatiquement à l'heure prévue
+#   refuse    -> ne sera jamais publié
+# Raccourci : mets 'tout_valider: true' pour valider d'un coup tous les posts 'a_valider'.
+# Tu peux aussi modifier 'legende' ou 'heure' directement ici.
+
+semaine: '2026-12-28'
+phase: normal
+tout_valider: false
+genere_le: 2026-12-21T07:04
+posts:
+- id: 2026-12-28_0800_carro
+  jour: lundi
+  date: '2026-12-28'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Traditions françaises et leur vraie origine
+  contenu:
+    titre_couverture: 'LA TRADITION QUI [CACHE] UNE *erreur* : ON T''EXPLIQUE'
+    sous_titre: Ce que tu fais chaque année sans savoir d'où ça vient
+    slides:
+    - titre: LE *poisson* D'AVRIL
+      texte: Personne ne sait vraiment pourquoi on accroche un poisson dans le dos d'un ami le 1er avril. Une piste
+        souvent citée lie la blague au passage au calendrier grégorien, mais c'est une hypothèse, pas une certitude.
+    - titre: LA *galette* ET SA FÈVE
+      texte: La fève dans la galette des rois est une tradition ancienne. Elle servait autrefois à désigner un roi
+        du jeu, et le plus jeune de la table se cachait parfois sous la table pour répartir les parts.
+    - titre: LE *muguet* DU 1ER MAI
+      texte: Offrir du muguet le 1er mai est une habitude dont l'origine est souvent racontée à partir d'une légende
+        liée à Charles IX au XVIe siècle. Le brin porte-bonheur s'est ensuite répandu dans toute la société.
+    - titre: POURQUOI *trinquer* ?
+      texte: Choquer les verres pour trinquer serait lié à l'idée de faire du bruit pour chasser les mauvais esprits.
+        C'est une explication populaire, souvent citée, mais son origine exacte reste discutée.
+    - titre: LE *carnaval* MASQUÉ
+      texte: Mardi gras, mi-carême et défilés masqués ont des racines anciennes liées au carnaval. On peut penser
+        que le déguisement offrait, le temps d'une fête, une façon de bousculer les règles sociales.
+    - titre: LE *bisou* SOUS LE GUI
+      texte: Sous le gui, on s'embrasse à Noël. Cette coutume est souvent reliée aux druides gaulois et à une plante
+        sacrée, mais l'usage moderne semble surtout venir du XIXe siècle, porté par la littérature et les fêtes
+        bourgeoises.
+    question_fin: Laquelle de ces traditions tu *pensais* avoir inventée toi-même ?
+  sujet: Traditions françaises et leur vraie origine, surprises
+  legende: 'Tu fais ça chaque année sans savoir pourquoi ? 🤨
+
+
+    On remonte le fil de traditions françaises bien ancrées, avec leurs origines supposées et les zones d''ombre
+    qui restent. Certaines surprennent vraiment.
+
+
+    La dernière slide change peut-être la façon dont tu vois le gui de Noël 👀
+
+
+    Quelle tradition tu gardes en vrai, même sans savoir d''où elle vient ? 🎄
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que quelqu''un te demande pourquoi on fait ça 📌.
+
+
+    📤 Partage-le à un ami, pour voir qui connaît vraiment l''histoire 🥂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #traditionsfrancaises #curiosites #histoiredefrance #lesaviezvous'
+  medias:
+  - medias/2026-12-28/2026-12-28_0800_carro/01.jpg
+  - medias/2026-12-28/2026-12-28_0800_carro/02.jpg
+  - medias/2026-12-28/2026-12-28_0800_carro/03.jpg
+  - medias/2026-12-28/2026-12-28_0800_carro/04.jpg
+  - medias/2026-12-28/2026-12-28_0800_carro/05.jpg
+  - medias/2026-12-28/2026-12-28_0800_carro/06.jpg
+  - medias/2026-12-28/2026-12-28_0800_carro/07.jpg
+  - medias/2026-12-28/2026-12-28_0800_carro/08.jpg
+  couverture: medias/2026-12-28/2026-12-28_0800_carro/01.jpg
+- id: 2026-12-28_1100_carro
+  jour: lundi
+  date: '2026-12-28'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les règles de politesse invisibles que tout le monde suit
+  contenu:
+    titre_couverture: Les règles [INVISIBLES] que tu suis sans le savoir
+    sous_titre: 'Psychologie du quotidien : *ton cerveau* applique un code que personne n''a écrit'
+    slides:
+    - titre: Le [silence] de l'ascenseur
+      texte: Dans un ascenseur, personne ne parle et tout le monde fixe les numéros. Personne ne l'a écrit, pourtant
+        chacun *respecte* ce code tacite de l'espace partagé.
+    - titre: Le *faux* refus du dernier biscuit
+      texte: 'Tu dis non au dernier biscuit alors que tu en veux un. On peut voir ça comme une politesse de façade
+        : on attend que l''autre insiste, et tout le monde joue le jeu.'
+    - titre: Le *sourire* automatique du voisin
+      texte: 'Croiser quelqu''un dans un couloir et sourire sans le connaître : petit réflexe social. Ton cerveau
+        semble le faire très vite, presque sans te demander ton avis.'
+    - titre: Le [conseil] qui change tout
+      texte: Repère une règle invisible cette semaine et demande-toi qui l'a décidée. Beaucoup n'ont sans doute
+        jamais été discutées, *juste* répétées.
+    question_fin: Laquelle de ces règles *invisibles* te met le plus mal à l'aise ?
+  sujet: Règles de politesse invisibles que tout le monde suit
+  legende: 'Tu suis des règles que personne n''a jamais écrites 🤫
+
+
+    Silence dans l''ascenseur, faux refus du dernier biscuit, sourire automatique au voisin : ton cerveau applique
+    un code secret en permanence. Swipe pour voir pourquoi il ne rate jamais une règle.
+
+
+    La dernière slide contient un petit exercice à tester dès demain 👀
+
+
+    Tu connais une règle invisible que tout le monde suit chez toi ? 👇
+
+
+    💾 Enregistre ce carrousel pour le jour où tu veux comprendre pourquoi tu te sens bizarre en société.
+
+
+    📤 Partage-le à un ami, celui qui fait toujours semblant de ne pas vouloir le dernier biscuit 🍪.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #psychologie #cerveau #culturegenerale #curiosites #savoirinutile'
+  medias:
+  - medias/2026-12-28/2026-12-28_1100_carro/01.jpg
+  - medias/2026-12-28/2026-12-28_1100_carro/02.jpg
+  - medias/2026-12-28/2026-12-28_1100_carro/03.jpg
+  - medias/2026-12-28/2026-12-28_1100_carro/04.jpg
+  - medias/2026-12-28/2026-12-28_1100_carro/05.jpg
+  - medias/2026-12-28/2026-12-28_1100_carro/06.jpg
+  couverture: medias/2026-12-28/2026-12-28_1100_carro/01.jpg
+- id: 2026-12-28_1300_devin
+  jour: lundi
+  date: '2026-12-28'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 3 + 8 × 8 − 12 = ?'
+  reponse: '55 (piège : 76)'
+  legende: 'La réponse n''est pas 76 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-28/2026-12-28_1300_devin/reel.mp4
+  couverture: medias/2026-12-28/2026-12-28_1300_devin/couverture.jpg
+- id: 2026-12-28_1400_carro
+  jour: lundi
+  date: '2026-12-28'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des inventions totalement inutiles mais magnifiques
+  contenu:
+    titre_couverture: Des [inventions] totalement inutiles mais *magnifiques* qui ne serviront jamais à rien
+    sous_titre: Six trouvailles qui ne servent à rien, et c'est justement le problème
+    slides:
+    - titre: Le [parapluie] *à pluie*
+      texte: Un parapluie censé arroser un nuage miniature, pour le plaisir des yeux. Il ne protège de rien, et
+        c'est précisément ce qui le rend *poétique*.
+    - titre: Le *réveil* à retardement
+      texte: À mon avis, un réveil qui sonne une heure avant l'heure réelle, juste pour te dire que tu peux *encore*
+        dormir, c'est le sommet de l'absurde. Magnifique et parfaitement inutile.
+    - titre: La *chaise* qui ne supporte rien
+      texte: Un fauteuil en verre soufflé, sculpté en spirale, qui ne porte personne. On le contemple, on n'y touche
+        surtout pas, *il est là pour être vu*.
+    - titre: Le *sablier* qui mesure rien
+      texte: Un sablier rempli de poudre dorée qui ne se retourne jamais. Il ne mesure aucun temps, mais il pousse
+        *ralentir* tout le monde qui le regarde.
+    - titre: La *lampe* à éteindre
+      texte: 'Une lampe qui n''éclaire qu''un seul objet : la lampe elle-même. Elle se regarde briller, et c''est
+        *tout* son concept.'
+    - titre: La *fontaine* à rien boire
+      texte: Une fontaine dont l'eau remonte en cercles parfaits puis retombe sans jamais toucher le sol. Elle n'abreuve
+        personne, et pourtant on reste *des heures* à la regarder.
+    question_fin: Laquelle de ces inventions *ne servirait à rien* mais te rendrait fou de joie ?
+  sujet: Inventions inutiles mais magnifiques, angle poétique et absurde
+  legende: 'Des inventions qui ne servent à rien, et c''est peut-être ce qui les rend géniales 🤯
+
+
+    Un parapluie qui arrose un nuage, un réveil qui sonne pour te dire que tu peux encore dormir... Six créations
+    magnifiques et totalement inutiles. Swipe, tu vas sûrement vouloir tout admirer.
+
+
+    La dernière slide est la plus absurde de toutes, tu ne la verras pas venir 👀
+
+
+    Ton favori, c''est lequel ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour te rappeler que l''inutile peut être sublime.
+
+
+    📤 Partage-le à un ami, il rêve déjà d''une lampe qui se regarde briller ✨.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #inventions #absurde #insolite'
+  medias:
+  - medias/2026-12-28/2026-12-28_1400_carro/01.jpg
+  - medias/2026-12-28/2026-12-28_1400_carro/02.jpg
+  - medias/2026-12-28/2026-12-28_1400_carro/03.jpg
+  - medias/2026-12-28/2026-12-28_1400_carro/04.jpg
+  - medias/2026-12-28/2026-12-28_1400_carro/05.jpg
+  - medias/2026-12-28/2026-12-28_1400_carro/06.jpg
+  - medias/2026-12-28/2026-12-28_1400_carro/07.jpg
+  - medias/2026-12-28/2026-12-28_1400_carro/08.jpg
+  couverture: medias/2026-12-28/2026-12-28_1400_carro/01.jpg
+- id: 2026-12-28_1700_carro
+  jour: lundi
+  date: '2026-12-28'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les phrases que tous les parents disaient
+  contenu:
+    titre_couverture: Tes parents disaient ça ? Voici ce qu'ils *voulaient* vraiment dire
+    sous_titre: Les phrases de parents, cette fois avec la traduction cachée
+    slides:
+    - titre: '[Attends] que la soupe refroidisse'
+      texte: 'Traduction : on n''avait pas forcément le temps de t''expliquer. Et la phrase offrait peut-être dix
+        minutes de *tranquillité* au dîner.'
+    - titre: Ça ne se *mange* pas
+      texte: 'Traduction : je n''ai pas de plan B. Le goûter du jour était peut-être le seul *repas* disponible
+        pour l''instant.'
+    - titre: Tu verras quand tu *auras* des enfants
+      texte: 'Traduction : je ne sais pas non plus. Mais la phrase était *imparable* et fermait le débat d''un coup.'
+    - titre: On n'est pas à l'[hôtel] ici
+      texte: 'Traduction : range ta chambre, et vite. Le vrai sens : tu ne peux pas laisser un *bazar* permanent
+        dans l''espace commun.'
+    - titre: Je compte jusqu'à *trois*
+      texte: 'Traduction : ta patience est *épuisée*. Le compte à rebours était une vraie technique, et d''après
+        nous, il marchait souvent.'
+    question_fin: Laquelle t'a le plus *fait sourire* en te reconnaissant ?
+  sujet: Phrases que tous les parents disaient, version 85-05 bien traduite
+  legende: 'Tes parents ne disaient pas n''importe quoi, ils avaient peut-être un plan 😏
+
+
+    On a décodé les phrases cultes de nos parents, celles qu''on entendait à table, dans la chambre ou devant la
+    porte d''entrée. Derrière chaque ''attends'' ou ''tu verras'' se cache, à notre avis, une petite stratégie.
+
+
+    La dernière phrase, celle du compte à rebours, cache peut-être une méthode que tu utilises encore aujourd''hui
+    👀
+
+
+    Quelle phrase de tes parents tu entends encore dans ta tête ? 💬
+
+
+    💾 Enregistre ce carrousel pour retrouver ces phrases le jour où tu les répètes à ton tour.
+
+
+    📤 Partage-le à un ami, qui a grandi avec les mêmes réflexes à la maison.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #generation2000 #souvenirsdenfance #culturegenerale'
+  medias:
+  - medias/2026-12-28/2026-12-28_1700_carro/01.jpg
+  - medias/2026-12-28/2026-12-28_1700_carro/02.jpg
+  - medias/2026-12-28/2026-12-28_1700_carro/03.jpg
+  - medias/2026-12-28/2026-12-28_1700_carro/04.jpg
+  - medias/2026-12-28/2026-12-28_1700_carro/05.jpg
+  - medias/2026-12-28/2026-12-28_1700_carro/06.jpg
+  - medias/2026-12-28/2026-12-28_1700_carro/07.jpg
+  couverture: medias/2026-12-28/2026-12-28_1700_carro/01.jpg
+- id: 2026-12-28_2000_carro
+  jour: lundi
+  date: '2026-12-28'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des lieux célèbres du monde transformés en matière inattendue (gelée, Lego-like, glace, pâte à modeler…),
+    sans marque
+  contenu:
+    titre_couverture: Et si les [monuments] du monde étaient faits de *gelée* ?
+    sous_titre: Quand la pierre devient pâte à modeler, glace ou pâte de fruits
+    slides:
+    - titre: Une [Tour] en *pâte à modeler*
+      texte: Imagine une tour de fer ajourée, mais faite de boudins de pâte à modeler pastel. Tiendrait-elle debout
+        ? Aucune idée, mais elle serait *tellement* plus mignonne.
+    - titre: Des *pyramides* en glace
+      texte: 'Les pyramides d''Égypte, version glaçon : on peut parier qu''elles fondraient vite sous le soleil
+        du désert. Le sable doré autour ferait un contraste *délicieusement* cruel.'
+    - titre: Le [Colisée] en briques *géantes*
+      texte: 'Des milliers de petits blocs empilés pour recréer les arcades romaines : on imagine presque le clic
+        à chaque assemblage. Un monument qui se démonte en une seconde, rien de plus.'
+    - titre: Un *château* en pâte de fruits
+      texte: Une forteresse brillante, sucrée et translucide, avec des tourelles qui sentent la framboise. Le genre
+        de château qu'on a envie de grignoter, et qui ferait sûrement fondre les douves.
+    question_fin: Lequel de ces monuments en matière bizarre te donnerait le plus *envie de le lécher* ?
+  sujet: Lieux célèbres du monde transformés en matière inattendue
+  legende: 'Et si la Tour Eiffel fondait comme une glace au soleil ? 🍦
+
+
+    On a imaginé des monuments célèbres en gelée, pâte à modeler, glace et briques géantes. Le résultat est absurde,
+    un peu dérangeant, et franchement hypnotisant. Swipe pour voir ce que donnerait le monde à la cuillère !
+
+
+    Dans les dernières slides, un monument va carrément se mettre à trembloter… 👀
+
+
+    Tu aurais voulu visiter quel monument version gélatine ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces idées absurdes quand tu veux impressionner tes potes.
+
+
+    📤 Partage-le à un ami, il va forcément demander à quoi ressemblerait sa ville en pâte à modeler 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #absurde #imagineia #insolite'
+  medias:
+  - medias/2026-12-28/2026-12-28_2000_carro/01.jpg
+  - medias/2026-12-28/2026-12-28_2000_carro/02.jpg
+  - medias/2026-12-28/2026-12-28_2000_carro/03.jpg
+  - medias/2026-12-28/2026-12-28_2000_carro/04.jpg
+  - medias/2026-12-28/2026-12-28_2000_carro/05.jpg
+  - medias/2026-12-28/2026-12-28_2000_carro/06.jpg
+  couverture: medias/2026-12-28/2026-12-28_2000_carro/01.jpg
+- id: 2026-12-28_2100_video
+  jour: lundi
+  date: '2026-12-28'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Inventions inutiles mais magnifiques, angle poétique et absurde'
+  accroche: Le [parapluie] qui refuse la *pluie* !
+  legende: 'Un parapluie qui ne protège de rien, et pourtant il est magnifique ☂️
+
+
+    Tu l''achètes, ton parapluie qui refuse la pluie, ou tu préfères te faire mouiller ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #inventionsinutiles #culturegeneral #curiosites #absurde #poesie'
+  medias:
+  - medias/2026-12-28/2026-12-28_2100_video/reel.mp4
+  couverture: medias/2026-12-28/2026-12-28_2100_video/couverture.jpg
+  source: 2026-12-28_1400_carro
