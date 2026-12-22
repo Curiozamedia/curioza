@@ -9,7 +9,7 @@
 semaine: '2026-12-28'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-21T07:04
+genere_le: 2026-12-22T07:33
 posts:
 - id: 2026-12-28_0800_carro
   jour: lundi
@@ -372,3 +372,360 @@ posts:
   - medias/2026-12-28/2026-12-28_2100_video/reel.mp4
   couverture: medias/2026-12-28/2026-12-28_2100_video/couverture.jpg
   source: 2026-12-28_1400_carro
+- id: 2026-12-29_0800_carro
+  jour: mardi
+  date: '2026-12-29'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: L'origine d'expressions françaises que tu dis tous les jours
+  contenu:
+    titre_couverture: Tu dis ça tous les jours et tu ne sais pas [d'où] ça vient
+    sous_titre: Les *origines* cachées de nos expressions
+    slides:
+    - titre: Avoir *le trac*
+      texte: Le mot *trac* est souvent rapproché de l'ancien français *trakier*, qui voulait dire traîner. Et si
+        avoir le trac, c'était traîner les pieds avant de monter sur scène ? L'idée est séduisante, mais elle reste
+        une piste.
+    - titre: Poser un *lapin*
+      texte: Plusieurs explications circulent sur cette expression. Une idée populaire parle de paniers de lapins
+        vides apportés par des gens qui ne payaient pas, mais son origine reste incertaine.
+    - titre: Tomber dans les *pommes*
+      texte: 'Cette expression évoque un évanouissement. Son origine n''est pas tranchée : certains y voient une
+        lointaine référence à la chute, d''autres pensent à un autre sens ancien. À toi de creuser.'
+    - titre: Mettre les *pieds dans le plat*
+      texte: 'L''expression signifie aborder un sujet délicat sans précaution. L''image est très concrète : quelqu''un
+        qui renverse un plat en plein repas, et tout le monde le voit.'
+    - titre: Coûter les *yeux de la tête*
+      texte: 'On dit qu''une chose coûte les yeux de la tête quand elle est hors de prix. Son origine exacte est
+        débattue, mais l''image reste frappante : on offrirait ce qu''on a de plus précieux.'
+    - titre: Ça ne casse pas [trois pattes]
+      texte: Quand quelque chose ne casse pas trois pattes à un canard, on sous-entend qu'il est très médiocre.
+        L'expression est ancienne, mais son origine précise reste un mystère que tu peux creuser toi-même.
+    question_fin: Laquelle de ces expressions tu utilises *sans y penser* ?
+  sujet: Origine de expressions françaises du quotidien, angle surprenant
+  legende: 'Tu dis ça tous les jours sans savoir d''où ça vient 🤔
+
+
+    Le trac, les pommes, le lapin posé... on balance ces expressions sans réfléchir. Certaines ont une origine plausible,
+    d''autres restent un vrai mystère. Swipe pour voir ce qui se cache derrière.
+
+
+    Les dernières slides vont te faire réviser une expression que tu crois connaître 👀
+
+
+    Tu connaissais l''origine de laquelle ? 👇
+
+
+    💾 Enregistre ce carrousel pour les ressortir au prochain dîner et impressionner tout le monde.
+
+
+    📤 Partage-le à un ami, à celui qui dit ''poser un lapin'' à longueur de journée.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #expressionsfrancaises #curiosites #languefrancaise #anecdotes'
+  medias:
+  - medias/2026-12-28/2026-12-29_0800_carro/01.jpg
+  - medias/2026-12-28/2026-12-29_0800_carro/02.jpg
+  - medias/2026-12-28/2026-12-29_0800_carro/03.jpg
+  - medias/2026-12-28/2026-12-29_0800_carro/04.jpg
+  - medias/2026-12-28/2026-12-29_0800_carro/05.jpg
+  - medias/2026-12-28/2026-12-29_0800_carro/06.jpg
+  - medias/2026-12-28/2026-12-29_0800_carro/07.jpg
+  - medias/2026-12-28/2026-12-29_0800_carro/08.jpg
+  couverture: medias/2026-12-28/2026-12-29_0800_carro/01.jpg
+- id: 2026-12-29_1100_carro
+  jour: mardi
+  date: '2026-12-29'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des insectes agrandis à taille humaine dans des scènes banales du quotidien (dérangeant-drôle)
+  contenu:
+    titre_couverture: Et si les [insectes] avaient la taille de *tes voisins* ?
+    sous_titre: Scènes banales, version XXL et un peu flippante
+    slides:
+    - titre: Le [bus] du *matin*
+      texte: Une coccinelle géante monte dans le bus, ticket en main. Personne ne proteste, et tout le monde évite
+        *juste* de la regarder dans les yeux.
+    - titre: La *boulangerie* en panne
+      texte: Un mantis géant fait la queue à la boulangerie et doit se pencher pour attraper sa baguette. Le boulanger,
+        lui, reste *étonnamment* zen.
+    - titre: Le [lavomatic] *infini*
+      texte: Une araignée géante étend son linge entre deux immeubles, en guise de fils. On se demande surtout *qui*
+        l'a tendu, et à quelle hauteur.
+    - titre: Le [parc] en *bourdon*
+      texte: Un bourdon géant survole un banc où un couple pique-nique. Il bourdonne doucement, comme s'il *demandait
+        poliment* sa part de sandwich.
+    question_fin: Laquelle de ces scènes t'a mis le plus *mal à l'aise* ?
+  sujet: Insectes géants à taille humaine dans le quotidien, angle inédit
+  legende: 'Imagine un mantis qui fait la queue à ta boulangerie 🥖
+
+
+    Quatre scènes banales où les insectes deviennent aussi grands que nous. Le plus drôle, c''est qu''on finit par
+    s''y habituer, et c''est ce qui rend l''idée un peu dérangeante.
+
+
+    La dernière scène se passe dans le parc, et elle est plus étrange que tu ne crois 👀
+
+
+    Tu prendrais le bus à côté d''une coccinelle de 2 mètres ? 🐞
+
+
+    💾 Enregistre ce carrousel pour relire la scène du bus le jour où tu vois une mouche trop grosse 🪰.
+
+
+    📤 Partage-le à un ami, pour lui demander s''il ferait la queue derrière le mantis 😅.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #insolite #absurde #illustrationIA'
+  medias:
+  - medias/2026-12-28/2026-12-29_1100_carro/01.jpg
+  - medias/2026-12-28/2026-12-29_1100_carro/02.jpg
+  - medias/2026-12-28/2026-12-29_1100_carro/03.jpg
+  - medias/2026-12-28/2026-12-29_1100_carro/04.jpg
+  - medias/2026-12-28/2026-12-29_1100_carro/05.jpg
+  - medias/2026-12-28/2026-12-29_1100_carro/06.jpg
+  couverture: medias/2026-12-28/2026-12-29_1100_carro/01.jpg
+- id: 2026-12-29_1300_devin
+  jour: mardi
+  date: '2026-12-29'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 8 + 8 × 8 − 8 = ?'
+  reponse: '64 (piège : 120)'
+  legende: 'La réponse n''est pas 120 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-28/2026-12-29_1300_devin/reel.mp4
+  couverture: medias/2026-12-28/2026-12-29_1300_devin/couverture.jpg
+- id: 2026-12-29_1400_carro
+  jour: mardi
+  date: '2026-12-29'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : le petit-déjeuner'
+  contenu:
+    titre_couverture: 'LE DUEL [FRANCE] VS *ITALIE* : LE PETIT-DÉJEUNER'
+    sous_titre: 'Café, tartine ou cappuccino : qui gagne le matin ?'
+    slides:
+    - titre: LE [CAFÉ] DU MATIN
+      texte: Côté France, on trempe ses *tartines* dans un grand bol. Côté Italie, on avale un *espresso* debout
+        en un clin d'œil. À notre avis, c'est une affaire de rythme, pas de talent.
+    - titre: LE *CROISSANT* CONTESTÉ
+      texte: En France, le croissant se mange souvent à la main, feuilleté et beurré. En Italie, le cornetto se
+        déguste plutôt fourré et sucré, avec un sourire complice.
+    - titre: ESPRESSO *DEBOUT* VS TARTINE ASSISE
+      texte: Beaucoup d'Italiens boivent leur café debout au comptoir, vite et sans cérémonie. Le Français, lui,
+        aime souvent s'asseoir pour prendre son temps. Deux philosophies du matin, zéro dispute.
+    - titre: LE PETIT-DÉJ *SUCRÉ* OU SALÉ ?
+      texte: 'En France, la tartine au beurre et à la confiture est un classique. En Italie, la brioche fourrée
+        tient un rôle similaire. Dans les deux cas, l''idée reste la même : bien démarrer la journée.'
+    - titre: QUI *GAGNE* LE MATIN ?
+      texte: Pas de vainqueur absolu, juste une question de goût. Le Français aime sa tartine, l'Italien son espresso.
+        Et toi, tu es plutôt cuillère ou tartine ?
+    question_fin: Lequel de ces matins te donne le plus *envie* de te lever ?
+  sujet: 'Le duel France vs Italie : le petit-déjeuner'
+  legende: 'Tartine ou espresso : le duel du matin est lancé ☕
+
+
+    Entre le bol de café français et le cornetto italien, les habitudes du petit-déj en disent long sur chaque pays.
+    Swipe pour voir qui prend le dessus.
+
+
+    Le dernier slide va te faire changer de camp, peut-être 👀
+
+
+    Tu es plutôt équipe tartine ou équipe espresso ? 🥐
+
+
+    💾 Enregistre ce carrousel pour retrouver ce duel la prochaine fois que tu hésites au petit-déj.
+
+
+    📤 Partage-le à un ami, ton pote qui ne peut pas démarrer sans son café.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #petitdejeuner #france #italie'
+  medias:
+  - medias/2026-12-28/2026-12-29_1400_carro/01.jpg
+  - medias/2026-12-28/2026-12-29_1400_carro/02.jpg
+  - medias/2026-12-28/2026-12-29_1400_carro/03.jpg
+  - medias/2026-12-28/2026-12-29_1400_carro/04.jpg
+  - medias/2026-12-28/2026-12-29_1400_carro/05.jpg
+  - medias/2026-12-28/2026-12-29_1400_carro/06.jpg
+  - medias/2026-12-28/2026-12-29_1400_carro/07.jpg
+  couverture: medias/2026-12-28/2026-12-29_1400_carro/01.jpg
+- id: 2026-12-29_1700_carro
+  jour: mardi
+  date: '2026-12-29'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: 'Les vacances chez les grands-parents : ce qu''on y faisait'
+  contenu:
+    titre_couverture: Chez mamie, [les vacances] avaient des règles *bien à elles*
+    sous_titre: Ce qu'on faisait là-bas sans se poser de questions
+    slides:
+    - titre: Le [carnet] des mots fléchés
+      texte: Chez mamie, le *journal* de la semaine servait de jeu. Il fallait finir les mots croisés avant le dessert,
+        sinon pas de glace.
+    - titre: La *sieste* était obligatoire
+      texte: Volets fermés, drap frais, et l'ordre de dormir un peu. On râlait souvent, mais personne n'y échappait
+        vraiment.
+    - titre: Le *cabanon* du jardin
+      texte: 'Entre les tomates et le vieux tuyau d''arrosage, il y avait un abri plein de trésors : boîtes de vis,
+        vélo rouillé et jeux oubliés.'
+    - titre: Le *cahier* de recettes
+      texte: Mamie notait tout à la main, sans photo ni appli. Une recette de confiture écrite à l'encre bleue,
+        avec des taches de fruits dessus, valait sans doute mieux qu'un tutoriel en ligne.
+    question_fin: Lequel de ces rituels te manque le plus *aujourd'hui* ?
+  sujet: 'Vacances chez les grands-parents : rituels oubliés des 85-05'
+  legende: 'Chez mamie, les vacances marchaient à l''ancienne 🏡
+
+
+    Mots fléchés avant le dessert, sieste obligatoire, cabanon plein de trésors et cahier de recettes écrit à la
+    main. Swipe pour retrouver ces souvenirs.
+
+
+    La dernière slide est celle qui fait le plus rire les parents 👀
+
+
+    Quel était ton rituel préféré chez tes grands-parents ? 💬
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces rituels et les raconter à tes enfants.
+
+
+    📤 Partage-le à un ami, il va reconnaître sa propre enfance dans ces slides.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #souvenirs #culturegenerale #enfance'
+  medias:
+  - medias/2026-12-28/2026-12-29_1700_carro/01.jpg
+  - medias/2026-12-28/2026-12-29_1700_carro/02.jpg
+  - medias/2026-12-28/2026-12-29_1700_carro/03.jpg
+  - medias/2026-12-28/2026-12-29_1700_carro/04.jpg
+  - medias/2026-12-28/2026-12-29_1700_carro/05.jpg
+  - medias/2026-12-28/2026-12-29_1700_carro/06.jpg
+  couverture: medias/2026-12-28/2026-12-29_1700_carro/01.jpg
+- id: 2026-12-29_2000_carro
+  jour: mardi
+  date: '2026-12-29'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : la politesse et les salutations'
+  contenu:
+    titre_couverture: '[BONJOUR] ou *LE SALUT* : le duel France vs Islande'
+    sous_titre: Qui salue le mieux, et qui oublie de dire bonjour ?
+    slides:
+    - titre: '[PRÉNOM] d''abord, *bises* ensuite'
+      texte: En France, on fait souvent la bise, parfois une, parfois deux, selon les habitudes de chacun. Et si
+        en Islande on se présentait par son *prénom* dès la première rencontre ? L'usage du tutoiement y paraît
+        plus simple qu'en France, à en croire ceux qui y vivent.
+    - titre: Le *téléphone* attend la fin
+      texte: Et si on ne coupait jamais une discussion pour répondre à un message ? Un *silence* partagé peut être
+        vu comme une forme de respect, non ?
+    - titre: Le *sourire* qui ne coûte rien
+      texte: Un regard et un hochement de tête suffisent peut-être à dire bonjour dans un petit village. Le Français,
+        lui, a parfois l'impression qu'il faut *trois phrases* pour dire la même chose.
+    - titre: Le *coup de main* version nordique
+      texte: 'Pas besoin de long discours : on salue en levant la main depuis sa voiture ou en croisant quelqu''un
+        sur un chemin de randonnée. Une façon élégante de dire *je te vois*.'
+    - titre: La *poignée de main* qui défie
+      texte: 'Chacun a sa manière de finir un échange : serrer la main franchement, ou simplement se quitter d''un
+        sourire. Et toi, tu préfères *quel style* de salut ?'
+    question_fin: Lequel de ces saluts tu trouves le plus *naturel* ?
+  sujet: 'Le duel France vs Islande : la politesse et les salutations'
+  legende: 'Bise, poignée de main ou simple hochement de tête : qui gagne le duel ? 👋
+
+
+    On compare la façon de se saluer entre la France et l''Islande, de la boulangerie aux sentiers de randonnée.
+    Certains gestes ont l''air anodins, et pourtant ils en disent long sur nos habitudes.
+
+
+    La dernière slide pourrait bien départager nos deux champions 👀
+
+
+    Tu fais la bise ou tu préfères la poignée de main ? Dis-le en commentaire 😄
+
+
+    💾 Enregistre ce carrousel pour les prochaines fois où tu hésites entre bise et poignée de main 🤝.
+
+
+    📤 Partage-le à un ami, celui qui dit toujours bonjour à tout le monde et qui mérite ce duel 😉.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #islande #politesse'
+  medias:
+  - medias/2026-12-28/2026-12-29_2000_carro/01.jpg
+  - medias/2026-12-28/2026-12-29_2000_carro/02.jpg
+  - medias/2026-12-28/2026-12-29_2000_carro/03.jpg
+  - medias/2026-12-28/2026-12-29_2000_carro/04.jpg
+  - medias/2026-12-28/2026-12-29_2000_carro/05.jpg
+  - medias/2026-12-28/2026-12-29_2000_carro/06.jpg
+  - medias/2026-12-28/2026-12-29_2000_carro/07.jpg
+  couverture: medias/2026-12-28/2026-12-29_2000_carro/01.jpg
+- id: 2026-12-29_2100_video
+  jour: mardi
+  date: '2026-12-29'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Insectes géants à taille humaine dans le quotidien, angle inédit'
+  accroche: 'Le [bus] du *matin* : tu le prends ou pas ?'
+  legende: 'Un scarabée géant qui attend son bus à 7h, ça change la journée 🪲
+
+
+    Tu montes dans le bus avec lui ou tu attends le suivant ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #CultureG #Curiosites #InsectesGeants #IA #ReelsFrance'
+  medias:
+  - medias/2026-12-28/2026-12-29_2100_video/reel.mp4
+  couverture: medias/2026-12-28/2026-12-29_2100_video/couverture.jpg
+  source: 2026-12-29_1100_carro
