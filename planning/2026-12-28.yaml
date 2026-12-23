@@ -9,7 +9,7 @@
 semaine: '2026-12-28'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-22T07:33
+genere_le: 2026-12-23T07:09
 posts:
 - id: 2026-12-28_0800_carro
   jour: lundi
@@ -729,3 +729,366 @@ posts:
   - medias/2026-12-28/2026-12-29_2100_video/reel.mp4
   couverture: medias/2026-12-28/2026-12-29_2100_video/couverture.jpg
   source: 2026-12-29_1100_carro
+- id: 2026-12-30_0800_carro
+  jour: mercredi
+  date: '2026-12-30'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les petites choses que ton cerveau fait pour te protéger sans te prévenir
+  contenu:
+    titre_couverture: Ton [cerveau] ruse pour te *protéger* sans te prévenir
+    sous_titre: Les petits mécanismes qui agissent en coulisses, chaque jour
+    slides:
+    - titre: Le [zapping] du regard
+      texte: Ton cerveau *semble effacer* une partie de ce que tu vois, pour ne pas saturer. Tu ne remarques sans
+        doute pas ce tri, et c'est justement ce qui le rend efficace.
+    - titre: Le *faux* souvenir rassurant
+      texte: Ta mémoire *semble remplir les trous* avec des détails plausibles. Tu peux donc garder une histoire
+        cohérente, sans qu'elle soit forcément exacte.
+    - titre: Le réflexe de la *peur* anticipée
+      texte: Avant même de tout analyser, ton cerveau *semble réagir* à un signal flou. Un bruit suspect peut te
+        faire sursauter une fraction de seconde avant que tu comprennes.
+    - titre: Le *pilote automatique* du trajet
+      texte: Sur un trajet connu, ton cerveau *délègue* beaucoup à des routines. Tu arrives chez toi sans te souvenir
+        de chaque virage, ce qui peut libérer de l'énergie.
+    - titre: Ton *conseil* concret
+      texte: Pour reprendre la main, ralentis sur une seule action par jour et *observe* ce qui se passe. Il te
+        semblera sans doute que ton cerveau te laisse plus de place quand tu le remarques.
+    question_fin: Lequel de ces mécanismes t'a le plus *surpris* ?
+  sujet: Mécanismes cachés du cerveau qui te protègent à ton insu
+  legende: 'Ton cerveau travaille en secret pour toi 🧠
+
+
+    Il filtre peut-être ce que tu vois, complète tes souvenirs et te fait réagir avant même que tu comprennes. Cinq
+    petits mécanismes invisibles, expliqués simplement, avec un conseil à tester dès aujourd''hui.
+
+
+    Le dernier mécanisme est peut-être celui qui fait le plus de dégâts sans que tu t''en rendes compte 👀
+
+
+    Tu en as déjà repéré un chez toi ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour relire le conseil quand ton cerveau te joue un tour 🧠.
+
+
+    📤 Partage-le à un ami, parce qu''il va sûrement se reconnaître dans au moins un point 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #psychologie #cerveau #culturegenerale #curiosites #biais'
+  medias:
+  - medias/2026-12-28/2026-12-30_0800_carro/01.jpg
+  - medias/2026-12-28/2026-12-30_0800_carro/02.jpg
+  - medias/2026-12-28/2026-12-30_0800_carro/03.jpg
+  - medias/2026-12-28/2026-12-30_0800_carro/04.jpg
+  - medias/2026-12-28/2026-12-30_0800_carro/05.jpg
+  - medias/2026-12-28/2026-12-30_0800_carro/06.jpg
+  - medias/2026-12-28/2026-12-30_0800_carro/07.jpg
+  couverture: medias/2026-12-28/2026-12-30_0800_carro/01.jpg
+- id: 2026-12-30_1100_carro
+  jour: mercredi
+  date: '2026-12-30'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des animaux qui exercent un vrai métier humain avec sérieux (un métier par slide)
+  contenu:
+    titre_couverture: LES [ANIMAUX] QUI BOSSENT, *avec sérieux*
+    sous_titre: Six métiers, zéro salaire, 100% de sérieux
+    slides:
+    - titre: LE [CHAT] COMPTABLE
+      texte: Un chat qui *tient les comptes* d'un petit théâtre de quartier. On peut penser qu'il gère mieux que
+        le directeur, mais c'est une opinion, pas une preuve.
+    - titre: LA [PIE] GÉOMÈTRE
+      texte: Une pie qui *mesure les terrains* au ruban, un mètre à la patte, et ne rate jamais un angle droit.
+    - titre: LE [PINGOUIN] SOMMELIER
+      texte: Il *trie les bouteilles* de la cave et refuse qu'on serve un blanc trop tiède. Un pingouin qui a du
+        goût, on dit ça comme ça.
+    - titre: LA [TORTUE] FACTEUR
+      texte: 'Lente, mais *jamais pressée* : elle livre le courrier du village à son rythme, et personne ne se plaint
+        vraiment.'
+    - titre: LE [HIBOU] BIBLIOTHÉCAIRE
+      texte: Il *classe les livres* la nuit, range chaque ouvrage au millimètre, et on imagine qu'il siffle quand
+        on fait du bruit.
+    - titre: LE [CASTOR] ARCHITECTE
+      texte: Un castor qui *dessine ses plans* avant de bâtir, et qui vérifie l'aplomb de chaque branche au fil
+        à plomb.
+    question_fin: Lequel de ces collègues à poils ou à plumes *embaucherais-tu* en premier ?
+  sujet: Animaux exerçant de vrais métiers humains avec sérieux
+  legende: 'Ton prochain chef pourrait avoir des moustaches 🐾
+
+
+    Six animaux qui prennent leur boulot au sérieux : un chat comptable, une pie géomètre, un pingouin sommelier.
+    Swipe, tu vas vouloir les recruter.
+
+
+    La dernière slide est la plus sérieuse de toutes, tu verras 👀
+
+
+    Quel animal aurait le meilleur CV selon toi ? 🦉
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces recrues improbables le jour où ton patron t''énerve.
+
+
+    📤 Partage-le à un ami, il rêve sûrement de se faire remplacer par un hibou.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegénérale #curiosités #insolite #animaux #absurde'
+  medias:
+  - medias/2026-12-28/2026-12-30_1100_carro/01.jpg
+  - medias/2026-12-28/2026-12-30_1100_carro/02.jpg
+  - medias/2026-12-28/2026-12-30_1100_carro/03.jpg
+  - medias/2026-12-28/2026-12-30_1100_carro/04.jpg
+  - medias/2026-12-28/2026-12-30_1100_carro/05.jpg
+  - medias/2026-12-28/2026-12-30_1100_carro/06.jpg
+  - medias/2026-12-28/2026-12-30_1100_carro/07.jpg
+  - medias/2026-12-28/2026-12-30_1100_carro/08.jpg
+  couverture: medias/2026-12-28/2026-12-30_1100_carro/01.jpg
+- id: 2026-12-30_1300_devin
+  jour: mercredi
+  date: '2026-12-30'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 6 + 8 × 9 − 6 = ?'
+  reponse: '72 (piège : 120)'
+  legende: 'La réponse n''est pas 120 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-28/2026-12-30_1300_devin/reel.mp4
+  couverture: medias/2026-12-28/2026-12-30_1300_devin/couverture.jpg
+- id: 2026-12-30_1400_carro
+  jour: mercredi
+  date: '2026-12-30'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les goûters d'école des années 90-2000 (sans marques)
+  contenu:
+    titre_couverture: Ton [goûter] d'école était une *arme secrète* de la récré
+    sous_titre: Six trésors de 16 heures que plus personne ne mange
+    slides:
+    - titre: Le [pain] au *chocolat* roi
+      texte: Dans beaucoup de cartables, le goûter ressemblait à un petit luxe. Le pain au chocolat, parfois écrasé,
+        restait pour nous une valeur sûre de 16 heures.
+    - titre: Le jus dans la *brique* en carton
+      texte: Il fallait percer la petite paille avec le pouce, souvent en éclaboussant tout le monde. Un geste d'enfant
+        qui paraît presque mystérieux aujourd'hui.
+    - titre: La *boîte* en fer à biscuits
+      texte: Certains goûters survivaient dans une boîte métallique rangée au fond du sac. On la gardait ensuite
+        pour y ranger crayons et trésors.
+    - titre: Le *Tupperware* sans nom
+      texte: Un petit contenant plastique à couvercle qui claque, une pomme coupée en quartiers et une poignée de
+        raisins secs. Le goûter sain avant l'heure, version maison.
+    - titre: Le *papier* d'alu qu'on lissait
+      texte: On pliait soigneusement le papier d'alu après usage, parce qu'il servait encore. Une petite leçon de
+        récup' qu'on apprenait sans que personne ne la nomme.
+    - titre: Le [troc] du goûter à la récré
+      texte: On échangeait un morceau de gâteau contre un bonbon ou une tartine contre une chips. Un marché noir
+        de la cour, sans argent ni règles écrites.
+    question_fin: Lequel de ces goûters te manque le *plus* ?
+  sujet: Goûters d'école des années 90-2000 et leurs objets oubliés
+  legende: 'Tu te souviens de ton goûter d''école ? 🍪
+
+
+    Pain au chocolat écrasé, jus à percer avec la paille, boîte en fer et papier d''alu plié : six objets qui sentent
+    l''enfance. Certains ont disparu sans bruit, d''autres ressurgissent dès qu''on y pense.
+
+
+    La dernière slide est celle qui fait débattre les anciens de la cour 👀
+
+
+    Quel goûter tu échangeais à la récré ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu veux replonger en 2000.
+
+
+    📤 Partage-le à un ami, il va reconnaître son goûter d''école en trois secondes.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #annees2000 #gouter #souvenirsdenfance'
+  medias:
+  - medias/2026-12-28/2026-12-30_1400_carro/01.jpg
+  - medias/2026-12-28/2026-12-30_1400_carro/02.jpg
+  - medias/2026-12-28/2026-12-30_1400_carro/03.jpg
+  - medias/2026-12-28/2026-12-30_1400_carro/04.jpg
+  - medias/2026-12-28/2026-12-30_1400_carro/05.jpg
+  - medias/2026-12-28/2026-12-30_1400_carro/06.jpg
+  - medias/2026-12-28/2026-12-30_1400_carro/07.jpg
+  - medias/2026-12-28/2026-12-30_1400_carro/08.jpg
+  couverture: medias/2026-12-28/2026-12-30_1400_carro/01.jpg
+- id: 2026-12-30_1700_carro
+  jour: mercredi
+  date: '2026-12-30'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Ta salle de bain, ta cuisine, ton bureau… envahis par une seule chose absurde (ballons, sable, gelée,
+    plumes…)
+  contenu:
+    titre_couverture: Et si ta maison était [envahie] par *une seule chose* absurde ?
+    sous_titre: 'Salle de bain, cuisine, bureau : bonne chance pour sortir'
+    slides:
+    - titre: LA [SALLE] DE BAIN
+      texte: Ta baignoire ne contient plus d'eau mais des *milliers de ballons* roses. Pour te doucher, il faut
+        d'abord crever la bulle.
+    - titre: LA *CUISINE* EN SABLE
+      texte: Ton four est plein de sable fin, et ton frigo n'a plus de place. Le petit-déjeuner se mange à la pelle,
+        *sans* sieste possible.
+    - titre: LE [BUREAU] EN PLUMES
+      texte: Ton ordinateur disparaît sous des plumes blanches qui volent au moindre clic. Tu tapes un mail, la
+        souris éternue.
+    - titre: LA *CHAMBRE* EN NUAGES
+      texte: Ton lit est une mousse de nuages qui se dissipe à chaque réveil. Tu te demandes si tu dors vraiment
+        ou si tu flottes.
+    question_fin: Laquelle de ces invasions te *rendrait fou* en premier ?
+  sujet: Ta maison envahie par une seule chose absurde
+  legende: 'Ta maison envahie, ça ressemble à quoi ? 🏠
+
+
+    Ballons dans la salle de bain, sable dans le four, plumes sur le clavier : on a imaginé les pires invasions
+    possibles. Swipe pour voir ce que ça donne vraiment.
+
+
+    La dernière slide change tout, et tu ne vas pas aimer ça 👀
+
+
+    Tu choisirais quelle invasion pour ton appart ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces idées le jour où tu veux surprendre tes potes.
+
+
+    📤 Partage-le à un ami, il va rire en imaginant sa cuisine pleine de gelée.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #absurde #insolite #illustrationIA'
+  medias:
+  - medias/2026-12-28/2026-12-30_1700_carro/01.jpg
+  - medias/2026-12-28/2026-12-30_1700_carro/02.jpg
+  - medias/2026-12-28/2026-12-30_1700_carro/03.jpg
+  - medias/2026-12-28/2026-12-30_1700_carro/04.jpg
+  - medias/2026-12-28/2026-12-30_1700_carro/05.jpg
+  - medias/2026-12-28/2026-12-30_1700_carro/06.jpg
+  couverture: medias/2026-12-28/2026-12-30_1700_carro/01.jpg
+- id: 2026-12-30_2000_carro
+  jour: mercredi
+  date: '2026-12-30'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Phénomènes de la nature qui semblent truqués mais sont réels
+  contenu:
+    titre_couverture: Ça a l'air [truqué] mais c'est *la nature* qui fait tout
+    sous_titre: Swipe, tu vas douter de tes yeux
+    slides:
+    - titre: '[Lumière] en plein désert'
+      texte: Sur le Salar d'Uyuni, en Bolivie, une fine couche d'eau de pluie peut transformer le sol en miroir
+        géant. Le ciel semble alors se trouver *sous tes pieds*.
+    - titre: Des *nuages* qui ondulent
+      texte: Les nuages en forme de vagues, appelés mammatus, se forment sous certains cumulonimbus. Ils ont l'air
+        sortis d'un film de science-fiction, et pourtant ils existent bel et bien.
+    - titre: Un lac qui *change de couleur*
+      texte: Le lac Natron, en Tanzanie, peut virer au rouge vif selon la chimie de son eau. Vu d'en haut, certaines
+        zones semblent presque irréelles.
+    - titre: La mer qui *se fend* en deux
+      texte: À marée basse, certaines régions voient apparaître une route de sable entre deux îles. On peut marcher
+        là où, quelques heures plus tôt, il y avait de l'eau.
+    - titre: Des *arcs-en-ciel* en double
+      texte: 'Le double arc-en-ciel est un phénomène optique : le second arc est plus pâle et inversé. La lumière
+        se réfléchit deux fois à l''intérieur des gouttes de pluie.'
+    question_fin: Lequel te semble le plus [truqué] ?
+  sujet: Phénomènes naturels qui semblent truqués mais sont réels
+  legende: 'Non, ce n''est pas Photoshop 😳
+
+
+    Des paysages qu''on croirait sortis d''un film existent vraiment sur Terre. Certains changent de couleur, d''autres
+    se transforment en miroir géant. Swipe, tu vas douter de tout.
+
+
+    Le dernier est le plus simple à voir chez toi, après un orage 👀
+
+
+    Lequel tu aurais cru truqué avant de lire ? 👇
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que quelqu''un te dit que c''est une photo retouchée.
+
+
+    📤 Partage-le à un ami, à celui qui croit que la nature manque d''imagination.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #nature #phenomenesnaturels #insolite'
+  medias:
+  - medias/2026-12-28/2026-12-30_2000_carro/01.jpg
+  - medias/2026-12-28/2026-12-30_2000_carro/02.jpg
+  - medias/2026-12-28/2026-12-30_2000_carro/03.jpg
+  - medias/2026-12-28/2026-12-30_2000_carro/04.jpg
+  - medias/2026-12-28/2026-12-30_2000_carro/05.jpg
+  - medias/2026-12-28/2026-12-30_2000_carro/06.jpg
+  - medias/2026-12-28/2026-12-30_2000_carro/07.jpg
+  couverture: medias/2026-12-28/2026-12-30_2000_carro/01.jpg
+- id: 2026-12-30_2100_video
+  jour: mercredi
+  date: '2026-12-30'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Animaux exerçant de vrais métiers humains avec sérieux'
+  accroche: Les animaux ont de *vrais* métiers, et [ça] tourne mal
+  legende: 'Quand un chat gère tes impôts, tu ne rigoles plus 🐱
+
+
+    Quel métier animal tu confierais en premier à ta banque, le chat comptable ou le pingouin sommelier ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #animaux #insolite #reelsfrance'
+  medias:
+  - medias/2026-12-28/2026-12-30_2100_video/reel.mp4
+  couverture: medias/2026-12-28/2026-12-30_2100_video/couverture.jpg
+  source: 2026-12-30_1100_carro
