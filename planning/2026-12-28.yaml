@@ -9,7 +9,7 @@
 semaine: '2026-12-28'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-23T07:09
+genere_le: 2026-12-24T07:12
 posts:
 - id: 2026-12-28_0800_carro
   jour: lundi
@@ -1092,3 +1092,371 @@ posts:
   - medias/2026-12-28/2026-12-30_2100_video/reel.mp4
   couverture: medias/2026-12-28/2026-12-30_2100_video/couverture.jpg
   source: 2026-12-30_1100_carro
+- id: 2026-12-31_0800_carro
+  jour: jeudi
+  date: '2026-12-31'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les règles de la cour de récré que tout le monde connaissait
+  contenu:
+    titre_couverture: Les [LOIS] *secrètes* de la cour de récré que tout le monde connaissait
+    sous_titre: Tu les appliquais sans jamais les avoir lues nulle part
+    slides:
+    - titre: Le *poignet* qui vaut treize
+      texte: 'Un bras levé, un doigt tendu : dans beaucoup de cours, « un poignet » voulait dire « je cours plus
+        vite que toi ». Ce n''était écrit nulle part, mais tout le monde semblait le respecter.'
+    - titre: Le *banc* appartient à personne
+      texte: Sauf à celui qui y était assis en premier. Déloger quelqu'un sans dire un mot relevait d'un art diplomatique
+        que les adultes ne maîtrisaient pas.
+    - titre: Le ballon *tombé dans le camp* adverse
+      texte: 'Quand il atterrissait chez les autres, on ne le réclamait pas : on négociait. Un échange de deux billes
+        ou une promesse de ne rien dire au surveillant.'
+    - titre: Le *chouchou* ne se prête pas
+      texte: 'Le dernier bonbon, la dernière gomme parfumée, le dernier feutre : on ne prêtait jamais les trésors.
+        Mais on jurait que c''était pour « juste une seconde ».'
+    - titre: La *gare* du goûter partagé
+      texte: Le goûter se coupait en deux, et la moitié la plus grosse revenait souvent au copain qu'on voulait
+        impressionner. Un calcul mental plus subtil qu'un contrat.
+    - titre: Le *silence* vaut un serment
+      texte: '« Croix de bois, croix de fer » : une promesse jurée les petits doigts croisés pesait lourd. Trahir,
+        c''était risquer sa réputation pour le reste de l''année.'
+    question_fin: Laquelle de ces *lois* tu appliquais encore à 25 ans sans le savoir ?
+  sujet: Règles non écrites de la cour de récré des années 80-90
+  legende: 'Tu respectais ces lois sans jamais les avoir lues nulle part 🏫
+
+
+    Le poignet qui vaut treize, le banc qui appartient à personne, le goûter coupé en deux... La cour de récré avait
+    son propre code pénal. Swipe pour retrouver tes réflexes d''enfant.
+
+
+    La dernière loi est la plus sérieuse de toutes, et elle pesait plus lourd qu''un contrat 👀
+
+
+    Quelle règle de récré tu appliques encore aujourd''hui sans t''en rendre compte ? 😅
+
+
+    💾 Enregistre ce carrousel pour retrouver ces règles quand tu veux replonger dans tes souvenirs d''école.
+
+
+    📤 Partage-le à un ami, il va reconnaître ses propres réflexes de cour de récré.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #recre #souvenirsdenfance #culturegenerale'
+  medias:
+  - medias/2026-12-28/2026-12-31_0800_carro/01.jpg
+  - medias/2026-12-28/2026-12-31_0800_carro/02.jpg
+  - medias/2026-12-28/2026-12-31_0800_carro/03.jpg
+  - medias/2026-12-28/2026-12-31_0800_carro/04.jpg
+  - medias/2026-12-28/2026-12-31_0800_carro/05.jpg
+  - medias/2026-12-28/2026-12-31_0800_carro/06.jpg
+  - medias/2026-12-28/2026-12-31_0800_carro/07.jpg
+  - medias/2026-12-28/2026-12-31_0800_carro/08.jpg
+  couverture: medias/2026-12-28/2026-12-31_0800_carro/01.jpg
+- id: 2026-12-31_1100_carro
+  jour: jeudi
+  date: '2026-12-31'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des objets d'autrefois réinventés en version futuriste absurde
+  contenu:
+    titre_couverture: '[RETRO] DES OBJETS *d''autrefois* QUI REVIENNENT EN VERSION *futuriste* ABSURDE'
+    sous_titre: Et si ta grand-mère avait eu un grille-pain spatial ?
+    slides:
+    - titre: '[CADRAN] *téléphone* volant'
+      texte: 'Et si le téléphone à cadran rêvait de devenir un drone ? Il ne sonnerait plus : il *décollerait* pour
+        venir te chercher dans le salon.'
+    - titre: '[GRILLE-PAIN] *spatial*'
+      texte: Et si le vieux grille-pain devenait une petite capsule qui tartine ta brioche en orbite ? Pratique,
+        à condition d'aimer le pain grillé dans le vide.
+    - titre: '[VINYLE] en *hologramme*'
+      texte: Et si le disque vinyle ne tournait plus, mais projetait la chanson en lumière dans la pièce ? Tu pourrais
+        danser avec des musiciens... en fantômes.
+    - titre: '[CASSETTE] *ultra* lente'
+      texte: Et si la cassette audio se rembobinait à la vitesse de la lumière pour partir voyager dans le temps
+        ? On l'imagine bien ne jamais revenir de son escapade.
+    - titre: '[MINITEL] *version* cosmique'
+      texte: 'Et si le Minitel devenait un écran géant qui affiche la météo de Neptune ? Question au passage : qui
+        a décidé que le réseau devait passer par les planètes ?'
+    - titre: '[PARAPLUIE] *anti-gravité*'
+      texte: Et si le parapluie d'autrefois se déployait en bouclier flottant au-dessus de ta tête ? Il ne protégerait
+        plus de la pluie, mais du *vent* et du *tramway*.
+    question_fin: Lequel de ces objets tu aurais voulu *voir* revenir en version folle ?
+  sujet: Objets d'autrefois réinventés en version futuriste absurde
+  legende: 'Ton grille-pain en fusée, ça te tente ? 🚀
+
+
+    On a remis au goût du jour six objets d''hier, version absurde et futuriste. Le téléphone qui décolle, le vinyle
+    qui projette des hologrammes, la cassette qui voyage dans le temps... Ça part dans tous les sens.
+
+
+    La dernière slide est la plus farfelue, on te laisse la découvrir 👀
+
+
+    Quel objet d''autrefois tu rêverais de voir voler dans ton salon ? 🛸
+
+
+    💾 Enregistre ce carrousel pour retrouver ces idées absurdes quand tu voudras rire un bon coup.
+
+
+    📤 Partage-le à un ami, pour qu''il comprenne enfin pourquoi tu regardes ton vieux téléphone avec un air bizarre.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #retro #absurde #futurisme'
+  medias:
+  - medias/2026-12-28/2026-12-31_1100_carro/01.jpg
+  - medias/2026-12-28/2026-12-31_1100_carro/02.jpg
+  - medias/2026-12-28/2026-12-31_1100_carro/03.jpg
+  - medias/2026-12-28/2026-12-31_1100_carro/04.jpg
+  - medias/2026-12-28/2026-12-31_1100_carro/05.jpg
+  - medias/2026-12-28/2026-12-31_1100_carro/06.jpg
+  - medias/2026-12-28/2026-12-31_1100_carro/07.jpg
+  - medias/2026-12-28/2026-12-31_1100_carro/08.jpg
+  couverture: medias/2026-12-28/2026-12-31_1100_carro/01.jpg
+- id: 2026-12-31_1300_devin
+  jour: jeudi
+  date: '2026-12-31'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 8 + 8 × 8 − 8 = ?'
+  reponse: '64 (piège : 120)'
+  legende: 'La réponse n''est pas 120 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-28/2026-12-31_1300_devin/reel.mp4
+  couverture: medias/2026-12-28/2026-12-31_1300_devin/couverture.jpg
+- id: 2026-12-31_1400_carro
+  jour: jeudi
+  date: '2026-12-31'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Petites habitudes qui changent une journée (avec explication simple)
+  contenu:
+    titre_couverture: Ta journée tient à [dix secondes] de *tes habitudes* minuscules
+    sous_titre: Le cerveau adore les petits rituels
+    slides:
+    - titre: Le verre d'eau du réveil
+      texte: Boire un verre d'eau dès le lever, c'est peut-être le meilleur premier geste de ta journée. Une habitude
+        sans effort qui donne un *premier coup de pouce* à ta matinée.
+    - titre: Le cerveau aime les *rails*
+      texte: 'Un rituel répété toujours au même moment finit souvent par devenir automatique. Selon une idée souvent
+        avancée en psychologie, ton cerveau cherche à économiser de l''énergie : c''est peut-être pour ça que *tes
+        gestes du matin* se font sans réfléchir.'
+    - titre: Ranger ses clés, *un seul geste*
+      texte: Poser ses clés toujours au même endroit évite de les chercher chaque matin. Le cerveau n'a plus à décider,
+        il *suit le chemin* déjà tracé.
+    - titre: La *règle des deux minutes*
+      texte: 'Si une tâche prend moins de deux minutes, fais-la tout de suite. C''est une idée simple : ça évite
+        que *les petites corvées* s''accumulent et pèsent sur toute ta journée.'
+    - titre: Finir par une *petite note*
+      texte: Noter trois petites choses réussies le soir pourrait changer la façon dont tu te souviens de ta journée.
+        C'est une *idée à tester*, pas une promesse magique.
+    question_fin: Quelle petite habitude te *change la journée* sans que tu le remarques ?
+  sujet: Petites habitudes qui changent vraiment une journée
+  legende: 'Ta journée dépend peut-être de dix secondes de geste inconscient 🧠
+
+
+    On passe en revue cinq petites habitudes simples, expliquées avec le fonctionnement du cerveau. Chacune se teste
+    dès demain matin, sans effort.
+
+
+    La dernière habitude est celle que la plupart des gens ne font jamais le soir 👀
+
+
+    Laquelle tu vas tester demain, et laquelle tu fais déjà sans le savoir ? 💬
+
+
+    💾 Enregistre ce carrousel pour les tester une par une quand tu manques d''énergie.
+
+
+    📤 Partage-le à un ami, à celui qui dit toujours que sa journée est foutue dès le réveil.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #psychologie #cerveau #habitudes'
+  medias:
+  - medias/2026-12-28/2026-12-31_1400_carro/01.jpg
+  - medias/2026-12-28/2026-12-31_1400_carro/02.jpg
+  - medias/2026-12-28/2026-12-31_1400_carro/03.jpg
+  - medias/2026-12-28/2026-12-31_1400_carro/04.jpg
+  - medias/2026-12-28/2026-12-31_1400_carro/05.jpg
+  - medias/2026-12-28/2026-12-31_1400_carro/06.jpg
+  - medias/2026-12-28/2026-12-31_1400_carro/07.jpg
+  couverture: medias/2026-12-28/2026-12-31_1400_carro/01.jpg
+- id: 2026-12-31_1700_carro
+  jour: jeudi
+  date: '2026-12-31'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des métiers qui n'existent pas mais qu'on aimerait voir
+  contenu:
+    titre_couverture: Des [MÉTIERS] qui n'existent pas, mais qu'on aimerait *voir* en vrai
+    sous_titre: Swipe si tu postules déjà 👀
+    slides:
+    - titre: Le [GARDIEN] des nuages
+      texte: 'Son job : rattraper les nuages qui s''échappent du ciel et les ranger *proprement* dans une boîte
+        à chaussures. Honnêtement, il y a du boulot.'
+    - titre: Le *dégustateur* de silence
+      texte: Il goûte les silences de la ville et note s'ils sont *croquants*, *fades* ou un peu *amers*. Tu veux
+        une note sur ton silence du dimanche ?
+    - titre: Le [RÉVEILLEUR] de chaussettes
+      texte: Chaque matin, il va réveiller les chaussettes perdues sous le lit pour qu'elles retrouvent *leur* paire.
+        Ça marche mieux que l'alarme.
+    - titre: Le *chef* des marées douces
+      texte: Il décide quelle vague mérite de caresser la plage aujourd'hui. Les mauvaises restent au large, boudeuses,
+        pendant que les bonnes arrivent *en musique*.
+    - titre: Le [PARRAIN] des pigeons
+      texte: Il organise les pigeons de la ville en *équipes* pour qu'aucune miette de baguette ne reste sans surveillance.
+        Très sérieux, très *bureaucratique*.
+    - titre: L'*arpenteur* de l'ennui
+      texte: 'Il mesure chaque minute d''attente dans une salle d''attente et te dit exactement combien il t''en
+        reste. Spoiler : *toujours* trop.'
+    question_fin: Lequel de ces métiers tu veux *vraiment* voir en vrai ?
+  sujet: Métiers imaginaires absurdes qu'on aimerait voir exister
+  legende: 'Et si ces métiers existaient vraiment ? 🧐
+
+
+    Un gardien de nuages, un dégustateur de silence, un réveilleur de chaussettes… Ces jobs n''existent pas, mais
+    on les imagine très bien. Swipe pour découvrir les six plus absurdes.
+
+
+    La dernière slide est la plus embêtante de toutes 👀
+
+
+    Lequel tu embaucherais en premier ? 😄
+
+
+    💾 Enregistre ce carrousel pour t''en resservir quand quelqu''un te demande ton métier de rêve.
+
+
+    📤 Partage-le à un ami, il rêve sûrement de devenir réveilleur de chaussettes 🧦.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #absurde #insolite #metiersimaginaires'
+  medias:
+  - medias/2026-12-28/2026-12-31_1700_carro/01.jpg
+  - medias/2026-12-28/2026-12-31_1700_carro/02.jpg
+  - medias/2026-12-28/2026-12-31_1700_carro/03.jpg
+  - medias/2026-12-28/2026-12-31_1700_carro/04.jpg
+  - medias/2026-12-28/2026-12-31_1700_carro/05.jpg
+  - medias/2026-12-28/2026-12-31_1700_carro/06.jpg
+  - medias/2026-12-28/2026-12-31_1700_carro/07.jpg
+  - medias/2026-12-28/2026-12-31_1700_carro/08.jpg
+  couverture: medias/2026-12-28/2026-12-31_1700_carro/01.jpg
+- id: 2026-12-31_2000_carro
+  jour: jeudi
+  date: '2026-12-31'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les métiers et commerces qui ont disparu de nos rues
+  contenu:
+    titre_couverture: Ces [métiers] qui ont *disparu* de nos rues
+    sous_titre: Tu les as peut-être croisés sans savoir qu'ils allaient disparaître
+    slides:
+    - titre: Le [rémouleur] ambulant
+      texte: Il passait dans la rue avec sa meule sur un vélo et aiguisait couteaux et ciseaux devant ta porte.
+        Aujourd'hui, on a souvent tendance à jeter puis racheter, plutôt que faire réparer.
+    - titre: Le *marchand* de cassettes louées
+      texte: Le vidéoclub, c'était souvent le samedi soir en famille. Choisir un film en rayon, c'était presque
+        un événement *collectif*.
+    - titre: Le [cordonnier] de quartier
+      texte: 'Talon usé, semelle décollée : il réparait beaucoup de choses en quelques minutes. Ce geste s''est
+        largement *raréfié*, et on préfère souvent racheter une paire.'
+    - titre: La *cabine* téléphonique
+      texte: Pièces dans la fente, numéro composé, et tu attendais ton tour devant la porte vitrée. Un vrai rituel
+        de rue, *oublié* en quelques années.
+    question_fin: Lequel de ces métiers tu regrettes le *plus* ?
+  sujet: Métiers et commerces disparus de nos rues, années 85-05
+  legende: 'Tu as peut-être croisé ces métiers sans savoir qu''ils disparaîtraient 🛠️
+
+
+    Un rémouleur qui passait dans ta rue, un vidéoclub le samedi soir, une cabine téléphonique au coin de la place.
+    Quatre souvenirs qui ont fondu sans bruit.
+
+
+    La dernière slide est celle qui fait le plus mal au cœur 👀
+
+
+    Tu as connu lequel de ces lieux ? Raconte-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces métiers la prochaine fois que tu jettes un objet qui se répare.
+
+
+    📤 Partage-le à un ami, il y a de fortes chances qu''il ait connu au moins un de ces endroits avec toi.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #souvenirs #culturegenerale #annees2000'
+  medias:
+  - medias/2026-12-28/2026-12-31_2000_carro/01.jpg
+  - medias/2026-12-28/2026-12-31_2000_carro/02.jpg
+  - medias/2026-12-28/2026-12-31_2000_carro/03.jpg
+  - medias/2026-12-28/2026-12-31_2000_carro/04.jpg
+  - medias/2026-12-28/2026-12-31_2000_carro/05.jpg
+  - medias/2026-12-28/2026-12-31_2000_carro/06.jpg
+  couverture: medias/2026-12-28/2026-12-31_2000_carro/01.jpg
+- id: 2026-12-31_2100_video
+  jour: jeudi
+  date: '2026-12-31'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Objets d''autrefois réinventés en version futuriste absurde'
+  accroche: '[MINITEL] version *cosmique* : tu vas pas y croire'
+  legende: 'Le Minitel n''a pas dit son dernier mot, il vient de décoller 🚀🌌
+
+
+    Si ton Minitel flottait dans l''espace, tu lui demanderais quoi en premier ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #CultureG #Curiosites #Minitel #Futur #Espace'
+  medias:
+  - medias/2026-12-28/2026-12-31_2100_video/reel.mp4
+  couverture: medias/2026-12-28/2026-12-31_2100_video/couverture.jpg
+  source: 2026-12-31_1100_carro
