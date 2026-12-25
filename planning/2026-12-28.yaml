@@ -9,7 +9,7 @@
 semaine: '2026-12-28'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-24T07:12
+genere_le: 2026-12-25T07:37
 posts:
 - id: 2026-12-28_0800_carro
   jour: lundi
@@ -1460,3 +1460,350 @@ posts:
   - medias/2026-12-28/2026-12-31_2100_video/reel.mp4
   couverture: medias/2026-12-28/2026-12-31_2100_video/couverture.jpg
   source: 2026-12-31_1100_carro
+- id: 2027-01-01_0800_carro
+  jour: vendredi
+  date: '2027-01-01'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : le supermarché'
+  contenu:
+    titre_couverture: 'LE DUEL : [SUPERMARCHÉ] France vs Mexique, qui *remplit* vraiment son caddie ?'
+    sous_titre: Épisode CURIOZA, une habitude du quotidien comparée
+    slides:
+    - titre: LE *CADDIE* FRANÇAIS
+      texte: En France, on fait souvent ses courses à pied, panier en main, avec un passage par le rayon fromage.
+        Un petit détour qui *ralentit* tout le monde, à notre avis.
+    - titre: LE *MARCHÉ* MEXICAIN
+      texte: Au Mexique, le supermarché côtoie souvent le marché de quartier, où l'on peut trouver des *fruits*
+        tropicaux, des épices et des tortillas fraîches.
+    - titre: LE *SAC* RÉUTILISABLE
+      texte: Dans beaucoup de pays, emporter son propre sac devient une *habitude* courante. Une idée simple qui
+        peut faire sourire la caissière et la planète.
+    - titre: LA *FILE* D'ATTENTE
+      texte: Au passage en caisse, certains se murent dans le silence, d'autres lancent la conversation avec la
+        personne devant eux. Qui est le plus *bavard* ?
+    - titre: LE *GAGNANT* DU CADDIE
+      texte: Et si le vrai champion était celui qui sait *transformer* une course banale en moment de plaisir ?
+        Le match reste ouvert, et ça, c'est le plus beau.
+    question_fin: Lequel de ces duels t'a le plus *surpris* ?
+  sujet: 'Le duel France vs Mexique : le supermarché'
+  legende: 'Le supermarché, c''est le vrai ring du quotidien 🛒
+
+
+    Entre le détour par le rayon fromage et les discussions à la caisse, le duel France vs Mexique révèle des façons
+    très différentes de faire ses courses. Swipe pour voir qui marque les points.
+
+
+    La dernière slide change complètement la donne 👀
+
+
+    Tu fais tes courses comme qui, toi, le Français pressé ou le Mexicain bavard ? 😄
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu passes en caisse et que tu hésites à discuter 🛒.
+
+
+    📤 Partage-le à un ami, pour savoir qui a le caddie le plus *plein* 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #mexique #supermarche'
+  medias:
+  - medias/2026-12-28/2027-01-01_0800_carro/01.jpg
+  - medias/2026-12-28/2027-01-01_0800_carro/02.jpg
+  - medias/2026-12-28/2027-01-01_0800_carro/03.jpg
+  - medias/2026-12-28/2027-01-01_0800_carro/04.jpg
+  - medias/2026-12-28/2027-01-01_0800_carro/05.jpg
+  - medias/2026-12-28/2027-01-01_0800_carro/06.jpg
+  - medias/2026-12-28/2027-01-01_0800_carro/07.jpg
+  couverture: medias/2026-12-28/2027-01-01_0800_carro/01.jpg
+- id: 2027-01-01_1100_carro
+  jour: vendredi
+  date: '2027-01-01'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des animaux qui ont adopté nos pires habitudes humaines (scroller, faire la queue, râler au volant)
+  contenu:
+    titre_couverture: Quand les [animaux] deviennent aussi *insupportables* que nous
+    sous_titre: 'Scroller, faire la queue, râler au volant : ils ont tout copié'
+    slides:
+    - titre: Le [pigeon] qui scrolle
+      texte: Un pigeon penché sur un *petit écran* lumineux, qui ignore complètement le pain qu'on lui tend. Selon
+        nous, il a juste oublié de lever la tête depuis un bon moment.
+    - titre: La *queue* à la caisse
+      texte: Une tortue qui soupire devant le comptoir, trois articles dans son panier, et qui regarde l'horloge
+        comme si elle allait changer de vitesse. Elle a l'air *déjà* résignée.
+    - titre: Le [klaxon] de la savane
+      texte: Un éléphant bloqué dans un embouteillage de savane, trompe dressée hors de la fenêtre, qui klaxonne
+        une girafe dans le rétroviseur. Personne ne bouge, *évidemment*.
+    - titre: Le *râleur* du lac
+      texte: Un castor qui tape du poing sur le volant de son petit bateau, persuadé que le lac lui appartient.
+        Le problème ? Il a clairement pris le *mauvais* sens.
+    question_fin: Lequel t'a mis le plus *mal à l'aise* ?
+  sujet: Animaux qui adoptent nos pires habitudes humaines
+  legende: 'Les animaux ont copié nos pires habitudes 🐾
+
+
+    Pigeon accro au scroll, tortue résignée à la caisse, éléphant qui klaxonne en savane : ils ont tout appris de
+    nous. Swipe pour voir le pire du lot.
+
+
+    La dernière slide est celle où le râleur se trompe de sens, et ça ne rate jamais 👀
+
+
+    Quel animal te ressemble le plus au volant ou à la caisse ? 😅
+
+
+    💾 Enregistre ce carrousel pour te moquer de tes propres habitudes la prochaine fois que tu fais la queue.
+
+
+    📤 Partage-le à un ami, il va reconnaître quelqu''un de sa famille dans la savane 🦒.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #absurde #humour #insolite'
+  medias:
+  - medias/2026-12-28/2027-01-01_1100_carro/01.jpg
+  - medias/2026-12-28/2027-01-01_1100_carro/02.jpg
+  - medias/2026-12-28/2027-01-01_1100_carro/03.jpg
+  - medias/2026-12-28/2027-01-01_1100_carro/04.jpg
+  - medias/2026-12-28/2027-01-01_1100_carro/05.jpg
+  - medias/2026-12-28/2027-01-01_1100_carro/06.jpg
+  couverture: medias/2026-12-28/2027-01-01_1100_carro/01.jpg
+- id: 2027-01-01_1300_devin
+  jour: vendredi
+  date: '2027-01-01'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 4 + 8 × 5 − 5 = ?'
+  reponse: '39 (piège : 55)'
+  legende: 'La réponse n''est pas 55 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-28/2027-01-01_1300_devin/reel.mp4
+  couverture: medias/2026-12-28/2027-01-01_1300_devin/couverture.jpg
+- id: 2027-01-01_1400_carro
+  jour: vendredi
+  date: '2027-01-01'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: 'Records naturels fous : animaux, plantes, phénomènes'
+  contenu:
+    titre_couverture: Des [RECORDS] à *couper le souffle* de la nature
+    sous_titre: Tu vas vouloir vérifier, et c'est tant mieux 🌿
+    slides:
+    - titre: Le [ROI] des sauts
+      texte: 'La grenouille *écume* est, selon nous, l''athlète le plus impressionnant du règne animal : elle saute
+        des dizaines de fois sa propre taille. Un exploit qui ferait rêver plus d''un sportif.'
+    - titre: Une forêt *qui ne fait qu'un*
+      texte: 'Le peuplier faux-tremble Pando, en Amérique du Nord, forme un seul organisme clonal : des milliers
+        de troncs reliés par les mêmes racines. Son âge exact reste une question ouverte, mais on parle de dizaines
+        de milliers d''années.'
+    - titre: Le [CHAMPION] du silence
+      texte: Certaines baleines à bosse entonnent des chants qui changent au fil des saisons, et tout un groupe
+        semble *reprendre le même air*. Une manière de communiquer qui fascine encore les scientifiques.
+    - titre: Le feu qui *ne s'éteint jamais*
+      texte: Dans certaines régions, des gaz qui sortent du sol brûlent depuis très longtemps, sans intervention
+        humaine. Des flammes naturelles qu'on a du mal à croire, *à voir pour le croire*.
+    question_fin: Lequel t'a le plus *bluffé* ?
+  sujet: 'Records naturels fous : animaux, plantes et phénomènes'
+  legende: 'La nature a des records qui donnent le vertige 🌍
+
+
+    Un saut de grenouille démesuré, une forêt qui n''est qu''un seul être vivant, des baleines qui chantent en groupe,
+    des flammes qui brûlent sans que personne ne les allume. Swipe, tu vas vouloir en parler !
+
+
+    Le dernier record est tellement bizarre qu''on te conseille de le vérifier toi-même 👀
+
+
+    Tu connaissais lequel de ces records ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces faits étonnants quand tu en auras besoin.
+
+
+    📤 Partage-le à un ami, il va sûrement adorer ces records fous 🌿.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #nature #anecdotes #saviezvous'
+  medias:
+  - medias/2026-12-28/2027-01-01_1400_carro/01.jpg
+  - medias/2026-12-28/2027-01-01_1400_carro/02.jpg
+  - medias/2026-12-28/2027-01-01_1400_carro/03.jpg
+  - medias/2026-12-28/2027-01-01_1400_carro/04.jpg
+  - medias/2026-12-28/2027-01-01_1400_carro/05.jpg
+  - medias/2026-12-28/2027-01-01_1400_carro/06.jpg
+  couverture: medias/2026-12-28/2027-01-01_1400_carro/01.jpg
+- id: 2027-01-01_1700_carro
+  jour: vendredi
+  date: '2027-01-01'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Ces choses qu'on trouvait normales il y a 20-30 ans (format qui marche chez Opulancia, exemples neufs)
+  contenu:
+    titre_couverture: Ces choses qu'on trouvait [normal] il y a *20-30 ans*
+    sous_titre: Tu vas te dire "ah oui, ça" au moins trois fois
+    slides:
+    - titre: Le [répondeur] à *cassette*
+      texte: Tu rembobinais la bande avec un crayon pour écouter les messages. Sans lui, impossible de savoir qui
+        avait appelé pendant ton absence.
+    - titre: Le *ticket* de cinéma
+      texte: 'Un bout de carton imprimé, glissé dans la poche. Pas de QR code, pas d''appli : juste un ticket qu''on
+        gardait parfois en souvenir.'
+    - titre: L'*appareil photo* jetable
+      texte: Trente-six poses, zéro retour en arrière. Tu attendais de passer chez le photographe pour savoir si
+        tes photos étaient floues ou réussies.
+    - titre: Le *Minitel* au bruit strident
+      texte: Ce grésillement pendant la connexion, c'était la bande-son de la maison. Et on payait à la minute,
+        parfois sans trop savoir combien.
+    - titre: Le *baladeur* qui sautait
+      texte: Un CD qui sautait à chaque coup de talon, et tu appuyais sur pause pour éviter le silence. Le saut,
+        c'était le pire ennemi de ton trajet.
+    question_fin: Lequel t'a le plus [manqué] ?
+  sujet: Choses normales il y a 20-30 ans, aujourd'hui disparues
+  legende: 'Tu te souviens de ça, toi ? 📼
+
+
+    Répondeur, ticket de cinéma, appareil jetable, Minitel, baladeur : des objets banals hier, presque des fossiles
+    aujourd''hui. Swipe pour replonger dans ta chambre d''enfance.
+
+
+    La dernière slide est celle qui fait le plus soupirer les 90s 👀
+
+
+    Lequel te manque le plus ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour te rappeler tes souvenirs quand tu veux replonger dans les années 85-05.
+
+
+    📤 Partage-le à un ami, lui envoyer en vocal avec un "tu te rappelles ça ?".
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #anneesd80 #souvenirsdenfance #culturegenerale'
+  medias:
+  - medias/2026-12-28/2027-01-01_1700_carro/01.jpg
+  - medias/2026-12-28/2027-01-01_1700_carro/02.jpg
+  - medias/2026-12-28/2027-01-01_1700_carro/03.jpg
+  - medias/2026-12-28/2027-01-01_1700_carro/04.jpg
+  - medias/2026-12-28/2027-01-01_1700_carro/05.jpg
+  - medias/2026-12-28/2027-01-01_1700_carro/06.jpg
+  - medias/2026-12-28/2027-01-01_1700_carro/07.jpg
+  couverture: medias/2026-12-28/2027-01-01_1700_carro/01.jpg
+- id: 2027-01-01_2000_carro
+  jour: vendredi
+  date: '2027-01-01'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des objets du quotidien vivants avec des émotions humaines (expressions de visage seulement)
+  contenu:
+    titre_couverture: Et si tes *objets* avaient une [vraie] tête ?
+    sous_titre: Ils ont des états d'âme, et ils te jugent
+    slides:
+    - titre: Le grille-pain [boudeur]
+      texte: Il fait griller ton pain à la perfection, puis il te *boude* si tu as oublié de vider les miettes.
+        On peut le trouver un peu rancunier, non ?
+    - titre: La chaise [épuisée]
+      texte: Elle porte tout le monde sans un mot de plainte. Mais ses pieds grincent, et on sent qu'elle en a *marre*.
+    - titre: La clé [paniquée]
+      texte: Elle est encore au fond du sac, et elle semble *paniquer* dès que tu fouilles. Peut-être qu'elle sait
+        très bien qu'elle va se perdre.
+    - titre: La brosse à dents [fière]
+      texte: Elle tient ses poils bien droits, comme un sourire en silence, et elle attend que tu la regardes. Difficile
+        de lui en vouloir pour son *sourire* de la semaine.
+    question_fin: Lequel t'a mis le plus *mal à l'aise* ?
+  sujet: Objets du quotidien avec émotions humaines
+  legende: 'Ton grille-pain te juge depuis des mois 🍞
+
+
+    On a imaginé une tête, des sourcils et des états d''âme pour quatre objets que tu touches tous les jours. Tu
+    vas les regarder autrement, promis.
+
+
+    La dernière slide te fera sourire, mais elle a un petit côté flippant 👀
+
+
+    Quel objet de ta maison a le plus une tête de boudeur ? 😏
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que ta clé disparaît 🔑.
+
+
+    📤 Partage-le à un ami, il regardera ses objets avec un peu plus de méfiance 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #insolite #absurde #saviezvous'
+  medias:
+  - medias/2026-12-28/2027-01-01_2000_carro/01.jpg
+  - medias/2026-12-28/2027-01-01_2000_carro/02.jpg
+  - medias/2026-12-28/2027-01-01_2000_carro/03.jpg
+  - medias/2026-12-28/2027-01-01_2000_carro/04.jpg
+  - medias/2026-12-28/2027-01-01_2000_carro/05.jpg
+  - medias/2026-12-28/2027-01-01_2000_carro/06.jpg
+  couverture: medias/2026-12-28/2027-01-01_2000_carro/01.jpg
+- id: 2027-01-01_2100_video
+  jour: vendredi
+  date: '2027-01-01'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Animaux qui adoptent nos pires habitudes humaines'
+  accroche: Ces animaux ont adopté [nos] *pires habitudes* 😂
+  legende: 'Le pigeon scrolle, la savane klaxonne, le lac râle : la nature a tout copié 🦆
+
+
+    Quel animal a le pire comportement humain selon toi : le pigeon, la queue, le klaxon ou le râleur ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #culturegenerale #curiosites #animaux #humour #savoirinutile'
+  medias:
+  - medias/2026-12-28/2027-01-01_2100_video/reel.mp4
+  couverture: medias/2026-12-28/2027-01-01_2100_video/couverture.jpg
+  source: 2027-01-01_1100_carro
