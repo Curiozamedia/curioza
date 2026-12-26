@@ -9,7 +9,7 @@
 semaine: '2026-12-28'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-25T07:37
+genere_le: 2026-12-26T07:18
 posts:
 - id: 2026-12-28_0800_carro
   jour: lundi
@@ -1807,3 +1807,370 @@ posts:
   - medias/2026-12-28/2027-01-01_2100_video/reel.mp4
   couverture: medias/2026-12-28/2027-01-01_2100_video/couverture.jpg
   source: 2027-01-01_1100_carro
+- id: 2027-01-02_0800_carro
+  jour: samedi
+  date: '2027-01-02'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Mots français qui viennent d'une autre langue (et pourquoi)
+  contenu:
+    titre_couverture: Ces mots *français* qui sont en fait [étrangers] !
+    sous_titre: Swipe, tu vas être surpris(e) 👀
+    slides:
+    - titre: Le *blouson* vient d'Orient
+      texte: 'Le mot pourrait venir de l''arabe *bousa*, qui renvoie à l''idée de « peau » ou de « fourrure ». L''étymologie
+        exacte reste débattue : c''est une piste, pas une certitude.'
+    - titre: Le *bistrot* et les Russes
+      texte: 'Une légende très répandue attribue le mot aux soldats russes de 1814 qui criaient « bystro ! » (vite
+        !). L''origine exacte reste discutée : c''est une hypothèse, pas une certitude.'
+    - titre: Le *yaourt* venu des Balkans
+      texte: Le mot vient du turc *yoğurt*, lui-même issu d'un verbe qui évoque l'idée d'« épaissir ». Le produit
+        était consommé dans une grande partie des Balkans et du Moyen-Orient bien avant de traverser l'Europe.
+    - titre: Le *bungalow* du Bengale
+      texte: Le mot vient probablement du hindi *bangla*, qui renvoie au Bengale et à un type de maison à toit de
+        chaume. Les Britanniques l'ont adopté, puis il a rejoint le français.
+    - titre: Le *toboggan* des Amérindiens
+      texte: Le mot viendrait du mi'kmaq *tobaakanaan*, désignant une luge traditionnelle. Passé par l'anglais puis
+        le français, il désigne aujourd'hui une glissade.
+    - titre: Le *bazar* venu de Perse
+      texte: Le mot vient du persan *bāzār*, le marché. En français, il a pris le sens de désordre, comme si tous
+        les étals se mélangeaient. Un marché qui finit par ressembler à ta chambre.
+    question_fin: Lequel de ces mots tu utilisais sans savoir d'où il venait ?
+  sujet: Mots français venus d'autres langues et leur histoire
+  legende: 'Tu parles une langue pleine d''étrangers 😳
+
+
+    Blouson, yaourt, bazar : ces mots français ont voyagé avant de s''installer chez nous. Certains ont une histoire
+    surprenante, d''autres une origine encore débattue.
+
+
+    La dernière slide change le sens d''un mot que tu dis tous les jours 👀
+
+
+    Tu en connaissais combien avant de swiper ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver l''origine de ces mots la prochaine fois qu''ils sortiront à table.
+
+
+    📤 Partage-le à un ami, qui parle français sans savoir qu''il parle un peu turc, persan et hindi.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #etymologie #francais #curiosites #motsfrancais'
+  medias:
+  - medias/2026-12-28/2027-01-02_0800_carro/01.jpg
+  - medias/2026-12-28/2027-01-02_0800_carro/02.jpg
+  - medias/2026-12-28/2027-01-02_0800_carro/03.jpg
+  - medias/2026-12-28/2027-01-02_0800_carro/04.jpg
+  - medias/2026-12-28/2027-01-02_0800_carro/05.jpg
+  - medias/2026-12-28/2027-01-02_0800_carro/06.jpg
+  - medias/2026-12-28/2027-01-02_0800_carro/07.jpg
+  - medias/2026-12-28/2027-01-02_0800_carro/08.jpg
+  couverture: medias/2026-12-28/2027-01-02_0800_carro/01.jpg
+- id: 2027-01-02_1100_carro
+  jour: samedi
+  date: '2027-01-02'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les galères technologiques d'avant (attendre, rembobiner, charger…)
+  contenu:
+    titre_couverture: '[GALÈRES] d''avant : *tu t''en souviens* encore ?'
+    sous_titre: Ce qu'on endurait sans broncher entre 1985 et 2005
+    slides:
+    - titre: '[ATTENDRE] en silence'
+      texte: Avant le streaming, il fallait *attendre* l'émission préférée, le doigt posé sur le bouton d'enregistrement,
+        en croisant les doigts pour que personne ne tousse pendant le générique.
+    - titre: Le *rembobinage* obligatoire
+      texte: Rendre une cassette sans la rembobiner, c'était un petit manque de respect envers le suivant. Et si
+        la bande se coinçait dans le magnétoscope, il fallait parfois un crayon pour la sauver.
+    - titre: Charger la *batterie* à l'ancienne
+      texte: 'Walkman, Game Boy, téléphone à clapet : la batterie lâchait en pleine partie, et on cherchait désespérément
+        une prise, un pack de piles ou un copain qui avait le bon chargeur.'
+    - titre: Le *Minitel* qui grésillait
+      texte: Pour se connecter, il fallait écouter les grésillements du modem, et payer à la durée. Une simple recherche
+        pouvait prendre un temps fou, et beaucoup trouvaient ça normal.
+    - titre: Photos *développées* un mois plus tard
+      texte: Une pellicule de 24 poses, pas de deuxième chance. On attendait le retour du labo pendant des jours,
+        et la surprise était moitié bonheur, moitié flou total.
+    - titre: Le *répondeur* et ses messages
+      texte: 'Pas de SMS : il fallait rappeler plus tard, ou laisser un message sur le répondeur. Le petit voyant
+        rouge clignotant, c''était le plus beau cadeau au retour d''une journée de cours.'
+    question_fin: Laquelle de ces galères t'a le plus *fait enrager* quand tu étais gamin ?
+  sujet: 'Galères technologiques d''avant : attendre, rembobiner, charger'
+  legende: 'Tu te souviens de la cassette qui se coinçait ? 📼
+
+
+    Attendre une émission, rembobiner, chercher une prise... On faisait tout ça sans vraiment se plaindre. Swipe
+    pour replonger dans ces galères d''avant.
+
+
+    La dernière slide est celle qui fait le plus mal au cœur de ceux qui ont grandi avec un répondeur 👀
+
+
+    Laquelle t''a le plus marqué, toi ? 💬
+
+
+    💾 Enregistre ce carrousel pour te rappeler les galères de tes parents et les tiennes.
+
+
+    📤 Partage-le à un ami, à quelqu''un qui a grandi avec un magnétoscope et qui va se reconnaître.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #culturegenerale #souvenirs #curiosites'
+  medias:
+  - medias/2026-12-28/2027-01-02_1100_carro/01.jpg
+  - medias/2026-12-28/2027-01-02_1100_carro/02.jpg
+  - medias/2026-12-28/2027-01-02_1100_carro/03.jpg
+  - medias/2026-12-28/2027-01-02_1100_carro/04.jpg
+  - medias/2026-12-28/2027-01-02_1100_carro/05.jpg
+  - medias/2026-12-28/2027-01-02_1100_carro/06.jpg
+  - medias/2026-12-28/2027-01-02_1100_carro/07.jpg
+  - medias/2026-12-28/2027-01-02_1100_carro/08.jpg
+  couverture: medias/2026-12-28/2027-01-02_1100_carro/01.jpg
+- id: 2027-01-02_1300_devin
+  jour: samedi
+  date: '2027-01-02'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 6 + 6 × 6 − 6 = ?'
+  reponse: '36 (piège : 66)'
+  legende: 'La réponse n''est pas 66 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-28/2027-01-02_1300_devin/reel.mp4
+  couverture: medias/2026-12-28/2027-01-02_1300_devin/couverture.jpg
+- id: 2027-01-02_1400_carro
+  jour: samedi
+  date: '2027-01-02'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Et si les animaux de compagnie avaient la taille d'un immeuble en pleine ville (malaise drôle garanti)
+  contenu:
+    titre_couverture: Et si ton [chat] faisait la taille d'un *immeuble* ?
+    sous_titre: Le guide du malaise drôle, version béton
+    slides:
+    - titre: Le [chien] du quartier
+      texte: Il promène ses *maîtres* en laisse depuis le toit. Les passants lèvent les yeux, la laisse tendue entre
+        deux tours.
+    - titre: Le [hamster] au parc
+      texte: Il cache des *noisettes* dans les pelouses. Les enfants ramassent des graines grosses comme des ballons
+        de rugby.
+    - titre: Le [poisson rouge] du centre
+      texte: Il nage dans une fontaine géante. Le *bocal* ressemble à un bassin municipal, et les mouettes ont droit
+        à des bouées.
+    - titre: Le [perroquet] au balcon
+      texte: Il imite les *sirènes* des pompiers à 6 h du matin. Tout l'immeuble est réveillé, et personne n'ose
+        le faire taire.
+    - titre: Le [lapin] du marché
+      texte: Il grignote les *légumes* des étals sans payer. Le marchand monte sur une échelle pour négocier, sans
+        succès.
+    question_fin: Lequel t'a mis le plus *mal à l'aise* ?
+  sujet: Animaux de compagnie géants de la taille d'un immeuble en ville
+  legende: 'Imagine ton animal de compagnie à la taille d''un immeuble 🐾
+
+
+    Ton chien promène son maître depuis le toit, ton hamster cache des noisettes grosses comme des rochers, et ton
+    lapin pille le marché. Swipe pour voir le chaos complet.
+
+
+    La dernière slide change tout, et tu ne vas pas aimer le trajet du matin 👀
+
+
+    Quel animal te ferait le plus peur à cette échelle ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces scènes absurdes quand tu veux rire un coup 📌.
+
+
+    📤 Partage-le à un ami, pour qu''il comprenne pourquoi tu ne veux plus de hamster 🐹.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #absurde #animaux #insolite'
+  medias:
+  - medias/2026-12-28/2027-01-02_1400_carro/01.jpg
+  - medias/2026-12-28/2027-01-02_1400_carro/02.jpg
+  - medias/2026-12-28/2027-01-02_1400_carro/03.jpg
+  - medias/2026-12-28/2027-01-02_1400_carro/04.jpg
+  - medias/2026-12-28/2027-01-02_1400_carro/05.jpg
+  - medias/2026-12-28/2027-01-02_1400_carro/06.jpg
+  - medias/2026-12-28/2027-01-02_1400_carro/07.jpg
+  couverture: medias/2026-12-28/2027-01-02_1400_carro/01.jpg
+- id: 2027-01-02_1700_carro
+  jour: samedi
+  date: '2027-01-02'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : le travail et les pauses'
+  contenu:
+    titre_couverture: 'LE DUEL [FRANCE] VS *IRLANDE* : QUI SOUFFLE LE MIEUX ?'
+    sous_titre: 'Pause café, thé, sieste : qui tient le plus longtemps ?'
+    slides:
+    - titre: '[PAUSE] *Café* ou thé ?'
+      texte: En France, la pause se prend souvent *debout* au comptoir. En Irlande, la pause *thé* a l'air d'être
+        un rituel sérieux, presque une pause à part entière. Une impression, à vérifier autour de toi.
+    - titre: 'Pause *déjeuner* : [dehors] ou écran ?'
+      texte: Certains aiment sortir marcher pendant la pause. D'autres ont leur sandwich posé à côté du clavier.
+        Chacun son style, non ?
+    - titre: 'Pause *cigarette* : tu la bâtis où ?'
+      texte: 'Le débat entre pause clope et pause marche fait partie des conversations de bureau. Ce qui est sûr
+        : la pause, sous toutes ses formes, sert à souffler.'
+    - titre: Le *thé* de 11 heures, ça existe ?
+      texte: 'Dans certains bureaux, s''arrêter pour une tasse de thé fait partie du quotidien. Une idée à garder
+        : une minute de pause bien placée peut changer le reste de la journée.'
+    - titre: Les *siestes* au bureau, [tabou] ?
+      texte: 'Certains pays tolèrent la sieste en entreprise, d''autres la regardent de travers. La question reste
+        ouverte : un petit repos rend-il vraiment plus productif ?'
+    - titre: La *règle* du départ à l'heure
+      texte: En France, on parle volontiers de la pause déjeuner sacrée. Ailleurs, on sort parfois plus tôt pour
+        profiter de la lumière. Et toi, tu pars à l'heure pile ?
+    question_fin: Quelle pause tu ne pourrais *jamais* lâcher ?
+  sujet: 'Le duel France vs Irlande : le travail et les pauses'
+  legende: 'Pause café, pause clope, pause sieste : qui gagne le duel ? ☕
+
+
+    France contre Irlande, deux façons de souffler au travail. Entre le comptoir parisien et la tasse de thé qui
+    n''attend pas, il y a de quoi se chamailler. Swipe pour voir nos exemples décalés.
+
+
+    Les dernières slides vont plus loin sur la sieste et le départ à l''heure 👀
+
+
+    Tu fais ta pause comment au boulot : café, marche ou écran ? 👇
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que ton chef te demande pourquoi tu t''arrêtes 😄.
+
+
+    📤 Partage-le à un ami, celui qui ne sait jamais quand souffler au bureau ☕.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #France #Irlande #pausecafe'
+  medias:
+  - medias/2026-12-28/2027-01-02_1700_carro/01.jpg
+  - medias/2026-12-28/2027-01-02_1700_carro/02.jpg
+  - medias/2026-12-28/2027-01-02_1700_carro/03.jpg
+  - medias/2026-12-28/2027-01-02_1700_carro/04.jpg
+  - medias/2026-12-28/2027-01-02_1700_carro/05.jpg
+  - medias/2026-12-28/2027-01-02_1700_carro/06.jpg
+  - medias/2026-12-28/2027-01-02_1700_carro/07.jpg
+  - medias/2026-12-28/2027-01-02_1700_carro/08.jpg
+  couverture: medias/2026-12-28/2027-01-02_1700_carro/01.jpg
+- id: 2027-01-02_2000_carro
+  jour: samedi
+  date: '2027-01-02'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Lieux de France aux histoires étonnantes
+  contenu:
+    titre_couverture: Des lieux de [France] aux histoires à *faire trembler* les guides touristiques
+    sous_titre: Vrai, vérifiable, et parfois franchement bizarre
+    slides:
+    - titre: Une ville *sous les vagues*
+      texte: Ys, selon la légende bretonne, aurait été engloutie par la mer à cause d'une princesse imprudente.
+        Une légende, pas un fait, mais elle hante toujours les côtes de Bretagne.
+    - titre: Le sable qui *avance*
+      texte: Sur la côte atlantique, la dune du Pilat se déplace lentement sous l'effet du vent. Selon l'idée qu'on
+        peut s'en faire, c'est la nature qui décide où vont les choses, pas les cartes.
+    - titre: Sous terre, une *rivière* secrète
+      texte: Dans le Lot, le gouffre de Padirac abrite une rivière souterraine et de vastes cavernes. Les stalactites,
+        elles, se forment goutte à goutte, sur des durées très longues.
+    - titre: Une île *qui n'en est pas* une
+      texte: Le Mont-Saint-Michel a longtemps été entouré d'eau à marée haute, mais des aménagements ont modifié
+        la façon dont la mer l'encercle. Une île qui change de statut, à quoi ça tient, franchement ?
+    question_fin: Quel lieu t'a le plus *surpris* ?
+  sujet: 'Lieux de France aux histoires étonnantes : villes englouties et bizarreries'
+  legende: 'Tu crois connaître la France ? Pas si sûr 🗺️
+
+
+    Villes légendaires, dunes qui avancent, rivières cachées sous la terre : la France garde des secrets bizarres.
+    Swipe pour voir ce qui se cache sous tes pieds.
+
+
+    La dernière slide pose une question étonnante sur la définition d''une île 👀
+
+
+    Tu connais un lieu de France qui a une histoire bizarre ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour les prochaines vacances, pour impressionner tout le monde sur place.
+
+
+    📤 Partage-le à un ami, celui qui pense que la France n''a plus de mystères.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #lieuxinsolites #savoirinutile'
+  medias:
+  - medias/2026-12-28/2027-01-02_2000_carro/01.jpg
+  - medias/2026-12-28/2027-01-02_2000_carro/02.jpg
+  - medias/2026-12-28/2027-01-02_2000_carro/03.jpg
+  - medias/2026-12-28/2027-01-02_2000_carro/04.jpg
+  - medias/2026-12-28/2027-01-02_2000_carro/05.jpg
+  - medias/2026-12-28/2027-01-02_2000_carro/06.jpg
+  couverture: medias/2026-12-28/2027-01-02_2000_carro/01.jpg
+- id: 2027-01-02_2100_video
+  jour: samedi
+  date: '2027-01-02'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Animaux de compagnie géants de la taille d''un immeuble en ville'
+  accroche: Un [chien] géant *dans ta rue* ? Attends la fin
+  legende: 'Imagine un chien plus haut qu''un immeuble qui décide de faire la sieste dans ton quartier 🐶🏙️
+
+
+    Si un animal géant débarquait dans ta ville demain, lequel tu choisirais et pourquoi ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #CultureG #Curiosites #AnimauxGeants #IA #Insolite'
+  medias:
+  - medias/2026-12-28/2027-01-02_2100_video/reel.mp4
+  couverture: medias/2026-12-28/2027-01-02_2100_video/couverture.jpg
+  source: 2027-01-02_1400_carro
