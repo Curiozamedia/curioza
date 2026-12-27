@@ -9,7 +9,7 @@
 semaine: '2026-12-28'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-26T07:18
+genere_le: 2026-12-27T07:05
 posts:
 - id: 2026-12-28_0800_carro
   jour: lundi
@@ -2174,3 +2174,363 @@ posts:
   - medias/2026-12-28/2027-01-02_2100_video/reel.mp4
   couverture: medias/2026-12-28/2027-01-02_2100_video/couverture.jpg
   source: 2027-01-02_1400_carro
+- id: 2027-01-03_0800_carro
+  jour: dimanche
+  date: '2027-01-03'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Et si la gravité s'inversait une minute dans des lieux du quotidien
+  contenu:
+    titre_couverture: Et si la [gravité] s'inversait *une minute* ?
+    sous_titre: Ce qui tomberait vers le ciel, dans ta vie de tous les jours
+    slides:
+    - titre: Les [couverts] en *apesanteur*
+      texte: Au bistrot, les fourchettes décolleraient du plafond comme des ballons. Le serveur attraperait les
+        assiettes au vol, *la tête en bas*.
+    - titre: La [piscine] à l'envers
+      texte: L'eau resterait collée au plafond sans tomber. Les nageurs flotteraient vers le haut, *les pieds en
+        l'air*, sous une voûte bleue.
+    - titre: Le [chat] qui pousse la pluie
+      texte: Les gouttes de pluie remonteraient vers les nuages au lieu de tomber. Le parapluie deviendrait *inutile*
+        et le trottoir resterait sec.
+    - titre: Les [ballons] de la fête
+      texte: Les bulles de savon, les confettis et les feuilles mortes monteraient dans le ciel. Un anniversaire
+        ressemblerait à *une tempête vers le haut*.
+    - titre: Le [métro] en *lévitation*
+      texte: Les sacs, les journaux et les pièces de monnaie quitteraient les poches. Qui garderait les pieds au
+        sol ? Peut-être *personne*.
+    question_fin: Dans quel lieu tu *paniquerais* le plus si la gravité lâchait une minute ?
+  sujet: Gravité inversée une minute dans le quotidien
+  legende: 'Et si tout ce qui tombe décidait de monter pendant 60 secondes ? 🙃
+
+
+    Cuisine, piscine, pluie, fête, métro : on a imaginé ce que deviendrait ta journée si la gravité prenait une
+    pause. Certaines scènes sont franchement chaotiques.
+
+
+    La dernière slide pourrait bien te donner le frisson 👀
+
+
+    Quel lieu tu choisis pour vivre cette minute folle ? 😱
+
+
+    💾 Enregistre ce carrousel pour tu as besoin d''une idée de scène absurde pour ta prochaine conversation.
+
+
+    📤 Partage-le à un ami, pour voir la tête qu''il fait quand tout son petit-déj décolle 🥣.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #absurde #insolite #saviezvous'
+  medias:
+  - medias/2026-12-28/2027-01-03_0800_carro/01.jpg
+  - medias/2026-12-28/2027-01-03_0800_carro/02.jpg
+  - medias/2026-12-28/2027-01-03_0800_carro/03.jpg
+  - medias/2026-12-28/2027-01-03_0800_carro/04.jpg
+  - medias/2026-12-28/2027-01-03_0800_carro/05.jpg
+  - medias/2026-12-28/2027-01-03_0800_carro/06.jpg
+  - medias/2026-12-28/2027-01-03_0800_carro/07.jpg
+  couverture: medias/2026-12-28/2027-01-03_0800_carro/01.jpg
+- id: 2027-01-03_1100_carro
+  jour: dimanche
+  date: '2027-01-03'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Pourquoi les objets du quotidien ont cette forme (vraies raisons)
+  contenu:
+    titre_couverture: Pourquoi ton [couteau] a cette forme ? Les vraies raisons
+    sous_titre: 'Culture G & curiosités : la forme ne doit rien au hasard'
+    slides:
+    - titre: Le [bouchon] et sa *forme ronde*
+      texte: 'Le bouchon de liège est souvent rond parce qu''il doit s''enfoncer dans un goulot lui aussi rond.
+        Selon nous, la forme suit la fonction : on l''insère et on le retire sans effort.'
+    - titre: La *cuillère* qui se courbe
+      texte: 'Certains manches de cuillère sont légèrement coudés vers le bas. Une idée possible : elle reste dans
+        le plat quand on la pose. Ça ressemble à une astuce de table, pas à un caprice de design.'
+    - titre: Les *trous* de la passoire
+      texte: Les trous de la passoire laissent passer l'eau et retiennent les pâtes. On peut imaginer que bien placés,
+        ils aident l'égouttage à aller plus vite.
+    - titre: Le [manche] du *marteau* penché
+      texte: Le manche d'un marteau est parfois légèrement incliné. On pense que cela aide à épouser la main et
+        à mieux transmettre la force au moment de taper. Un détail qu'on remarque rarement.
+    question_fin: Lequel de ces objets t'a le plus *surpris* ?
+  sujet: Pourquoi les objets du quotidien ont cette forme
+  legende: 'Ta cuillère n''est peut-être pas tordue par hasard 🥄
+
+
+    Bouchon, cuillère, passoire, marteau : chaque forme a sans doute une raison simple. On les utilise tous les
+    jours sans se poser la question. Swipe pour les découvrir 👉
+
+
+    Le dernier objet est celui que tu tiens sûrement en ce moment 👀
+
+
+    Tu savais déjà pour lequel ? 🤔
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu tiens un objet, tu te demanderas pourquoi il est fait
+    comme ça.
+
+
+    📤 Partage-le à un ami, il va adorer se dire qu''il a appris un truc inutile mais plausible 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegeneral #curiosites #anecdotes #saviezvous #histoireinsolite'
+  medias:
+  - medias/2026-12-28/2027-01-03_1100_carro/01.jpg
+  - medias/2026-12-28/2027-01-03_1100_carro/02.jpg
+  - medias/2026-12-28/2027-01-03_1100_carro/03.jpg
+  - medias/2026-12-28/2027-01-03_1100_carro/04.jpg
+  - medias/2026-12-28/2027-01-03_1100_carro/05.jpg
+  - medias/2026-12-28/2027-01-03_1100_carro/06.jpg
+  couverture: medias/2026-12-28/2027-01-03_1100_carro/01.jpg
+- id: 2027-01-03_1300_devin
+  jour: dimanche
+  date: '2027-01-03'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 6 + 6 × 6 − 6 = ?'
+  reponse: '36 (piège : 66)'
+  legende: 'La réponse n''est pas 66 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2026-12-28/2027-01-03_1300_devin/reel.mp4
+  couverture: medias/2026-12-28/2027-01-03_1300_devin/couverture.jpg
+- id: 2027-01-03_1400_carro
+  jour: dimanche
+  date: '2027-01-03'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les objets de ta chambre d'ado que tu as forcément eus (sans marques)
+  contenu:
+    titre_couverture: 'Ta [chambre d''ado] en 2005 : les *objets* que tu as forcément eus'
+    sous_titre: 'Spoiler : tu as encore un truc planqué dans un tiroir'
+    slides:
+    - titre: Le [baladeur] à pile
+      texte: Ton *baladeur* CD sautait dès que tu marchais dans le bus. Tu appuyais sur *anti-choc* en espérant
+        que la chanson tienne jusqu'à l'arrêt.
+    - titre: Le *tamagotchi* oublié
+      texte: Un petit œuf numérique qui réclamait à manger, à être nettoyé, à dormir. Oublier de le nourrir, c'était
+        le laisser mourir sur ton bureau.
+    - titre: La [cassette] de mixtape
+      texte: Enregistrer une chanson en direct à la radio, sans couper le début ni la voix du présentateur. Un *art*
+        patient qui demandait du *silence* total dans la maison.
+    - titre: Le *téléphone* à clapet
+      texte: Fermer le clapet d'un coup sec, c'était la sortie parfaite. Et tes messages se tapaient à une touche
+        par lettre, avec la patience d'un moine.
+    - titre: Le *poster* géant
+      texte: Un grand poster de chanteur ou de voiture de rêve, scotché avec de la pâte à fixe. Le décoller sans
+        déchirer le mur était un *vrai* exploit.
+    - titre: Le *cahier* couvert
+      texte: Recouvrir ses cahiers de papier kraft, dessiner dessus au stylo bille, et les garder propres jusqu'en
+        juin. Une *fierté* discrète, sans écran ni notification.
+    question_fin: Lequel t'a le plus *fait replonger* dans ton adolescence ?
+  sujet: Objets de chambre d'ado des années 85-05
+  legende: 'Ta chambre d''ado de 2005 te manque, avoue 📼
+
+
+    Baladeur qui sautait, tamagotchi à nourrir, mixtape enregistrée à la radio : on a tous eu ces objets, ou presque.
+    Swipe pour retrouver ceux que tu avais planqués dans un tiroir.
+
+
+    La dernière slide te fait penser à ton bureau d''adolescent, et pas qu''un peu 👀
+
+
+    Lequel tu avais dans ta chambre ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand la nostalgie frappe.
+
+
+    📤 Partage-le à un ami, il va reconnaître sa vieille chambre d''ado.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees2000 #adolescence #souvenirs #culturegenerale'
+  medias:
+  - medias/2026-12-28/2027-01-03_1400_carro/01.jpg
+  - medias/2026-12-28/2027-01-03_1400_carro/02.jpg
+  - medias/2026-12-28/2027-01-03_1400_carro/03.jpg
+  - medias/2026-12-28/2027-01-03_1400_carro/04.jpg
+  - medias/2026-12-28/2027-01-03_1400_carro/05.jpg
+  - medias/2026-12-28/2027-01-03_1400_carro/06.jpg
+  - medias/2026-12-28/2027-01-03_1400_carro/07.jpg
+  - medias/2026-12-28/2027-01-03_1400_carro/08.jpg
+  couverture: medias/2026-12-28/2027-01-03_1400_carro/01.jpg
+- id: 2027-01-03_1700_carro
+  jour: dimanche
+  date: '2027-01-03'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les biais du cerveau qui te piègent chaque jour
+  contenu:
+    titre_couverture: Ton cerveau te [MENTS] chaque jour sans le dire
+    sous_titre: Les *biais* qui décident à ta place
+    slides:
+    - titre: Le *faux* souvenir
+      texte: À mon avis, ton cerveau réécrit tes souvenirs chaque fois que tu les rappelles. Ce que tu racontes
+        aujourd'hui n'est peut-être pas exactement ce qui s'est passé.
+    - titre: Le *prix* de ton panier
+      texte: Le premier chiffre que tu vois sert souvent d'ancre. Un article affiché à côté d'un prix gonflé paraît
+        soudain raisonnable. Méfie-toi de la comparaison.
+    - titre: Le *projecteur* imaginaire
+      texte: Tu as l'impression que tout le monde a remarqué ta gaffe. Souvent, les autres pensent surtout à eux.
+        C'est ce qu'on appelle l'effet projecteur.
+    - titre: Le *début* et la *fin*
+      texte: Tu retiens sans doute mieux ce qui est en début ou en fin de liste. Le milieu s'efface plus vite. C'est
+        l'effet de position, et il peut servir les publicités.
+    - titre: Le *confort* qui rassure
+      texte: Tu gardes parfois une habitude discutable simplement parce qu'elle est connue. Ton cerveau préfère
+        souvent l'erreur familière au risque inconnu. C'est le biais du statu quo.
+    - titre: Le *juge* qui se croit neutre
+      texte: Tu jures que tu avais raison depuis le début. Ton cerveau adore confirmer ce qu'il pense déjà. Essaie
+        de chercher l'avis contraire avant de trancher.
+    question_fin: Lequel t'a fait le plus *réfléchir* sur toi-même ?
+  sujet: Les biais du cerveau qui te piègent chaque jour
+  legende: 'Ton cerveau te joue des tours tous les jours 🧠
+
+
+    Six biais qui influencent tes choix sans que tu t''en rendes compte, expliqués simplement. Certains vont te
+    surprendre, d''autres vont te faire grincer des dents.
+
+
+    La dernière slide change la façon dont tu vas écouter ton propre avis 👀
+
+
+    Quel biais te reconnais-tu le plus ? 🤔
+
+
+    💾 Enregistre ce carrousel pour les relire quand tu prends une décision importante.
+
+
+    📤 Partage-le à un ami, il va sûrement se reconnaître dans au moins un des six.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #psychologie #cerveau #biais #culturegenerale #curiosites'
+  medias:
+  - medias/2026-12-28/2027-01-03_1700_carro/01.jpg
+  - medias/2026-12-28/2027-01-03_1700_carro/02.jpg
+  - medias/2026-12-28/2027-01-03_1700_carro/03.jpg
+  - medias/2026-12-28/2027-01-03_1700_carro/04.jpg
+  - medias/2026-12-28/2027-01-03_1700_carro/05.jpg
+  - medias/2026-12-28/2027-01-03_1700_carro/06.jpg
+  - medias/2026-12-28/2027-01-03_1700_carro/07.jpg
+  - medias/2026-12-28/2027-01-03_1700_carro/08.jpg
+  couverture: medias/2026-12-28/2027-01-03_1700_carro/01.jpg
+- id: 2027-01-03_2000_carro
+  jour: dimanche
+  date: '2027-01-03'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des maisons construites dans des endroits impossibles
+  contenu:
+    titre_couverture: Des [MAISONS] dans des endroits *impossibles* qui défient la logique
+    sous_titre: Tu y habiterais, toi ?
+    slides:
+    - titre: La maison [suspendue] sur la falaise
+      texte: Certaines maisons semblent accrochées à des falaises, parfois très haut au-dessus du vide. Pas de vertige
+        ? *Pas de chance* pour toi.
+    - titre: Habiter *au milieu* de l'eau
+      texte: Sur certains lacs, des maisons flottent sur des plateformes de roseaux. Le jardin ? Un bateau qui ne
+        part jamais. Le facteur, lui, rame.
+    - titre: Une maison dans [l'arbre] géant
+      texte: Dans certaines forêts, des habitations ont été construites directement dans les branches. Le toit,
+        c'est la canopée. Le *grenier*, c'est un nid.
+    - titre: La maison *sous* la terre
+      texte: Des habitats troglodytes existent depuis des siècles dans des falaises et collines. Pas de voisin bruyant,
+        mais un *sacré* ménage à faire sur les murs de craie.
+    question_fin: Laquelle de ces maisons te ferait le plus *flipper* au réveil ?
+  sujet: Maisons construites dans des endroits impossibles
+  legende: 'Ta maison, elle tient debout sur quoi ? 🏠
+
+
+    Falaises, lacs, arbres géants, sous-sol : les humains ont construit à peu près partout. Certains de ces logements
+    défient la logique, et c''est ce qui les rend fascinants.
+
+
+    La dernière slide est celle qui fait vraiment froid dans le dos 👀
+
+
+    Tu vivrais dans laquelle, sans hésiter ? 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces idées de maisons folles quand tu t''ennuies.
+
+
+    📤 Partage-le à un ami, il va forcément vouloir la maison dans l''arbre 🌳.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #maisons #saviezvous'
+  medias:
+  - medias/2026-12-28/2027-01-03_2000_carro/01.jpg
+  - medias/2026-12-28/2027-01-03_2000_carro/02.jpg
+  - medias/2026-12-28/2027-01-03_2000_carro/03.jpg
+  - medias/2026-12-28/2027-01-03_2000_carro/04.jpg
+  - medias/2026-12-28/2027-01-03_2000_carro/05.jpg
+  - medias/2026-12-28/2027-01-03_2000_carro/06.jpg
+  couverture: medias/2026-12-28/2027-01-03_2000_carro/01.jpg
+- id: 2027-01-03_2100_video
+  jour: dimanche
+  date: '2027-01-03'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Gravité inversée une minute dans le quotidien'
+  accroche: 'Gravité [inversée] : tu vas voir *ça* jusqu''au bout'
+  legende: 'Ta cuisine, ta piscine, ton quotidien : la gravité a pris des vacances 🌀
+
+
+    Lequel de ces objets en apesanteur te fait le plus flipper, la fourchette, la piscine ou la pluie ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #culturegenerale #curiosites #gravite #faitsinsolites #savoirinutile'
+  medias:
+  - medias/2026-12-28/2027-01-03_2100_video/reel.mp4
+  couverture: medias/2026-12-28/2027-01-03_2100_video/couverture.jpg
+  source: 2027-01-03_0800_carro
