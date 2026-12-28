@@ -1,0 +1,366 @@
+# PLANNING DE LA SEMAINE — à vérifier avant publication
+# Pour chaque post, change la ligne 'statut' :
+#   a_valider -> pas encore vérifié (NE SERA PAS publié si validation_requise: true)
+#   ok        -> validé, sera publié automatiquement à l'heure prévue
+#   refuse    -> ne sera jamais publié
+# Raccourci : mets 'tout_valider: true' pour valider d'un coup tous les posts 'a_valider'.
+# Tu peux aussi modifier 'legende' ou 'heure' directement ici.
+
+semaine: '2027-01-04'
+phase: normal
+tout_valider: false
+genere_le: 2026-12-28T07:57
+posts:
+- id: 2027-01-04_0800_carro
+  jour: lundi
+  date: '2027-01-04'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Phénomènes de la nature qui semblent truqués mais sont réels
+  contenu:
+    titre_couverture: Ça ressemble à un [photomontage], mais c'est la *nature* !
+    sous_titre: Trois phénomènes qui font douter de tes yeux
+    slides:
+    - titre: LE [LAC] ROSE QUI DÉFIE LA LOGIQUE
+      texte: Certains lacs salés, comme le lac Retba au Sénégal, peuvent virer au rose. Selon nous, c'est la *biologie*
+        et le *sel* qui jouent les magiciens, pas un colorant.
+    - titre: DES *CERCLES* PARFAITS DANS LE DÉSERT
+      texte: En Namibie, les cercles de fées sont des taches nues régulières dans l'herbe. Leur origine reste *discutée*
+        par les scientifiques, et c'est sans doute ce qui les rend fascinants.
+    - titre: UNE *CASCADE* QUI COULE À L'ENVERS
+      texte: Et si la nature avait juste un sens de l'humour ? Certaines chutes d'eau semblent remonter ou défier
+        la gravité, mais c'est une illusion d'optique liée au vent et au relief.
+    question_fin: Lequel t'a le plus *bluffé* ?
+  sujet: Phénomènes naturels qui semblent truqués mais sont réels
+  legende: 'Non, ce n''est pas un filtre Photoshop 🌍
+
+
+    Lacs roses, cercles dans le désert, cascades qui semblent défier la gravité : la nature a des idées qui font
+    douter de tes yeux. Swipe pour voir les trois plus dingues.
+
+
+    Le dernier joue avec les lois de l''eau 👀
+
+
+    Tu aurais cru à celui qui *ressemble* à une image de synthèse ? 🤔
+
+
+    💾 Enregistre ce carrousel pour les retrouver quand quelqu''un te dit que c''est forcément truqué.
+
+
+    📤 Partage-le à un ami, pour voir qui arrive à y croire sans vérifier.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #nature #insolite #saviezvous'
+  medias:
+  - medias/2027-01-04/2027-01-04_0800_carro/01.jpg
+  - medias/2027-01-04/2027-01-04_0800_carro/02.jpg
+  - medias/2027-01-04/2027-01-04_0800_carro/03.jpg
+  - medias/2027-01-04/2027-01-04_0800_carro/04.jpg
+  - medias/2027-01-04/2027-01-04_0800_carro/05.jpg
+  couverture: medias/2027-01-04/2027-01-04_0800_carro/01.jpg
+- id: 2027-01-04_1100_carro
+  jour: lundi
+  date: '2027-01-04'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des maisons construites dans des endroits impossibles
+  contenu:
+    titre_couverture: Des [MAISONS] *perchées* où personne ne devrait dormir
+    sous_titre: Swipe si tu oses poser tes valises ici 🏚️
+    slides:
+    - titre: Maison [sur] *pilotis* à Ha Long
+      texte: Dans la baie de Ha Long, au Vietnam, des habitations flottent entre les pitons calcaires. Pour beaucoup,
+        la vie y tient à l'équilibre entre l'eau et la roche.
+    - titre: Vivre *au-dessus* des nuages
+      texte: Certaines maisons de montagne semblent s'accrocher au vide, comme les habitations suspendues de Tianmen,
+        en Chine. Une idée qui donne le vertige, rien que d'y penser.
+    - titre: Une maison dans [l'arbre] *géant*
+      texte: En Inde, certaines familles vivent au milieu des racines d'un banian gigantesque. Une maison peut se
+        nicher sous le feuillage d'un seul arbre.
+    - titre: Habiter *sous* la mer
+      texte: 'Des maisons sous-marines ont existé en expérimentation, comme Hydropolis, un projet imaginé à Dubaï.
+        Le projet reste surtout une idée, mais l''image fait rêver : dormir avec les poissons.'
+    - titre: Le toit [sur] *un volcan*
+      texte: Des fermes ont été bâties sur des pentes volcaniques, en Sicile comme en Indonésie. Le sol y est, paraît-il,
+        très fertile, mais le voisin peut grogner à tout moment.
+    question_fin: Laquelle de ces maisons tu *habiterais* vraiment ?
+  sujet: Maisons construites dans des endroits impossibles, angle absurde
+  legende: 'Dormir sur un pilier de roche, ça te tente ? 🏝️
+
+
+    Des habitations défient la gravité, l''eau et même les volcans. Certaines existent vraiment, d''autres restent
+    des rêves d''architectes. Swipe pour voir où l''humanité a posé ses valises.
+
+
+    La dernière slide est la plus folle, et elle ne se passe pas sur terre 👀
+
+
+    Tu tiendrais combien de nuits dans la maison la plus bizarre ? 😏
+
+
+    💾 Enregistre ce carrousel pour retrouver ces exemples le jour où tu rêves d''un nouveau logement.
+
+
+    📤 Partage-le à un ami, ton ami rêveur qui veut déménager au bout du monde.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #architecture #insolite'
+  medias:
+  - medias/2027-01-04/2027-01-04_1100_carro/01.jpg
+  - medias/2027-01-04/2027-01-04_1100_carro/02.jpg
+  - medias/2027-01-04/2027-01-04_1100_carro/03.jpg
+  - medias/2027-01-04/2027-01-04_1100_carro/04.jpg
+  - medias/2027-01-04/2027-01-04_1100_carro/05.jpg
+  - medias/2027-01-04/2027-01-04_1100_carro/06.jpg
+  - medias/2027-01-04/2027-01-04_1100_carro/07.jpg
+  couverture: medias/2027-01-04/2027-01-04_1100_carro/01.jpg
+- id: 2027-01-04_1300_devin
+  jour: lundi
+  date: '2027-01-04'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 4 + 7 × 11 − 8 = ?'
+  reponse: '73 (piège : 113)'
+  legende: 'La réponse n''est pas 113 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2027-01-04/2027-01-04_1300_devin/reel.mp4
+  couverture: medias/2027-01-04/2027-01-04_1300_devin/couverture.jpg
+- id: 2027-01-04_1400_carro
+  jour: lundi
+  date: '2027-01-04'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Mots français qui viennent d'une autre langue (et pourquoi)
+  contenu:
+    titre_couverture: Ce mot que tu dis en *français* vient peut-être d'ailleurs
+    sous_titre: Emprunts surprenants, 6 histoires vraies
+    slides:
+    - titre: Le [café] vient de loin
+      texte: Le mot remonte à l'arabe *qahwa*, passé ensuite par l'italien et le turc. Il a voyagé bien avant d'arriver
+        dans nos tasses.
+    - titre: Le *bistro* et ses soldats
+      texte: 'Une origine souvent racontée voit dans le mot le russe *bystro* (vite), que des soldats auraient crié
+        dans les cafés parisiens en 1814. L''histoire reste discutée : prends-la comme une anecdote, pas comme une
+        certitude.'
+    - titre: Le *yaourt* vient des Balkans
+      texte: Le mot est d'origine turque et renvoie à l'idée de lait épaissi. De nombreuses langues européennes
+        l'ont emprunté, et le français l'a adopté au fil du XXe siècle.
+    - titre: Le *bungalow* vient du Bengale
+      texte: Le mot vient de l'hindi *bangla*, qui évoque une maison de style bengali. Les Britanniques l'ont adopté,
+        puis il est arrivé jusqu'à nous.
+    - titre: Le *week-end* vient de Londres
+      texte: L'expression anglaise *week-end* désignait à l'origine la fin de semaine, surtout chez les classes
+        aisées. Le mot a fini par s'imposer dans le français courant.
+    - titre: Le *ketchup* et sa drôle d'origine
+      texte: 'Le mot serait peut-être d''origine chinoise, passé par le malais puis l''anglais. Ce qu''on appelait
+        ketchup au départ n''avait pas grand-chose à voir avec la tomate d''aujourd''hui : et ça, c''est une vraie
+        surprise.'
+    question_fin: Quel mot de *français* t'a le plus *surpris* ?
+  sujet: Mots français venus d'autres langues, et pourquoi
+  legende: 'Ton vocabulaire a fait le tour du monde 🌍
+
+
+    Café, bungalow, week-end : ces mots français ne sont pas tous nés chez nous. Chaque emprunt raconte une histoire
+    de commerce, de guerre ou de mode. Swipe pour voir d''où ils viennent.
+
+
+    Les deux dernières slides vont te faire regarder ton assiette autrement 👀
+
+
+    Tu pensais que quel mot était purement français ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces origines quand tu veux briller en soirée.
+
+
+    📤 Partage-le à un ami, il va sûrement se demander d''où vient son mot préféré.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #motsfrancais #etymologie #anecdotes'
+  medias:
+  - medias/2027-01-04/2027-01-04_1400_carro/01.jpg
+  - medias/2027-01-04/2027-01-04_1400_carro/02.jpg
+  - medias/2027-01-04/2027-01-04_1400_carro/03.jpg
+  - medias/2027-01-04/2027-01-04_1400_carro/04.jpg
+  - medias/2027-01-04/2027-01-04_1400_carro/05.jpg
+  - medias/2027-01-04/2027-01-04_1400_carro/06.jpg
+  - medias/2027-01-04/2027-01-04_1400_carro/07.jpg
+  - medias/2027-01-04/2027-01-04_1400_carro/08.jpg
+  couverture: medias/2027-01-04/2027-01-04_1400_carro/01.jpg
+- id: 2027-01-04_1700_carro
+  jour: lundi
+  date: '2027-01-04'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Ce que tu faisais quand il n'y avait pas internet à la maison
+  contenu:
+    titre_couverture: Avant internet, tu faisais [CES] trucs *sans y penser*
+    sous_titre: 'Spoiler : ton ennui était une vraie *forteresse* créative'
+    slides:
+    - titre: Le [ROI] du fil à tendre
+      texte: Sans internet, on passait des heures à *rembobiner* une cassette avec un crayon. Patience, précision,
+        et des doigts pleins de scotch.
+    - titre: Le *téléphone* qui bloquait tout
+      texte: Quand quelqu'un appelait, la ligne fixe était *occupée*. On attendait, l'oreille collée au combiné,
+        en espérant que le reste de la famille ne décroche pas.
+    - titre: Le *plan* à l'ancienne
+      texte: 'Pas de SMS : on se donnait rendez-vous à une heure précise, au même endroit. Si l''autre ne venait
+        pas, on rentrait chez soi, sans savoir pourquoi.'
+    - titre: Le *Minitel* du quartier
+      texte: Certains savaient déjà tapoter sur un écran vert pour trouver un numéro. Une idée un peu folle, qui
+        préparait déjà le monde d'après.
+    question_fin: Lequel t'a le plus *manqué* ?
+  sujet: Ce que tu faisais sans internet à la maison (85-05)
+  legende: 'Avant le Wi-Fi, ton ennui avait un vrai talent 📼
+
+
+    Rembobiner une cassette au crayon, attendre une ligne fixe libre, se donner rendez-vous sans le moindre message.
+    Swipe pour retrouver tes réflexes d''avant.
+
+
+    La dernière slide risque de te surprendre 👀
+
+
+    Tu as connu lequel de ces réflexes ? 😄
+
+
+    💾 Enregistre ce carrousel pour te souvenir de tes réflexes d''avant internet.
+
+
+    📤 Partage-le à un ami, qui a grandi sans écran dans la poche 📞.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #culturegenerale #souvenirs #annees2000'
+  medias:
+  - medias/2027-01-04/2027-01-04_1700_carro/01.jpg
+  - medias/2027-01-04/2027-01-04_1700_carro/02.jpg
+  - medias/2027-01-04/2027-01-04_1700_carro/03.jpg
+  - medias/2027-01-04/2027-01-04_1700_carro/04.jpg
+  - medias/2027-01-04/2027-01-04_1700_carro/05.jpg
+  - medias/2027-01-04/2027-01-04_1700_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-04_1700_carro/01.jpg
+- id: 2027-01-04_2000_carro
+  jour: lundi
+  date: '2027-01-04'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des insectes agrandis à taille humaine dans des scènes banales du quotidien (dérangeant-drôle)
+  contenu:
+    titre_couverture: Et si les *insectes* devenaient [géants] dans ta cuisine ?
+    sous_titre: Scènes banales, version cauchemar drôle
+    slides:
+    - titre: Le [facteur] à six pattes
+      texte: Imagine un *facteur* de la taille d'un humain, avec six pattes et une sacoche remplie de lettres. Il
+        sonne, attend, et ne lâche pas le paillasson.
+    - titre: Le *bain moussant* de la mante
+      texte: Une mante religieuse géante prend un bain dans ta baignoire, les pattes avant bien croisées sur le
+        rebord. Elle n'a aucune intention de sortir avant la fin de son film.
+    - titre: La *fourmi* qui fait les courses
+      texte: Une fourmi de taille humaine pousse un caddie dans un supermarché, en passant devant les rayons sucre.
+        Elle est très à l'aise, et c'est ça qui est troublant.
+    - titre: '[Libellule] au *guichet* du bus'
+      texte: Une libellule géante attend le bus au même arrêt que toi, les ailes qui scintillent. Elle regarde l'horaire
+        comme si elle avait déjà vu le retard venir.
+    - titre: Le *lit* partagé avec un scarabée
+      texte: Tu te réveilles et un scarabée de la taille d'un humain dort à côté de toi, carapace brillante sur
+        l'oreiller. Il ronfle très doucement, et ça, c'est vraiment la pire surprise.
+    question_fin: Lequel t'a mis le plus *mal à l'aise* ?
+  sujet: Insectes géants à taille humaine dans le quotidien, angle inédit du cerveau
+  legende: 'Et si les insectes avaient la taille d''un humain ? 🐞
+
+
+    Un facteur à six pattes, une mante dans ta baignoire, une fourmi au supermarché… Ces scènes banales deviennent
+    soudain très gênantes. Swipe pour voir la suite.
+
+
+    La dernière scène se passe dans ton lit, et on ne sait pas qui a le plus peur 👀
+
+
+    Tu aurais pris ton petit-déj'' avec la coccinelle ou tu serais déjà parti ? 🐞
+
+
+    💾 Enregistre ce carrousel pour retrouver ces scènes quand tu veux revoir le carrousel en mode frisson.
+
+
+    📤 Partage-le à un ami, pour voir qui dans ton groupe supporterait une mante dans sa baignoire 😅.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegénérale #curiosités #insectes #absurde #dessinIA'
+  medias:
+  - medias/2027-01-04/2027-01-04_2000_carro/01.jpg
+  - medias/2027-01-04/2027-01-04_2000_carro/02.jpg
+  - medias/2027-01-04/2027-01-04_2000_carro/03.jpg
+  - medias/2027-01-04/2027-01-04_2000_carro/04.jpg
+  - medias/2027-01-04/2027-01-04_2000_carro/05.jpg
+  - medias/2027-01-04/2027-01-04_2000_carro/06.jpg
+  - medias/2027-01-04/2027-01-04_2000_carro/07.jpg
+  couverture: medias/2027-01-04/2027-01-04_2000_carro/01.jpg
+- id: 2027-01-04_2100_video
+  jour: lundi
+  date: '2027-01-04'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Maisons construites dans des endroits impossibles, angle absurde'
+  accroche: Ta maison peut flotter ? [MAISON] *pilotis* ... attends la fin
+  legende: 'Une maison sur l''eau, c''est déjà fou. Attends de voir la suite 🏡🌊
+
+
+    Tu habiterais où, toi : sur pilotis, au-dessus des nuages ou dans un arbre géant ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #insolite #maisonsincroyables #voyage'
+  medias:
+  - medias/2027-01-04/2027-01-04_2100_video/reel.mp4
+  couverture: medias/2027-01-04/2027-01-04_2100_video/couverture.jpg
+  source: 2027-01-04_1100_carro
