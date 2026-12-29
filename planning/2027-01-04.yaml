@@ -9,7 +9,7 @@
 semaine: '2027-01-04'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-28T07:57
+genere_le: 2026-12-29T08:18
 posts:
 - id: 2027-01-04_0800_carro
   jour: lundi
@@ -364,3 +364,353 @@ posts:
   - medias/2027-01-04/2027-01-04_2100_video/reel.mp4
   couverture: medias/2027-01-04/2027-01-04_2100_video/couverture.jpg
   source: 2027-01-04_1100_carro
+- id: 2027-01-05_0800_carro
+  jour: mardi
+  date: '2027-01-05'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : la politesse et les salutations'
+  contenu:
+    titre_couverture: 'Le duel France vs Belgique : [Bonjour] et *bises* à compter'
+    sous_titre: Combien de joues faut-il embrasser avant le café ?
+    slides:
+    - titre: Le [bonjour] qui pèse lourd
+      texte: En France, on dit *bonjour* en entrant dans un magasin, sinon le vendeur te regarde comme un fantôme.
+        Entre amis, on fait la bise, et on hésite toujours sur le nombre.
+    - titre: Les *bises* en mode marathon
+      texte: Et si le nombre de bisous changeait selon les régions ? Chez certains, on en fait deux, chez d'autres,
+        on se demande s'il faut en ajouter un troisième. Le duel commence dès le seuil de la porte.
+    - titre: Le *tutoiement* en jeu
+      texte: Chez nous, passer du vouvoiement au tutoiement peut prendre un bon moment. Ailleurs, on tutoie vite,
+        et on se sent tout de suite proche. Question de rythme, à notre avis.
+    - titre: Le [silence] qui en dit long
+      texte: Un simple *sourire* et un hochement de tête peuvent suffire à saluer quelqu'un dans certains contextes.
+        Le geste en dit parfois plus que les mots, et ça peut surprendre.
+    - titre: Le *remerciement* qui gagne
+      texte: Dire merci au chauffeur, au serveur ou à la caissière reste une politesse universelle. Qui dit merci
+        le plus souvent ? Le duel est ouvert, et ça se joue à chaque achat.
+    question_fin: Lequel de ces gestes te met le plus *mal à l'aise* ?
+  sujet: 'Le duel France vs Belgique : la politesse et les salutations'
+  legende: 'Combien de bisous avant le café ? Le duel est lancé 😏
+
+
+    Bonjour, bises, tutoiement, sourire silencieux : le Français et son voisin belge ne saluent pas tout à fait
+    pareil, à en croire nos impressions. Chaque slide est un round de plus.
+
+
+    Le dernier round se joue sans un mot, et ça peut piquer 👀
+
+
+    Tu es team deux bisous, trois bisous ou team poignée de main ? 🤔
+
+
+    💾 Enregistre ce carrousel pour pour ne jamais te tromper de salut au prochain voyage 👋.
+
+
+    📤 Partage-le à un ami, pour voir qui gagne le duel de la politesse 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #belgique #politesse'
+  medias:
+  - medias/2027-01-04/2027-01-05_0800_carro/01.jpg
+  - medias/2027-01-04/2027-01-05_0800_carro/02.jpg
+  - medias/2027-01-04/2027-01-05_0800_carro/03.jpg
+  - medias/2027-01-04/2027-01-05_0800_carro/04.jpg
+  - medias/2027-01-04/2027-01-05_0800_carro/05.jpg
+  - medias/2027-01-04/2027-01-05_0800_carro/06.jpg
+  - medias/2027-01-04/2027-01-05_0800_carro/07.jpg
+  couverture: medias/2027-01-04/2027-01-05_0800_carro/01.jpg
+- id: 2027-01-05_1100_carro
+  jour: mardi
+  date: '2027-01-05'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des paysages célèbres reconstruits en nourriture, à taille réelle
+  contenu:
+    titre_couverture: Et si on pouvait [croquer] le *paysage* ?
+    sous_titre: Quand la nature devient un buffet géant
+    slides:
+    - titre: Une [cascade] de *sirop*
+      texte: Imagine une chute d'eau qui coule en sirop d'érable au lieu d'eau. Le bassin en dessous serait un lac
+        de crème anglaise qui tiédit doucement au soleil.
+    - titre: Des [dunes] de *sucre glace*
+      texte: Et si chaque dune était une montagne de sucre glace poudré par le vent ? Les pieds s'enfoncent, les
+        traces restent, et la moindre tempête sentirait la vanille.
+    - titre: Une île de [fromage] *fondu*
+      texte: 'Et si une île entière était sculptée dans du fromage à pâte molle, avec des falaises qui coulent doucement
+        vers la mer ? Mon avis : en été, ça ressemblerait déjà à ça.'
+    - titre: Une forêt de [brocolis] *géants*
+      texte: Des arbres en brocoli qui dépassent les nuages, avec des troncs de pain de mie et des feuilles de salade.
+        La balade serait saine, mais la faim arriverait vite.
+    question_fin: Quel paysage gourmand tu *dévorerais* en premier ?
+  sujet: Paysages célèbres reconstruits en nourriture à taille réelle
+  legende: 'Et si la nature était un buffet à ciel ouvert ? 🍰
+
+
+    Des montagnes de pain, des dunes de sucre glace, une île de fromage qui fond... Voici des paysages imaginaires
+    refaits en nourriture, à taille réelle. Swipe pour tout voir.
+
+
+    La dernière slide est la plus tentante, et la plus dangereuse pour ton régime 👀
+
+
+    Lequel tu irais *grignoter* en premier ? 😋
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu auras faim pendant un voyage imaginaire.
+
+
+    📤 Partage-le à un ami, il rêve de vacances mais garde les pieds dans le gratin.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #insolite #illustrationIA #absurde'
+  medias:
+  - medias/2027-01-04/2027-01-05_1100_carro/01.jpg
+  - medias/2027-01-04/2027-01-05_1100_carro/02.jpg
+  - medias/2027-01-04/2027-01-05_1100_carro/03.jpg
+  - medias/2027-01-04/2027-01-05_1100_carro/04.jpg
+  - medias/2027-01-04/2027-01-05_1100_carro/05.jpg
+  - medias/2027-01-04/2027-01-05_1100_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-05_1100_carro/01.jpg
+- id: 2027-01-05_1300_devin
+  jour: mardi
+  date: '2027-01-05'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 5 + 10 × 3 − 4 = ?'
+  reponse: '31 (piège : 41)'
+  legende: 'La réponse n''est pas 41 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2027-01-04/2027-01-05_1300_devin/reel.mp4
+  couverture: medias/2027-01-04/2027-01-05_1300_devin/couverture.jpg
+- id: 2027-01-05_1400_carro
+  jour: mardi
+  date: '2027-01-05'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les petites choses que ton cerveau fait pour te protéger sans te prévenir
+  contenu:
+    titre_couverture: Ton cerveau [ment] pour te *protéger* en silence
+    sous_titre: Les petites ruses invisibles de ta tête
+    slides:
+    - titre: Le [flou] qui t'évite la honte
+      texte: 'Tu oublies un prénom juste avant de le dire ? Peut-être que ton cerveau *filtre* les souvenirs gênants
+        pour préserver ta confiance en toi. Une idée qui se défend, pas encore une certitude : pratique, mais parfois
+        trompeur.'
+    - titre: Ton cerveau *zappe* la douleur
+      texte: 'Un coup de coude sur le coin de la table ? Il arrive que la douleur paraisse moins vive sur le moment,
+        le temps que tu réagisses. Les chercheurs débattent encore de la façon exacte dont ça marche : on a donc
+        le droit de trouver ça fascinant.'
+    - titre: Il [choisit] à ta place
+      texte: Face à un bruit soudain, ton corps se met en alerte avant que tu comprennes ce qui se passe. Ce *réflexe*
+        semble exister pour réagir plus vite que ta réflexion.
+    - titre: Le petit [mensonge] du matin
+      texte: 'Tu te dis que tout ira bien alors que tu n''as pas assez dormi ? Ton cerveau *minimise* peut-être
+        la fatigue pour te laisser avancer. Conseil : note une chose à faire avant de te rassurer.'
+    question_fin: Lequel de ces *réflexes* t'a le plus surpris ?
+  sujet: Mécanismes du cerveau qui te protègent sans prévenir
+  legende: 'Ton cerveau te ment parfois, et c''est peut-être pour ton bien 🧠
+
+
+    Oubli gênant, douleur qui semble disparaître, sursaut avant la pensée, optimisme du matin : quatre petites ruses
+    que tu pratiques peut-être chaque jour sans le savoir. Swipe pour les découvrir.
+
+
+    La dernière ruse est celle qui te fera vérifier tes plans du lendemain 👀
+
+
+    Tu t''es reconnu dans lequel ? Dis-le en commentaire 💬
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces astuces la prochaine fois que ton cerveau fait l''autruche.
+
+
+    📤 Partage-le à un ami, qui se croit toujours parfaitement lucide le matin.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #psychologie #cerveau #culturegenerale #curiosites #biais'
+  medias:
+  - medias/2027-01-04/2027-01-05_1400_carro/01.jpg
+  - medias/2027-01-04/2027-01-05_1400_carro/02.jpg
+  - medias/2027-01-04/2027-01-05_1400_carro/03.jpg
+  - medias/2027-01-04/2027-01-05_1400_carro/04.jpg
+  - medias/2027-01-04/2027-01-05_1400_carro/05.jpg
+  - medias/2027-01-04/2027-01-05_1400_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-05_1400_carro/01.jpg
+- id: 2027-01-05_1700_carro
+  jour: mardi
+  date: '2027-01-05'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des inventions totalement inutiles mais magnifiques
+  contenu:
+    titre_couverture: Des [INVENTIONS] *totalement inutiles* mais magnifiques
+    sous_titre: Le génie pour rien, version poésie
+    slides:
+    - titre: Le [PARAPLUIE] à sucre
+      texte: Un parapluie miniature en laiton pour *protéger* un seul morceau de sucre de la pluie. Personne ne
+        l'a demandé, mais on trouve ça *magnifique*. Et si c'était ça, le vrai luxe ?
+    - titre: Des [CHAUSSURES] pour escargots
+      texte: Une paire de petites bottines en cuir ciselé, pour un escargot qui *traverse* une allée de galets.
+        Le luxe, même en vitesse lente, on trouve ça *craquant*.
+    - titre: Une [HORLOGE] qui ne sonne jamais
+      texte: Un mécanisme en cristal taillé qui *tourne* pour rien, sans aiguilles ni cadran. Juste la beauté du
+        mouvement, sans jamais dire l'heure. Une idée qui fait réfléchir sur le temps.
+    - titre: Un *lit* pour une seule *plume*
+      texte: Un petit lit à baldaquin en soie pour une plume tombée d'un oiseau. On imagine qu'elle y dort bien
+        au chaud, sans jamais avoir *envie* de se réveiller.
+    question_fin: Laquelle de ces inventions te donne *envie* de l'avoir chez toi ?
+  sujet: Inventions inutiles mais magnifiques, angle surprenant
+  legende: 'Du génie pour rien, et c''est justement ça qui est beau ✨
+
+
+    Un parapluie pour un seul sucre, des bottines pour escargot, une horloge qui ne dit jamais l''heure... Quatre
+    idées complètement inutiles, et pourtant irrésistibles.
+
+
+    La dernière est tellement inutile qu''on se demande si elle n''est pas la plus belle 👀
+
+
+    Tu en aurais fabriqué une avant nous, laquelle ? 🤔
+
+
+    💾 Enregistre ce carrousel pour te souvenir que l''inutile peut être magnifique 🎨.
+
+
+    📤 Partage-le à un ami, il rêve sûrement lui aussi d''un lit pour plume 🪶.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #inventions #absurde'
+  medias:
+  - medias/2027-01-04/2027-01-05_1700_carro/01.jpg
+  - medias/2027-01-04/2027-01-05_1700_carro/02.jpg
+  - medias/2027-01-04/2027-01-05_1700_carro/03.jpg
+  - medias/2027-01-04/2027-01-05_1700_carro/04.jpg
+  - medias/2027-01-04/2027-01-05_1700_carro/05.jpg
+  - medias/2027-01-04/2027-01-05_1700_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-05_1700_carro/01.jpg
+- id: 2027-01-05_2000_carro
+  jour: mardi
+  date: '2027-01-05'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Ces choses qu'on trouvait normales il y a 20-30 ans (format qui marche chez Opulancia, exemples neufs)
+  contenu:
+    titre_couverture: Ces choses qu'on trouvait [normal] il y a *20-30 ans*
+    sous_titre: Tu vas te sentir un peu vieux 👴
+    slides:
+    - titre: '[Le] *répondeur* à cassette'
+      texte: Tu laissais un message, tu attendais le lendemain, et tu rembobinais la cassette avec un crayon. Ça
+        nous paraissait totalement normal, et on ne se plaignait presque jamais.
+    - titre: Le *plan* de ville *papier*
+      texte: Avant le GPS, on dépliait une carte entière sur le capot de la voiture. La replier correctement relevait
+        presque de l'exploit, et c'était une vraie épreuve familiale.
+    - titre: Les *photos* qu'on *attendait*
+      texte: Tu finissais ta pellicule, tu la donnais au labo, et tu attendais des jours pour découvrir les photos.
+        Les ratées restaient dans l'enveloppe.
+    - titre: Le *cahier* de *texte*
+      texte: Pour connaître les devoirs, il fallait noter à la main dans un cahier, parfois recopié à la hâte pendant
+        la récré. Une liste de tâches sans application ni rappel, et pourtant ça marchait.
+    - titre: Le *téléphone* à *fil* du salon
+      texte: Le combiné était relié au mur par un fil en spirale qui finissait par se tordre. On parlait debout
+        près de la porte pour ne pas être entendu.
+    question_fin: Lequel de ces souvenirs te donne le plus *envie de rire* ou de *pleurer* ?
+  sujet: Choses normales il y a 20-30 ans, aujourd'hui disparues
+  legende: 'Tu te souviens encore de ça ? 📼
+
+
+    Répondeur, plan papier, pellicule, cahier de texte, téléphone à fil : des gestes banals d''avant qui ont presque
+    disparu. Swipe pour replonger dans ton enfance.
+
+
+    La dernière slide est celle que personne n''a vu venir 👀
+
+
+    Lequel t''a le plus marqué, toi ? 💬
+
+
+    💾 Enregistre ce carrousel pour te rappeler ces souvenirs quand tu les racontes à tes enfants.
+
+
+    📤 Partage-le à un ami, qui a grandi avec des cassettes et des cartes routières dans la boîte à gants.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #culturegenerale #souvenirs #curiosites'
+  medias:
+  - medias/2027-01-04/2027-01-05_2000_carro/01.jpg
+  - medias/2027-01-04/2027-01-05_2000_carro/02.jpg
+  - medias/2027-01-04/2027-01-05_2000_carro/03.jpg
+  - medias/2027-01-04/2027-01-05_2000_carro/04.jpg
+  - medias/2027-01-04/2027-01-05_2000_carro/05.jpg
+  - medias/2027-01-04/2027-01-05_2000_carro/06.jpg
+  - medias/2027-01-04/2027-01-05_2000_carro/07.jpg
+  couverture: medias/2027-01-04/2027-01-05_2000_carro/01.jpg
+- id: 2027-01-05_2100_video
+  jour: mardi
+  date: '2027-01-05'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Paysages célèbres reconstruits en nourriture à taille réelle'
+  accroche: Tu ne croiras jamais ce que [cascade] *sirop* peut cacher
+  legende: 'Un paysage célèbre version cuisine, et ça coule déjà 🍯
+
+
+    Si tu pouvais visiter un seul de ces paysages en vrai, lequel choisis-tu : la cascade de sirop ou les dunes
+    de sucre glace ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #CultureG #Curiosites #Insolite #FoodArt #Reels'
+  medias:
+  - medias/2027-01-04/2027-01-05_2100_video/reel.mp4
+  couverture: medias/2027-01-04/2027-01-05_2100_video/couverture.jpg
+  source: 2027-01-05_1100_carro
