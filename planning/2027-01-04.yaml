@@ -9,7 +9,7 @@
 semaine: '2027-01-04'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-29T08:18
+genere_le: 2026-12-30T08:02
 posts:
 - id: 2027-01-04_0800_carro
   jour: lundi
@@ -714,3 +714,359 @@ posts:
   - medias/2027-01-04/2027-01-05_2100_video/reel.mp4
   couverture: medias/2027-01-04/2027-01-05_2100_video/couverture.jpg
   source: 2027-01-05_1100_carro
+- id: 2027-01-06_0800_carro
+  jour: mercredi
+  date: '2027-01-06'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : les transports du quotidien'
+  contenu:
+    titre_couverture: 'Le duel France vs Maroc : les [transports] du quotidien, qui *gagne* ?'
+    sous_titre: Six trajets, six surprises, zéro bouchon promis
+    slides:
+    - titre: '[Taxi] partagé contre tram'
+      texte: Au Maroc, le *petit taxi* peut parfois partager sa course avec d'autres passagers qui vont dans la
+        même direction. Une sorte de covoiturage à l'ancienne, à prix doux.
+    - titre: '*Monter* par la portière arrière'
+      texte: Dans beaucoup de villes marocaines, on s'installe à l'arrière et on annonce sa destination au chauffeur.
+        Une habitude qui semble faire gagner du temps à tout le monde, à en croire les usagers.
+    - titre: Le *tramway* de Rabat, ça glisse
+      texte: Rabat et Casablanca disposent toutes deux d'un tramway moderne, dont les rames traversent la ville
+        sans bruit. De quoi faire rêver les usagers du métro bondé, non ?
+    - titre: Le *bus* qui sert de carrefour
+      texte: 'Les grandes gares routières marocaines ressemblent souvent à de vrais carrefours : on y croise marchands
+        de thé, familles et voyageurs pressés. Le départ, c''est déjà une petite fête.'
+    - titre: Attendre le *train* en musique
+      texte: Sur le quai, on entend parfois de la musique, des discussions et des rires avant même l'annonce. L'attente
+        devient un moment de vie, pas juste une pause.
+    - titre: Ton trajet, *ton* duel
+      texte: 'Taxi partagé, tram silencieux, gare animée : chaque pays a sa façon de bouger. Et toi, tu prends quoi
+        pour aller au boulot ?'
+    question_fin: Lequel de ces trajets te donne le plus *envie* de partir ?
+  sujet: 'Le duel France vs Maroc : les transports du quotidien'
+  legende: 'Le métro ou le petit taxi ? Le duel commence 🚕
+
+
+    Taxi partagé, tram silencieux, gare animée : on compare les transports du quotidien entre la France et le Maroc.
+    Certains détails pourraient bien te surprendre.
+
+
+    La dernière slide te fait réfléchir à ton propre trajet 👀
+
+
+    Ton trajet du matin ressemble à quoi ? 🚇
+
+
+    💾 Enregistre ce carrousel pour les prochains trajets, avec ses exemples à garder sous la main.
+
+
+    📤 Partage-le à un ami, à quelqu''un qui prend le bus chaque matin, pour comparer vos trajets.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #maroc #france #transports'
+  medias:
+  - medias/2027-01-04/2027-01-06_0800_carro/01.jpg
+  - medias/2027-01-04/2027-01-06_0800_carro/02.jpg
+  - medias/2027-01-04/2027-01-06_0800_carro/03.jpg
+  - medias/2027-01-04/2027-01-06_0800_carro/04.jpg
+  - medias/2027-01-04/2027-01-06_0800_carro/05.jpg
+  - medias/2027-01-04/2027-01-06_0800_carro/06.jpg
+  - medias/2027-01-04/2027-01-06_0800_carro/07.jpg
+  - medias/2027-01-04/2027-01-06_0800_carro/08.jpg
+  couverture: medias/2027-01-04/2027-01-06_0800_carro/01.jpg
+- id: 2027-01-06_1100_carro
+  jour: mercredi
+  date: '2027-01-06'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Ce qui se passerait si une seule règle de la nature changeait (plus de nuit, pluie vers le haut, mer
+    solide)
+  contenu:
+    titre_couverture: '[SI] LA NATURE CHANGEAIT *une seule règle*'
+    sous_titre: Ta journée ne sera plus jamais pareille
+    slides:
+    - titre: '[PLUS] DE NUIT ?'
+      texte: Et si le ciel restait *éclairé* en permanence ? Plus de couette, plus d'étoiles. On peut au moins imaginer
+        les hiboux réclamer une grasse matinée.
+    - titre: La pluie VERS *le haut*
+      texte: Et si les gouttes remontaient vers les nuages ? Ton parapluie deviendrait un *aspirateur à ciel*, et
+        les flaques pourraient bien décoller du trottoir.
+    - titre: La MER *solide*
+      texte: Imagine marcher sur l'océan comme sur un parking. Les bateaux resteraient *coincés* dans la glace,
+        et les surfeurs devraient peut-être passer au *skate*.
+    - titre: Le temps *ralenti* en cuisine
+      texte: Et si l'eau bouillait sans jamais chauffer ? Tes pâtes attendraient peut-être *pour toujours*. Le café
+        resterait tiède, et la bouilloire finirait en œuvre d'art.
+    - titre: Les ombres qui *tombent*
+      texte: Et si la lumière ne projetait plus d'ombre ? Les repères du quotidien seraient bousculés. Qui connaît
+        vraiment son ombre, à part les chats ?
+    question_fin: Quelle règle *changerais-tu* en premier ?
+  sujet: 'Et si une règle de la nature changeait : scénarios absurdes'
+  legende: 'Et si la nature changeait une seule règle ? 🌧️
+
+
+    La pluie remonte, la mer devient solide, la lumière ne fait plus d''ombre. Une règle en moins et tout le quotidien
+    pourrait basculer. Swipe pour voir jusqu''où ça part en vrille.
+
+
+    La dernière slide change tout, tu ne vas pas la voir venir 👀
+
+
+    Laquelle de ces règles aurait le plus *gâché* ta journée ? 😅
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces scénarios la prochaine fois que tu regardes le ciel.
+
+
+    📤 Partage-le à un ami, il va sûrement vouloir refaire le monde avec toi.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #absurde #etsi'
+  medias:
+  - medias/2027-01-04/2027-01-06_1100_carro/01.jpg
+  - medias/2027-01-04/2027-01-06_1100_carro/02.jpg
+  - medias/2027-01-04/2027-01-06_1100_carro/03.jpg
+  - medias/2027-01-04/2027-01-06_1100_carro/04.jpg
+  - medias/2027-01-04/2027-01-06_1100_carro/05.jpg
+  - medias/2027-01-04/2027-01-06_1100_carro/06.jpg
+  - medias/2027-01-04/2027-01-06_1100_carro/07.jpg
+  couverture: medias/2027-01-04/2027-01-06_1100_carro/01.jpg
+- id: 2027-01-06_1300_devin
+  jour: mercredi
+  date: '2027-01-06'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 8 + 8 × 8 − 8 = ?'
+  reponse: '64 (piège : 120)'
+  legende: 'La réponse n''est pas 120 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2027-01-04/2027-01-06_1300_devin/reel.mp4
+  couverture: medias/2027-01-04/2027-01-06_1300_devin/couverture.jpg
+- id: 2027-01-06_1400_carro
+  jour: mercredi
+  date: '2027-01-06'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Les règles de politesse invisibles que tout le monde suit
+  contenu:
+    titre_couverture: Tu suis des [règles] invisibles sans le savoir
+    sous_titre: Le *code secret* de la politesse, expliqué simplement
+    slides:
+    - titre: Le [silence] de l'ascenseur
+      texte: Dans un ascenseur, la plupart des gens fixent les portes. Personne ne l'a décidé, et pourtant *tout
+        le monde* semble le faire sans réfléchir.
+    - titre: Le [faux] pas de côté
+      texte: En marchant vers quelqu'un dans un couloir, on a souvent tendance à dévier du même côté. Peut-être
+        un *réflexe partagé*, appris sans jamais être écrit.
+    - titre: Le [rituel] du merci raté
+      texte: 'Remercier le caissier qui ne t''a même pas regardé : une *politesse à sens unique*, qu''on fait peut-être
+        surtout pour soi.'
+    - titre: Le [compte] à rebours du tour de parole
+      texte: Dans une conversation, on sent souvent quand l'autre va finir sa phrase. Sans doute un *signal* que
+        ton cerveau décode en une fraction de seconde.
+    - titre: Le [sourire] qui cache une règle
+      texte: Sourire à un inconnu dans la rue, puis détourner les yeux. Une *danse discrète* que beaucoup de gens
+        exécutent, sans l'avoir jamais apprise.
+    question_fin: Laquelle de ces règles tu suis sans *jamais* y penser ?
+  sujet: Règles de politesse invisibles que tout le monde suit
+  legende: 'Tu respectes des règles que personne n''a écrites 👀
+
+
+    Ascenseur, couloir, caisse, conversation : on suit peut-être tous des codes invisibles. Swipe pour voir ceux
+    que tu fais sans t''en rendre compte, et un petit conseil pour les observer autrement.
+
+
+    La dernière règle est la plus bizarre, et elle concerne les inconnus 👀
+
+
+    Tu as reconnu laquelle dans ta vie de tous les jours ? 🤔
+
+
+    💾 Enregistre ce carrousel pour les relire la prochaine fois que tu prends l''ascenseur.
+
+
+    📤 Partage-le à un ami, il va sûrement se reconnaître dans au moins une slide 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegeneral #curiosites #psychologie #cerveau #savoirvivre'
+  medias:
+  - medias/2027-01-04/2027-01-06_1400_carro/01.jpg
+  - medias/2027-01-04/2027-01-06_1400_carro/02.jpg
+  - medias/2027-01-04/2027-01-06_1400_carro/03.jpg
+  - medias/2027-01-04/2027-01-06_1400_carro/04.jpg
+  - medias/2027-01-04/2027-01-06_1400_carro/05.jpg
+  - medias/2027-01-04/2027-01-06_1400_carro/06.jpg
+  - medias/2027-01-04/2027-01-06_1400_carro/07.jpg
+  couverture: medias/2027-01-04/2027-01-06_1400_carro/01.jpg
+- id: 2027-01-06_1700_carro
+  jour: mercredi
+  date: '2027-01-06'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les métiers et commerces qui ont disparu de nos rues
+  contenu:
+    titre_couverture: Ces [métiers] qui *tenaient nos rues* avant les années 2000
+    sous_titre: Tu les as peut-être croisés sans jamais leur dire merci
+    slides:
+    - titre: Le [rémouleur] ambulant
+      texte: Il passait dans les rues, meule au pied, et *affûtait* couteaux et ciseaux sous les fenêtres. Un service
+        à domicile, sans appli ni abonnement.
+    - titre: Le *marchand de journaux* du coin
+      texte: Les kiosques vendaient la presse, les cartes postales et les *bonbons à l'unité*. Acheter son magazine
+        préféré, c'était presque un rituel du samedi.
+    - titre: Les *cabines téléphoniques* en sursis
+      texte: Pièces en main, tu attendais ton tour pour appeler la maison. Aujourd'hui, beaucoup de gens ne savent
+        même plus où se trouve la plus proche.
+    - titre: Le *vidéoclub* et sa salle obscure
+      texte: Tu choisissais ta cassette en scrutant les boîtiers, puis tu la rapportais avant la fermeture, sous
+        peine de pénalité. Une règle que personne n'a oubliée.
+    question_fin: Lequel de ces commerces te *manque* le plus ?
+  sujet: Métiers et commerces disparus de nos rues, angle des 85-05
+  legende: 'Tu te souviens de celui-là ? 🛠️
+
+
+    Rémouleur, marchand de journaux, cabine téléphonique, vidéoclub : ils ont tous disparu de nos rues sans qu''on
+    s''en rende compte. Swipe pour replonger dans ces souvenirs.
+
+
+    Le dernier de la liste est celui que tu as forcément fréquenté 👀
+
+
+    Quel métier de ta rue d''enfance tu regrettes ? 💬
+
+
+    💾 Enregistre ce carrousel pour te souvenir de ces métiers à raconter à tes enfants.
+
+
+    📤 Partage-le à un ami, qui a grandi avec ces petits commerces de quartier.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #culturegenerale #souvenirs #anciennesrues'
+  medias:
+  - medias/2027-01-04/2027-01-06_1700_carro/01.jpg
+  - medias/2027-01-04/2027-01-06_1700_carro/02.jpg
+  - medias/2027-01-04/2027-01-06_1700_carro/03.jpg
+  - medias/2027-01-04/2027-01-06_1700_carro/04.jpg
+  - medias/2027-01-04/2027-01-06_1700_carro/05.jpg
+  - medias/2027-01-04/2027-01-06_1700_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-06_1700_carro/01.jpg
+- id: 2027-01-06_2000_carro
+  jour: mercredi
+  date: '2027-01-06'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Lieux de France aux histoires étonnantes
+  contenu:
+    titre_couverture: Des lieux de [France] qui cachent des *histoires folles*
+    sous_titre: Swipe, tu vas pas y croire
+    slides:
+    - titre: Une ville *sous l'eau*
+      texte: Dans l'Aube, le lac de la Forêt-d'Orient recouvre d'anciens villages. Quand la sécheresse fait baisser
+        le niveau, des clochers refont surface. On a presque l'impression de visiter un décor de film.
+    - titre: Le village qui *intrigue*
+      texte: Dans l'Ain, certaines maisons semblent bâties sur un ancien hameau. Et si la mémoire des pierres en
+        disait plus que les livres ? Une idée à creuser, à toi de juger.
+    - titre: Une île *qui n'en est plus une*
+      texte: Le Mont-Saint-Michel était autrefois entouré de marées qui le coupaient du continent. Une digue routière
+        le relie aujourd'hui à la terre. Les marées restent, elles, spectaculaires.
+    - titre: Une grotte *pleine de secrets*
+      texte: Dans le Lot, le gouffre de Padirac abrite une rivière souterraine qu'on visite en barque. Les formations
+        rocheuses y dessinent des formes étranges. Certains disent qu'on y entend des échos géants.
+    question_fin: Lequel de ces lieux te donne le plus *envie d'y aller* ?
+  sujet: 'Lieux de France aux histoires étonnantes : angle inédit'
+  legende: 'La France cache des lieux qui ont l''air sortis d''un film 🗺️
+
+
+    Un village englouti qui refait surface, une île qui n''en est plus vraiment une, une grotte qui se visite en
+    barque. Ces lieux existent vraiment et ils valent le détour.
+
+
+    La dernière slide parle d''un endroit où l''eau fait tout le spectacle 👀
+
+
+    Tu connais un lieu bizarre près de chez toi ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces lieux le jour où tu planifies un week-end.
+
+
+    📤 Partage-le à un ami, qui adore les endroits insolites et les histoires de voyage.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #france #curiosites #insolite #histoiredefrance'
+  medias:
+  - medias/2027-01-04/2027-01-06_2000_carro/01.jpg
+  - medias/2027-01-04/2027-01-06_2000_carro/02.jpg
+  - medias/2027-01-04/2027-01-06_2000_carro/03.jpg
+  - medias/2027-01-04/2027-01-06_2000_carro/04.jpg
+  - medias/2027-01-04/2027-01-06_2000_carro/05.jpg
+  - medias/2027-01-04/2027-01-06_2000_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-06_2000_carro/01.jpg
+- id: 2027-01-06_2100_video
+  jour: mercredi
+  date: '2027-01-06'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Et si une règle de la nature changeait : scénarios absurdes'
+  accroche: 'Et si la [NATURE] changeait : *la mer* devient solide ?'
+  legende: 'Imagine une mer qui ne bouge plus, ça donnerait quoi ? 🌊🧊
+
+
+    Tu marcherais sur la mer si elle était solide, ou tu aurais peur de tomber à l''eau ? 👀
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #sciencesurprenantes #imaginaire #reelsfrance'
+  medias:
+  - medias/2027-01-04/2027-01-06_2100_video/reel.mp4
+  couverture: medias/2027-01-04/2027-01-06_2100_video/couverture.jpg
+  source: 2027-01-06_1100_carro
