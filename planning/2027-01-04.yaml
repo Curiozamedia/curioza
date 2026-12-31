@@ -9,7 +9,7 @@
 semaine: '2027-01-04'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-30T08:02
+genere_le: 2026-12-31T07:55
 posts:
 - id: 2027-01-04_0800_carro
   jour: lundi
@@ -1070,3 +1070,351 @@ posts:
   - medias/2027-01-04/2027-01-06_2100_video/reel.mp4
   couverture: medias/2027-01-04/2027-01-06_2100_video/couverture.jpg
   source: 2027-01-06_1100_carro
+- id: 2027-01-07_0800_carro
+  jour: jeudi
+  date: '2027-01-07'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les goûters d'école des années 90-2000 (sans marques)
+  contenu:
+    titre_couverture: Ton [goûter] d'école des années 90, tu le revois encore ?
+    sous_titre: Les *petits trésors* qui sentaient la récré
+    slides:
+    - titre: Le [goûter] sous cellophane
+      texte: Avant, le goûter se planquait dans du *papier alu* ou du film plastique tenu par un élastique. Pas
+        de sachet refermable, juste la débrouille et des *miettes* au fond du cartable.
+    - titre: Le *gobelet* qu'on ne lavait jamais
+      texte: Une petite boisson en carton avec une paille, et la paille qui finissait souvent au fond du cartable.
+        Le *jus* était parfois tiède, mais on le buvait quand même, sans réfléchir.
+    - titre: La *boîte à goûter* en métal
+      texte: Elle claquait, elle rayait, elle sentait le pain et la gomme. Chaque enfant avait la sienne, et échanger
+        son contenu contre un *biscuit* était une vraie négociation diplomatique.
+    - titre: Le *troc* en pleine cour
+      texte: Un biscuit contre une pâte de fruit, ça ressemblait souvent à un marché noir de la récré. Personne
+        ne l'avouait vraiment, tout le monde le faisait, et les plus malins repartaient avec le *meilleur lot*.
+    question_fin: Lequel t'a le plus *manqué* en grandissant ?
+  sujet: Goûters d'école des années 90-2000 et leurs objets oubliés
+  legende: 'Ton goûter d''école, tu t''en souviens encore ? 🍪
+
+
+    Papier alu, jus en carton tiède, boîte à goûter qui claquait : la récré des années 90-2000 avait son propre
+    décor. À mon avis, on a tous échangé un biscuit contre autre chose, sans jamais vraiment le dire.
+
+
+    Le dernier slide, c''est celui qui fait rire ceux qui ont grandi avec la cour de récré 👀
+
+
+    Quel était TON goûter préféré à l''école ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu veux replonger dans ta jeunesse.
+
+
+    📤 Partage-le à un ami, il va reconnaître sa boîte à goûter en une seconde.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #annees2000 #souvenirsdenfance #culturegeneral'
+  medias:
+  - medias/2027-01-04/2027-01-07_0800_carro/01.jpg
+  - medias/2027-01-04/2027-01-07_0800_carro/02.jpg
+  - medias/2027-01-04/2027-01-07_0800_carro/03.jpg
+  - medias/2027-01-04/2027-01-07_0800_carro/04.jpg
+  - medias/2027-01-04/2027-01-07_0800_carro/05.jpg
+  - medias/2027-01-04/2027-01-07_0800_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-07_0800_carro/01.jpg
+- id: 2027-01-07_1100_carro
+  jour: jeudi
+  date: '2027-01-07'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des aliments géants posés au milieu de paysages naturels
+  contenu:
+    titre_couverture: Et si ton *dîner* squattait la [montagne] ?
+    sous_titre: Quand la bouffe devient plus grande que le paysage
+    slides:
+    - titre: '[Pomme] géante au *bord du lac*'
+      texte: 'Une pomme rouge de la taille d''une maison pose au bord d''un lac, comme si elle attendait son *bain
+        de soleil*. Idée qui se défend : les canards n''ont pas l''air d''y croire.'
+    - titre: Un *croissant* sur la [dune] du désert
+      texte: Un croissant géant qui s'installe au sommet d'une dune, bien doré et bien chaud. Le sable, lui, ne
+        semble pas savoir quoi en penser.
+    - titre: Des *cerises* géantes dans la [forêt]
+      texte: Une grappe de cerises énormes pend entre les sapins, comme une décoration de Noël oubliée par la nature.
+        Les écureuils, eux, hésitent sûrement à grimper.
+    - titre: Un *fromage* qui trône sur la [falaise]
+      texte: 'Une meule de fromage géante est posée au bord d''une falaise battue par le vent. Question qui reste
+        en suspens : comment est-elle arrivée là sans que personne ne sente l''odeur ?'
+    - titre: Une *pastèque* géante au milieu du [lac] gelé
+      texte: 'Une pastèque énorme est posée sur un lac gelé, à côté de quelques pêcheurs minuscules. Idée absurde
+        : elle attend peut-être qu''on la découpe en plein hiver.'
+    question_fin: Lequel de ces aliments géants te donne le plus *envie de le goûter* ?
+  sujet: Aliments géants posés dans des paysages naturels
+  legende: 'Une pomme de la taille d''une maison, ça te dit ? 🍎
+
+
+    Imagine tomber sur un croissant au sommet d''une dune ou une meule de fromage au bord d''une falaise. Cinq scènes
+    absurdes qui font rire et intriguent à la fois.
+
+
+    La dernière slide est celle qui te fait douter de la gravité du lac gelé 👀
+
+
+    Tu choisis lequel pour ton pique-nique du week-end ? 🧺
+
+
+    💾 Enregistre ce carrousel pour les avoir sous la main quand tu auras besoin d''une idée de fond d''écran délirant.
+
+
+    📤 Partage-le à un ami, pour qu''il comprenne enfin pourquoi tu parles de fromage géant depuis ce matin.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #absurde #imagination'
+  medias:
+  - medias/2027-01-04/2027-01-07_1100_carro/01.jpg
+  - medias/2027-01-04/2027-01-07_1100_carro/02.jpg
+  - medias/2027-01-04/2027-01-07_1100_carro/03.jpg
+  - medias/2027-01-04/2027-01-07_1100_carro/04.jpg
+  - medias/2027-01-04/2027-01-07_1100_carro/05.jpg
+  - medias/2027-01-04/2027-01-07_1100_carro/06.jpg
+  - medias/2027-01-04/2027-01-07_1100_carro/07.jpg
+  couverture: medias/2027-01-04/2027-01-07_1100_carro/01.jpg
+- id: 2027-01-07_1300_devin
+  jour: jeudi
+  date: '2027-01-07'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 7 + 7 × 7 − 7 = ?'
+  reponse: '49 (piège : 91)'
+  legende: 'La réponse n''est pas 91 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2027-01-04/2027-01-07_1300_devin/reel.mp4
+  couverture: medias/2027-01-04/2027-01-07_1300_devin/couverture.jpg
+- id: 2027-01-07_1400_carro
+  jour: jeudi
+  date: '2027-01-07'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: L'origine d'expressions françaises que tu dis tous les jours
+  contenu:
+    titre_couverture: Tu dis ça *tous les jours* et tu ne sais pas d'où ça vient
+    sous_titre: Les [origines] cachées de nos expressions
+    slides:
+    - titre: 'Avoir *la pêche* : pas de fruit en vue'
+      texte: Le mot pêche, au sens de forme physique, vient de l'argot du XIXe siècle. Certains y voient un lien
+        avec la pêche aux fruits, mais l'origine exacte reste discutée.
+    - titre: 'Poser un *lapin* : le vrai coupable'
+      texte: Poser un lapin à quelqu'un veut dire ne pas venir à un rendez-vous. L'origine la plus souvent citée
+        évoque l'ancien usage de lapins vendus comme cadeau sans valeur, mais c'est une piste, pas une certitude.
+    - titre: 'Tomber dans les *pommes* : le sol'
+      texte: Quand on s'évanouit, on dit parfois tomber dans les pommes. L'expression est ancienne et son origine
+        précise n'est pas établie avec certitude, ce qui la rend encore plus intrigante.
+    - titre: Mettre les *pieds dans le plat*
+      texte: 'Dire une vérité gênante au mauvais moment. L''image vient de la table : on arrive, on pose le plat,
+        et on glisse. Idée et image, pas une certitude historique.'
+    - titre: Mon *petit doigt* me l'a dit
+      texte: Expression pour faire semblant de savoir sans l'avouer. Elle est très courante, mais son origine exacte
+        reste un mystère. Et toi, tu y crois à ton petit doigt ?
+    question_fin: Laquelle de ces expressions tu utilises sans jamais y penser ?
+  sujet: Origine de expressions françaises du quotidien, angle surprenant
+  legende: 'Tu dis ça tous les jours sans savoir d''où ça vient 🤔
+
+
+    On passe en revue cinq expressions françaises du quotidien et leurs origines les plus probables. Certaines sont
+    claires, d''autres restent mystérieuses. Swipe pour découvrir lesquelles tu utilises sans y penser.
+
+
+    La dernière expression est celle que tout le monde dit sans jamais la comprendre 👀
+
+
+    Tu en connaissais combien avant de swiper ? 😏
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu la dis devant tes potes.
+
+
+    📤 Partage-le à un ami, il va sûrement te répondre que c''est lui qui l''a inventée 😅.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #expressionsfrancaises #curiosites #etymologie #languefrancaise'
+  medias:
+  - medias/2027-01-04/2027-01-07_1400_carro/01.jpg
+  - medias/2027-01-04/2027-01-07_1400_carro/02.jpg
+  - medias/2027-01-04/2027-01-07_1400_carro/03.jpg
+  - medias/2027-01-04/2027-01-07_1400_carro/04.jpg
+  - medias/2027-01-04/2027-01-07_1400_carro/05.jpg
+  - medias/2027-01-04/2027-01-07_1400_carro/06.jpg
+  - medias/2027-01-04/2027-01-07_1400_carro/07.jpg
+  couverture: medias/2027-01-04/2027-01-07_1400_carro/01.jpg
+- id: 2027-01-07_1700_carro
+  jour: jeudi
+  date: '2027-01-07'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des animaux qui ont adopté nos pires habitudes humaines (scroller, faire la queue, râler au volant)
+  contenu:
+    titre_couverture: Quand les [animaux] deviennent *pires que nous*
+    sous_titre: 'Scroll, queue et klaxon : la faune a tout copié'
+    slides:
+    - titre: Le [scroll] infini
+      texte: Un hibou posé sur sa branche semble scroller son fil *toute la nuit*. On se demande s'il chasse encore
+        ou s'il *like* les souris.
+    - titre: La *queue* au point d'eau
+      texte: Une file de girafes attend son tour au point d'eau, certaines soupirent, une regarde sa montre. Personne
+        ne double, c'est une question de *principe*.
+    - titre: Le [klaxon] de la savane
+      texte: Un rhinocéros coincé dans un embouteillage de zèbres klaxonne furieusement. Les zèbres, eux, font semblant
+        de ne pas *l'entendre*.
+    - titre: Le *râleur* du rond-point
+      texte: Un castor au volant d'une vieille voiture bloque un rond-point, bras croisés, en pestant contre les
+        autres. Et si c'était lui qui ralentit *tout le monde* ?
+    question_fin: Lequel de ces animaux te ressemble le plus *dans tes mauvais jours* ?
+  sujet: Animaux qui ont adopté nos pires habitudes humaines
+  legende: 'Les animaux ont copié nos pires habitudes 🦉
+
+
+    Un hibou accro au scroll, des girafes qui font la queue, un rhinocéros qui klaxonne dans la savane, un castor
+    qui bloque le rond-point. Tu vas sûrement te reconnaître.
+
+
+    La dernière slide est la plus drôle : un castor qui bloque tout le monde 👀
+
+
+    Quel animal t''a le plus fait rire ou grincer des dents ? 😏
+
+
+    💾 Enregistre ce carrousel pour te moquer de toi-même la prochaine fois que tu klaxonnes.
+
+
+    📤 Partage-le à un ami, il va forcément reconnaître quelqu''un de son entourage 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #absurde #humour #insolite'
+  medias:
+  - medias/2027-01-04/2027-01-07_1700_carro/01.jpg
+  - medias/2027-01-04/2027-01-07_1700_carro/02.jpg
+  - medias/2027-01-04/2027-01-07_1700_carro/03.jpg
+  - medias/2027-01-04/2027-01-07_1700_carro/04.jpg
+  - medias/2027-01-04/2027-01-07_1700_carro/05.jpg
+  - medias/2027-01-04/2027-01-07_1700_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-07_1700_carro/01.jpg
+- id: 2027-01-07_2000_carro
+  jour: jeudi
+  date: '2027-01-07'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: 'Records naturels fous : animaux, plantes, phénomènes'
+  contenu:
+    titre_couverture: Le [record] le plus *fou* de la nature
+    sous_titre: 4 champions qui défient toute logique
+    slides:
+    - titre: Le [champion] du *saut* animal
+      texte: La puce est, à mon avis, l'athlète le plus impressionnant du règne animal. Rapportée à la taille d'un
+        humain, sa détente donnerait une envie folle de voir ça en vrai.
+    - titre: Un arbre qui *vit* très, très vieux
+      texte: Certains pins bristlecone des montagnes de l'Ouest américain sont parmi les organismes vivants les
+        plus anciens connus. Certains spécimens ont traversé plusieurs millénaires, bien avant nos civilisations
+        modernes.
+    - titre: Le [sommeil] le plus *insolite*
+      texte: Le dauphin dort avec un seul hémisphère du cerveau à la fois. L'autre reste éveillé pour respirer et
+        surveiller le danger.
+    - titre: Une *pluie* qui ne tombe jamais
+      texte: Dans certaines régions désertiques, il peut se passer de très longues périodes sans pluie. Pourtant,
+        certaines plantes restent dormantes sous terre, prêtes à fleurir après une averse.
+    question_fin: Lequel de ces records t'a le plus *bluffé* ?
+  sujet: 'Records naturels fous : animaux, plantes et phénomènes'
+  legende: 'La nature a des records que personne n''oserait inventer 🌍
+
+
+    Une puce qui saute comme un athlète, un arbre parmi les plus anciens du monde, un dauphin qui dort à moitié.
+    Swipe, t''auras du mal à y croire.
+
+
+    Le dernier record va te faire douter de la notion de « sécheresse » 👀
+
+
+    Tu connaissais lequel de ces records, et tu en connais un autre ? 🌿
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu veux briller en soirée.
+
+
+    📤 Partage-le à un ami, parce que ton pote adore les faits qui sonnent faux mais sont vrais.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosités #natureincroyable #anecdotes #saviezvous'
+  medias:
+  - medias/2027-01-04/2027-01-07_2000_carro/01.jpg
+  - medias/2027-01-04/2027-01-07_2000_carro/02.jpg
+  - medias/2027-01-04/2027-01-07_2000_carro/03.jpg
+  - medias/2027-01-04/2027-01-07_2000_carro/04.jpg
+  - medias/2027-01-04/2027-01-07_2000_carro/05.jpg
+  - medias/2027-01-04/2027-01-07_2000_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-07_2000_carro/01.jpg
+- id: 2027-01-07_2100_video
+  jour: jeudi
+  date: '2027-01-07'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Aliments géants posés dans des paysages naturels'
+  accroche: Une [POMME] géante, et ce n'est que le *début* du délire
+  legende: 'Une pomme géante au bord d''un lac, parce que pourquoi pas ? 🍎
+
+
+    Si tu tombais sur ce lac avec une pomme géante, tu la mangerais ou tu t''assoirais dessus ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #cultureG #curiosites #insolite #surrealisme #culturegenerale'
+  medias:
+  - medias/2027-01-04/2027-01-07_2100_video/reel.mp4
+  couverture: medias/2027-01-04/2027-01-07_2100_video/couverture.jpg
+  source: 2027-01-07_1100_carro
