@@ -9,7 +9,7 @@
 semaine: '2027-01-04'
 phase: normal
 tout_valider: false
-genere_le: 2026-12-31T07:55
+genere_le: 2027-01-01T08:10
 posts:
 - id: 2027-01-04_0800_carro
   jour: lundi
@@ -1418,3 +1418,354 @@ posts:
   - medias/2027-01-04/2027-01-07_2100_video/reel.mp4
   couverture: medias/2027-01-04/2027-01-07_2100_video/couverture.jpg
   source: 2027-01-07_1100_carro
+- id: 2027-01-08_0800_carro
+  jour: vendredi
+  date: '2027-01-08'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Et si la gravité s'inversait une minute dans des lieux du quotidien
+  contenu:
+    titre_couverture: Et si la [gravité] s'inversait *une minute* ?
+    sous_titre: Le chaos domestique version apesanteur vers le haut
+    slides:
+    - titre: '[Cuisine] : les *assiettes* au plafond'
+      texte: Tes assiettes et tes couverts décollent vers le plafond. Le frigo reste collé au sol, mais ton café,
+        lui, refuse de rester dans la tasse.
+    - titre: 'Salle de bain : la *douche* qui remonte'
+      texte: L'eau de ta douche part vers le haut en petites billes scintillantes. Ton shampoing flotte comme une
+        bulle au-dessus de ta tête.
+    - titre: 'Bibliothèque : les *livres* en apesanteur'
+      texte: Les romans quittent leurs étagères et s'envolent doucement. Les pages s'ouvrent toutes seules, comme
+        si les histoires voulaient respirer.
+    - titre: 'Salle de classe : le *tableau* qui tombe'
+      texte: Les chaises grimpent au plafond pendant que la craie reste suspendue. Le seul truc qui descend, c'est
+        ton courage de finir l'exercice.
+    - titre: 'Parc : la *pluie* fait demi-tour'
+      texte: Les feuilles et les gouttes de pluie repartent vers les nuages. Un ballon de foot reste collé au ciel,
+        attendant que le monde retombe.
+    question_fin: Lequel te mettrait le plus *mal à l'aise* ?
+  sujet: Gravité inversée une minute dans des lieux du quotidien
+  legende: 'Imagine ta cuisine qui décolle pendant 60 secondes 🙃
+
+
+    Assiettes, douche, livres, salle de classe et même la pluie : tout repart vers le ciel. Le chaos est total,
+    mais imaginer la scène est délicieusement absurde.
+
+
+    Le dernier lieu est le seul où l''on pourrait vraiment regarder tomber le ciel... 👀
+
+
+    Tu resterais dans quel lieu pendant cette minute ? 👇
+
+
+    💾 Enregistre ce carrousel pour relire le chaos la prochaine fois que tu ranges ta chambre.
+
+
+    📤 Partage-le à un ami, pour voir qui paniquerait en premier dans sa cuisine 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #insolite #absurde #gravite'
+  medias:
+  - medias/2027-01-04/2027-01-08_0800_carro/01.jpg
+  - medias/2027-01-04/2027-01-08_0800_carro/02.jpg
+  - medias/2027-01-04/2027-01-08_0800_carro/03.jpg
+  - medias/2027-01-04/2027-01-08_0800_carro/04.jpg
+  - medias/2027-01-04/2027-01-08_0800_carro/05.jpg
+  - medias/2027-01-04/2027-01-08_0800_carro/06.jpg
+  - medias/2027-01-04/2027-01-08_0800_carro/07.jpg
+  couverture: medias/2027-01-04/2027-01-08_0800_carro/01.jpg
+- id: 2027-01-08_1100_carro
+  jour: vendredi
+  date: '2027-01-08'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : le travail et les pauses'
+  contenu:
+    titre_couverture: 'LE DUEL [FRANCE] VS *CANADA* : LA PAUSE CAFÉ, QUI GAGNE ?'
+    sous_titre: 'Culture G & curiosités : le travail et les pauses'
+    slides:
+    - titre: '[PAUSE] CAFÉ : *DEUX* PHILOSOPHIES'
+      texte: En France, la pause se prend souvent *assis* à une terrasse. Au Canada, elle se prend parfois *debout*
+        avec un gobelet à emporter. Et toi, tu penses que laquelle recharge le plus ?
+    - titre: '[LE] DÉJEUNER *DEVANT* SON ÉCRAN'
+      texte: Beaucoup aiment poser leur repas à table, loin des dossiers. D'autres glissent leur pause déjeuner
+        dans la salle commune, un sandwich en main. Et toi, tu manges où ?
+    - titre: '*SIESTE* VS PAUSE : LE MATCH'
+      texte: Certains parlent de sieste éclair au bureau, une idée qui fait encore sourire. D'autres préfèrent le
+        grand air à l'heure du café. À mon avis, la bonne pause, c'est celle qui te remet d'aplomb.
+    - titre: '[LA] PAUSE *TOUT DEHORS*'
+      texte: Dans certaines entreprises, la pause se prend dehors, même en hiver, emmitouflé dans un manteau bien
+        chaud. Ce n'est pas une règle nationale, juste une idée à tester. Ça te tenterait ?
+    question_fin: Lequel de ces modèles de pause te donnerait le plus *envie* de changer ta journée ?
+  sujet: 'Le duel France vs Canada : le travail et les pauses'
+  legende: 'Pause café ou pause dehors : qui gagne le duel ? ☕
+
+
+    Entre la France et le Canada, la façon de lever le pied au travail peut sembler différente. Entre terrasses,
+    salles communes et balades dans la neige, on compare des habitudes, sans jugement. Swipe pour voir le match.
+
+
+    La dernière slide risque de te faire réfléchir à ta propre pause déjeuner 👀
+
+
+    Tu fais ta pause où, en vrai ? Dis-le-nous en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu négocieras ta pause déjeuner 🥪.
+
+
+    📤 Partage-le à un ami, pour savoir qui de vous deux tiendrait le plus longtemps sans pause ☕.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #canada #pausecafe'
+  medias:
+  - medias/2027-01-04/2027-01-08_1100_carro/01.jpg
+  - medias/2027-01-04/2027-01-08_1100_carro/02.jpg
+  - medias/2027-01-04/2027-01-08_1100_carro/03.jpg
+  - medias/2027-01-04/2027-01-08_1100_carro/04.jpg
+  - medias/2027-01-04/2027-01-08_1100_carro/05.jpg
+  - medias/2027-01-04/2027-01-08_1100_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-08_1100_carro/01.jpg
+- id: 2027-01-08_1300_devin
+  jour: vendredi
+  date: '2027-01-08'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 3 + 3 × 3 − 3 = ?'
+  reponse: '9 (piège : 15)'
+  legende: 'La réponse n''est pas 15 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2027-01-04/2027-01-08_1300_devin/reel.mp4
+  couverture: medias/2027-01-04/2027-01-08_1300_devin/couverture.jpg
+- id: 2027-01-08_1400_carro
+  jour: vendredi
+  date: '2027-01-08'
+  heure: '14:00'
+  type: carrousel
+  statut: a_valider
+  categorie: anecdote
+  concept: Traditions françaises et leur vraie origine
+  contenu:
+    titre_couverture: Ta [tradition] préférée a une *origine* bien plus bizarre que tu crois
+    sous_titre: Swipe, tu vas grincer des dents
+    slides:
+    - titre: Le [réveillon] pas si sage
+      texte: Le *réveillon de Noël* était autrefois un repas de jeûne rompu après la messe de minuit. Le festin,
+        lui, s'est installé au fil des siècles.
+    - titre: Le *pain* et son [bâton]
+      texte: 'La baguette moderne est assez récente : on dit qu''elle doit sa forme à une loi sur les horaires des
+        boulangers au XIXe siècle. C''est une idée plus qu''un fait certain, à vérifier.'
+    - titre: Le *galette* et sa [fève]
+      texte: La fève dans la galette des rois est un vieux jeu de hasard. Elle a longtemps été un haricot, avant
+        de devenir une petite figurine en porcelaine.
+    - titre: Le *poisson d'avril* qui fait rire
+      texte: Personne ne sait vraiment d'où vient le poisson d'avril. Certains parlent du passage au calendrier
+        grégorien en 1564, d'autres d'un simple jeu de printemps. À toi de trancher.
+    - titre: Le [bisou] sous le gui
+      texte: Sous le gui, on s'embrasse depuis des siècles. Ce rituel vient de croyances anciennes liées au gui,
+        une plante qui reste verte en hiver.
+    question_fin: Laquelle de ces traditions te semble la plus *absurde* ?
+  sujet: Traditions françaises et leur vraie origine, surprises
+  legende: 'Tu croyais tout savoir sur nos traditions ? 🥖
+
+
+    Entre un réveillon de jeûne, une baguette née d''une règle horaire et une fève qui était un haricot, la France
+    regorge d''histoires qui surprennent. Certaines origines restent d''ailleurs floues, et on en parle aussi.
+
+
+    La dernière slide parle d''un baiser qui ne date pas d''hier 👀
+
+
+    Tu connaissais l''origine de laquelle ? 👇
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu te ressers une part de galette.
+
+
+    📤 Partage-le à un ami, celui qui râle toujours que « c''était mieux avant » 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #traditionsfrancaises #curiosites #histoirefrance #anecdotes'
+  medias:
+  - medias/2027-01-04/2027-01-08_1400_carro/01.jpg
+  - medias/2027-01-04/2027-01-08_1400_carro/02.jpg
+  - medias/2027-01-04/2027-01-08_1400_carro/03.jpg
+  - medias/2027-01-04/2027-01-08_1400_carro/04.jpg
+  - medias/2027-01-04/2027-01-08_1400_carro/05.jpg
+  - medias/2027-01-04/2027-01-08_1400_carro/06.jpg
+  - medias/2027-01-04/2027-01-08_1400_carro/07.jpg
+  couverture: medias/2027-01-04/2027-01-08_1400_carro/01.jpg
+- id: 2027-01-08_1700_carro
+  jour: vendredi
+  date: '2027-01-08'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: 'Les vacances chez les grands-parents : ce qu''on y faisait'
+  contenu:
+    titre_couverture: CHEZ MAMIE ET PAPY, *la vie* tournait autrement
+    sous_titre: Les vacances chez les grands-parents, version 85-05
+    slides:
+    - titre: LA [RÈGLE] DU CLAFOUTIS
+      texte: Chez mamie, le goûter se mangeait *à heure fixe*, et personne ne négociait. Le clafoutis partait en
+        premier, les cerises restaient, selon la légende familiale, *pour les grands*.
+    - titre: LE *CARNET* DES SORTIES
+      texte: Sans smartphone, on notait chaque balade dans un carnet à la main. Le *crayon à papier* servait autant
+        à dessiner qu'à retrouver le chemin du retour.
+    - titre: LA *RADIO* DU JARDIN
+      texte: Un vieux transistor posé sur le rebord de la fenêtre diffusait les *variétés* et les matchs. Personne
+        n'osait toucher au bouton sans l'accord de papy.
+    - titre: LE *TÉLÉPHONE* FIXE DU SOIR
+      texte: Pour appeler les copains, il fallait attendre la bonne heure et *le tarif réduit*. Le combiné à fil
+        se tordait à force d'être tiré jusqu'au couloir.
+    question_fin: Lequel te rappelle le plus *ton enfance* chez les grands-parents ?
+  sujet: 'Vacances chez les grands-parents : ce qu''on y faisait vraiment'
+  legende: 'Tu te souviens de la règle du clafoutis chez mamie ? 🍒
+
+
+    Entre le carnet de balades, le transistor du jardin et le téléphone à fil, les vacances chez les grands-parents
+    avaient leurs rituels bien à elles. Certains sont plus étranges qu''on ne le croit.
+
+
+    La dernière slide parle d''un objet que personne n''osait toucher sans permission 👀
+
+
+    Quel souvenir de chez tes grands-parents te revient en premier ? 💬
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu les raconteras à tes enfants.
+
+
+    📤 Partage-le à un ami, qui a grandi avec un téléphone à fil dans le couloir 📞.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees90 #enfance #culturegenerale #souvenirs'
+  medias:
+  - medias/2027-01-04/2027-01-08_1700_carro/01.jpg
+  - medias/2027-01-04/2027-01-08_1700_carro/02.jpg
+  - medias/2027-01-04/2027-01-08_1700_carro/03.jpg
+  - medias/2027-01-04/2027-01-08_1700_carro/04.jpg
+  - medias/2027-01-04/2027-01-08_1700_carro/05.jpg
+  - medias/2027-01-04/2027-01-08_1700_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-08_1700_carro/01.jpg
+- id: 2027-01-08_2000_carro
+  jour: vendredi
+  date: '2027-01-08'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: vie
+  concept: Ce que ton corps fait sans que tu le saches
+  contenu:
+    titre_couverture: Ton [corps] bosse en secret, et tu ne *signes* jamais
+    sous_titre: Cinq mécanismes invisibles, expliqués simplement
+    slides:
+    - titre: Tu [respires] sans y penser
+      texte: Ta respiration change de rythme toute seule selon ton activité et ton stress. Ton tronc cérébral s'occupe
+        de ça *en permanence*, même quand tu dors.
+    - titre: Ton cœur *ralentit* pour toi
+      texte: Quand tu as peur ou que tu te concentres, ton rythme cardiaque varie sans que tu le décides. C'est
+        le système nerveux autonome qui tient les commandes.
+    - titre: Tes yeux *clignent* en cachette
+      texte: Tu clignes des yeux sans t'en rendre compte, en continu, pour hydrater la surface de l'œil. Tu ne remarques
+        ça que quand tu y penses.
+    - titre: Ton ventre *parle* au cerveau
+      texte: Ton intestin abrite un vaste réseau de neurones et communique avec le cerveau. Selon toi, c'est peut-être
+        pour ça qu'un stress te serre l'estomac ?
+    - titre: Ton cerveau *remplit* les trous
+      texte: Ta vision a une tache aveugle, et ton cerveau la comble en inventant ce qu'il croit voir autour. Tu
+        ne t'en rends jamais compte au quotidien.
+    question_fin: Lequel t'a le plus *surpris* ?
+  sujet: Ce que ton corps fait sans que tu le saches
+  legende: 'Ton corps travaille pendant que tu scrolles 🫀
+
+
+    Respiration, cœur, clignements, ventre, vision : cinq mécanismes qui tournent sans ton accord. Swipe pour comprendre
+    pourquoi ton corps est un employé bien plus autonome que tu ne crois.
+
+
+    Le dernier est celui qui invente une partie de ce que tu vois 👀
+
+
+    Tu savais déjà lequel ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour relire ces mécanismes quand tu te demandes pourquoi ton corps réagit comme ça.
+
+
+    📤 Partage-le à un ami, il va sûrement se reconnaître dans au moins un exemple.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #psychologie #cerveau #corps #curiosites #culturegenerale'
+  medias:
+  - medias/2027-01-04/2027-01-08_2000_carro/01.jpg
+  - medias/2027-01-04/2027-01-08_2000_carro/02.jpg
+  - medias/2027-01-04/2027-01-08_2000_carro/03.jpg
+  - medias/2027-01-04/2027-01-08_2000_carro/04.jpg
+  - medias/2027-01-04/2027-01-08_2000_carro/05.jpg
+  - medias/2027-01-04/2027-01-08_2000_carro/06.jpg
+  - medias/2027-01-04/2027-01-08_2000_carro/07.jpg
+  couverture: medias/2027-01-04/2027-01-08_2000_carro/01.jpg
+- id: 2027-01-08_2100_video
+  jour: vendredi
+  date: '2027-01-08'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Gravité inversée une minute dans des lieux du quotidien'
+  accroche: 'Gravité inversée : [ÇA] *tombe* vers le ciel'
+  legende: 'Ta douche qui remonte vers le plafond, tu validerais ? 🚿
+
+
+    Dans ta maison, quel objet tu voudrais voir flotter en premier ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #CultureG #Curiosites #GraviteInversee #Insolite #ReelsIA'
+  medias:
+  - medias/2027-01-04/2027-01-08_2100_video/reel.mp4
+  couverture: medias/2027-01-04/2027-01-08_2100_video/couverture.jpg
+  source: 2027-01-08_0800_carro
