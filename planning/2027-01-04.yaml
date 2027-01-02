@@ -9,7 +9,7 @@
 semaine: '2027-01-04'
 phase: normal
 tout_valider: false
-genere_le: 2027-01-01T08:10
+genere_le: 2027-01-02T07:34
 posts:
 - id: 2027-01-04_0800_carro
   jour: lundi
@@ -1769,3 +1769,314 @@ posts:
   - medias/2027-01-04/2027-01-08_2100_video/reel.mp4
   couverture: medias/2027-01-04/2027-01-08_2100_video/couverture.jpg
   source: 2027-01-08_0800_carro
+- id: 2027-01-09_0800_carro
+  jour: samedi
+  date: '2027-01-09'
+  heure: 08:00
+  type: carrousel
+  statut: a_valider
+  categorie: nostalgie
+  concept: Les objets de ta chambre d'ado que tu as forcément eus (sans marques)
+  contenu:
+    titre_couverture: Les [objets] de ta chambre d'ado que tu as *forcément* eus
+    sous_titre: Version 85-05, sans marques, et tu vas te reconnaître
+    slides:
+    - titre: Le [baladeur] CD anti-chocs
+      texte: Il sautait à chaque pas, donc tu marchais comme un funambule. Et tu *perdais* la moitié des pistes
+        dans le bus.
+    - titre: Le *tamagotchi* qui mourait la nuit
+      texte: Un œuf en plastique, trois boutons, et une responsabilité de fou. Oublier de le nourrir, c'était une
+        *faute* qu'on ne se pardonnait pas.
+    - titre: Le cahier de [brouillon] du lycée
+      texte: Sur la couverture, des dessins de cœurs et des prénoms barrés. Les mots doux et les formules de maths
+        cohabitaient *sans problème*.
+    - titre: Le *walkman* et sa pile qui lâchait
+      texte: Une pile ronde à glisser, et la musique s'arrêtait en plein refrain. Tu traînais toujours une *réserve*
+        au fond du sac.
+    - titre: Le [porte-clés] pendentif en *plastique*
+      texte: Un petit pendentif en plastique transparent rempli de paillettes ou d'un liquide étrange. Il finissait
+        toujours accroché à ton sac à dos.
+    - titre: Le *poster* déchiré au scotch
+      texte: Scotch jauni aux quatre coins, et la star tenait *à peine* au mur. Le poster changeait trois fois par
+        an, mais le scotch restait.
+    question_fin: Lequel t'a fait dire « *c'était moi* » en premier ?
+  sujet: Objets de chambre d'ado que tout le monde a eus (85-05)
+  legende: 'Tu avais forcément un de ces objets dans ta chambre 📼
+
+
+    Baladeur qui sautait, Tamagotchi qui mourait la nuit, cahier de brouillon plein de cœurs : on les a presque
+    tous eus. Swipe pour retrouver ta chambre d''ado, version 85-05.
+
+
+    La dernière slide contient l''objet que personne n''a jamais osé jeter 👀
+
+
+    Tu avais lequel dans ta chambre ? Dis-le en commentaire 👇
+
+
+    💾 Enregistre ce carrousel pour retrouver ces souvenirs quand tu voudras, nostalgie garantie 📌.
+
+
+    📤 Partage-le à un ami, il doit retrouver sa chambre d''ado aussi 😂.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #nostalgie #annees2000 #chambredado #culturegenerale #souvenirs'
+  medias:
+  - medias/2027-01-04/2027-01-09_0800_carro/01.jpg
+  - medias/2027-01-04/2027-01-09_0800_carro/02.jpg
+  - medias/2027-01-04/2027-01-09_0800_carro/03.jpg
+  - medias/2027-01-04/2027-01-09_0800_carro/04.jpg
+  - medias/2027-01-04/2027-01-09_0800_carro/05.jpg
+  - medias/2027-01-04/2027-01-09_0800_carro/06.jpg
+  - medias/2027-01-04/2027-01-09_0800_carro/07.jpg
+  - medias/2027-01-04/2027-01-09_0800_carro/08.jpg
+  couverture: medias/2027-01-04/2027-01-09_0800_carro/01.jpg
+- id: 2027-01-09_1100_carro
+  jour: samedi
+  date: '2027-01-09'
+  heure: '11:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Ta salle de bain, ta cuisine, ton bureau… envahis par une seule chose absurde (ballons, sable, gelée,
+    plumes…)
+  contenu:
+    titre_couverture: TA MAISON ENVAHIE PAR *une seule chose* ABSURDE
+    sous_titre: Quand ta salle de bain devient un océan de [ballons]
+    slides:
+    - titre: LA CUISINE EN *gelée* ROSE
+      texte: Ton frigo a lâché, et ta cuisine ressemble à un dessert géant. Les *chaises* sont prises dans la gelée,
+        la cafetière aussi. Franchement, on adore ou on déteste ?
+    - titre: LE BUREAU SOUS LES [plumes]
+      texte: Tu ouvres la porte de ton bureau et une tempête de plumes blanches t'accueille. Ton ordi dépasse à
+        peine, *tranquille*.
+    - titre: LA SALLE DE BAIN EN *sable* FIN
+      texte: Une dune a pris place dans ta baignoire. Le *robinet* coule encore, mais c'est du sable, et il y a
+        des coquillages dans ton savon.
+    - titre: LE SALON EN [confettis] *géants*
+      texte: Des confettis gros comme des cartes postales tombent du plafond. Le *canapé* devient une cachette idéale
+        pour les chats, et pour toi aussi.
+    question_fin: Laquelle de ces invasions te ferait le plus *paniquer* ?
+  sujet: Ta maison envahie par une seule chose absurde
+  legende: 'Ta maison, version invasion absurde 🎈
+
+
+    Ballons, gelée, plumes, sable… une seule matière bien choisie suffit à transformer ton quotidien en décor de
+    film. Chaque slide te plonge dans une pièce différente.
+
+
+    La dernière invasion est celle qu''on n''attend jamais 👀
+
+
+    Tu choisis quelle pièce à envahir en premier ? 🤔
+
+
+    💾 Enregistre ce carrousel pour te rappeler que ton salon peut devenir une plage en deux secondes 🏖️.
+
+
+    📤 Partage-le à un ami, lui demander ce qu''il ferait s''il se réveillait dans une maison pleine de gelée 🍮.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #insolite #absurde #saviezvous'
+  medias:
+  - medias/2027-01-04/2027-01-09_1100_carro/01.jpg
+  - medias/2027-01-04/2027-01-09_1100_carro/02.jpg
+  - medias/2027-01-04/2027-01-09_1100_carro/03.jpg
+  - medias/2027-01-04/2027-01-09_1100_carro/04.jpg
+  - medias/2027-01-04/2027-01-09_1100_carro/05.jpg
+  - medias/2027-01-04/2027-01-09_1100_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-09_1100_carro/01.jpg
+- id: 2027-01-09_1300_devin
+  jour: samedi
+  date: '2027-01-09'
+  heure: '13:00'
+  type: reel_devinette
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance rythmé ou suspense (type « phonk », « slowed », compte à rebours) — dans l''app :
+    choisis un son marqué d''une flèche ↗ (tendance)'
+  categorie: devinette
+  sujet: 'Devinette : 11 + 9 × 4 − 5 = ?'
+  reponse: '42 (piège : 75)'
+  legende: 'La réponse n''est pas 75 ! 🥴
+
+
+    Prends 5 secondes, calcule de tête… et écris ta réponse en commentaire 👇
+
+
+    📤 Envoie-la à ton pote qui se croit fort en calcul.
+
+
+    👉 Abonne-toi à @curiozamedia pour le défi de demain !
+
+
+    #defi #calculmental #enigme #casse-tete #culturegenerale'
+  medias:
+  - medias/2027-01-04/2027-01-09_1300_devin/reel.mp4
+  couverture: medias/2027-01-04/2027-01-09_1300_devin/couverture.jpg
+- id: 2027-01-09_1400_carro
+  jour: samedi
+  date: '2027-01-09'
+  heure: '14:00'
+  type: carrousel
+  statut: erreur
+  sujet: (génération échouée)
+  erreur: string indices must be integers, not 'str'
+  medias: []
+  legende: ''
+  categorie: nostalgie
+- id: 2027-01-09_1700_carro
+  jour: samedi
+  date: '2027-01-09'
+  heure: '17:00'
+  type: carrousel
+  statut: a_valider
+  categorie: absurde
+  concept: Des lieux célèbres du monde transformés en matière inattendue (gelée, Lego-like, glace, pâte à modeler…),
+    sans marque
+  contenu:
+    titre_couverture: Et si [Paris] se *fondait* dans ta cuisine ?
+    sous_titre: Six monuments du monde, version gelée, pâte à modeler et briques
+    slides:
+    - titre: Le [Colisée] en *gelée* verte
+      texte: Des arches qui tremblent au moindre coup de fourchette. Selon moi, le monument le plus solide de l'histoire
+        version dessert, ça change tout.
+    - titre: Les *pyramides* en pâte à modeler
+      texte: Des blocs de pâte à modeler beige, écrasés à la main par un sculpteur patient. Les empreintes de doigts
+        restent visibles sur les faces.
+    - titre: Le *Taj Mahal* en glace
+      texte: 'Un dôme blanc qui fond doucement sous le soleil d''été. Question : combien de temps avant qu''il ne
+        devienne une flaque ?'
+    - titre: La [Statue] en briques colorées
+      texte: Une géante en petites briques assemblées pièce par pièce. Chaque plot est une idée de plus, et il en
+        faut des milliers.
+    - titre: Le *Mont Fuji* en mousse au chocolat
+      texte: Un sommet sombre et crémeux, avec une neige de chantilly. On peut imaginer l'escalader à la cuillère,
+        sans oxygène et sans vertige.
+    - titre: Le *Grand Canyon* en sable coloré
+      texte: Des strates ocre, rouges et roses, empilées comme un gâteau géologique. Selon moi, la nature n'a jamais
+        été aussi bien rangée.
+    question_fin: Lequel *fondrait* le plus vite dans ta bouche ?
+  sujet: Lieux célèbres du monde transformés en matière inattendue
+  legende: 'Et si les monuments du monde se mangeaient à la cuillère ? 🍮
+
+
+    Gelée, glace, pâte à modeler, briques : six lieux célèbres changent de matière et deviennent beaucoup plus absurdes.
+    Certains seraient difficiles à garder longtemps sur une table.
+
+
+    Les dernières slides vont encore plus loin, avec un sommet qui ferait rêver les gourmands 👀
+
+
+    Tu aurais tenté de *grignoter* lequel en premier ? 🤔
+
+
+    💾 Enregistre ce carrousel pour retrouver ces images quand tu veux rire un coup 😄.
+
+
+    📤 Partage-le à un ami, il va forcément te demander lequel il choisirait 🍫.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #cultureG #curiosites #absurde #insolite #ia'
+  medias:
+  - medias/2027-01-04/2027-01-09_1700_carro/01.jpg
+  - medias/2027-01-04/2027-01-09_1700_carro/02.jpg
+  - medias/2027-01-04/2027-01-09_1700_carro/03.jpg
+  - medias/2027-01-04/2027-01-09_1700_carro/04.jpg
+  - medias/2027-01-04/2027-01-09_1700_carro/05.jpg
+  - medias/2027-01-04/2027-01-09_1700_carro/06.jpg
+  - medias/2027-01-04/2027-01-09_1700_carro/07.jpg
+  - medias/2027-01-04/2027-01-09_1700_carro/08.jpg
+  couverture: medias/2027-01-04/2027-01-09_1700_carro/01.jpg
+- id: 2027-01-09_2000_carro
+  jour: samedi
+  date: '2027-01-09'
+  heure: '20:00'
+  type: carrousel
+  statut: a_valider
+  categorie: pays
+  concept: 'Le duel : les fêtes et anniversaires'
+  contenu:
+    titre_couverture: 'Le duel France vs Espagne : [ANNIVERSAIRE] à *minuit* ou à *l''heure espagnole* ?'
+    sous_titre: 'Fêtes et anniversaires : qui gagne le duel ?'
+    slides:
+    - titre: Le *gâteau* d'abord
+      texte: Et si on soufflait les bougies dès la fin du repas ? Chez nous, c'est souvent l'usage. Ailleurs, certains
+        préfèrent attendre que la nuit soit bien avancée pour le *dessert* et les *bougies*.
+    - titre: Les *invités* en retard
+      texte: Arriver à l'heure à une fête ? Ça dépend peut-être de la *culture*. Selon les pays, un petit retard
+        passe parfois pour la norme, et chacun l'assume avec le sourire.
+    - titre: Le *cadeau* ou la *carte*
+      texte: Offrir une enveloppe, un livre ou un objet ? À mon avis, le duel porte surtout sur la façon de *célébrer*
+        et de *faire plaisir* sans en faire trop.
+    - titre: La *fête* qui *dure*
+      texte: À quelle heure la fête doit-elle s'arrêter ? Entre l'apéro qui traîne et la musique qui reprend, le
+        *vrai* vainqueur reste à trouver.
+    question_fin: Lequel de ces duels te paraît le plus *difficile* à gagner ?
+  sujet: 'Le duel France vs Espagne : les fêtes et anniversaires'
+  legende: 'Anniversaire à minuit ou à l''heure espagnole ? 🎂
+
+
+    Gâteau, retards, cadeaux, fin de la fête : le duel France vs Espagne se joue sur les petits détails qui changent
+    tout. Swipe pour voir qui marque le plus de points.
+
+
+    La dernière slide va te faire réfléchir sur l''heure où tout se termine 👀
+
+
+    Tu es team bougies tout de suite ou team dessert tardif ? 🤔
+
+
+    💾 Enregistre ce carrousel pour la prochaine fois que tu organises ou que tu fêtes un anniversaire 🎉.
+
+
+    📤 Partage-le à un ami, pour savoir qui sera le premier à arriver à la fête 😄.
+
+
+    👉 Abonne-toi à @curiozamedia : de nouvelles curiosités chaque jour !
+
+
+    #culturegenerale #curiosites #france #espagne #leduel'
+  medias:
+  - medias/2027-01-04/2027-01-09_2000_carro/01.jpg
+  - medias/2027-01-04/2027-01-09_2000_carro/02.jpg
+  - medias/2027-01-04/2027-01-09_2000_carro/03.jpg
+  - medias/2027-01-04/2027-01-09_2000_carro/04.jpg
+  - medias/2027-01-04/2027-01-09_2000_carro/05.jpg
+  - medias/2027-01-04/2027-01-09_2000_carro/06.jpg
+  couverture: medias/2027-01-04/2027-01-09_2000_carro/01.jpg
+- id: 2027-01-09_2100_video
+  jour: samedi
+  date: '2027-01-09'
+  heure: '21:00'
+  type: reel_video
+  statut: a_valider
+  publication: manuelle
+  son_conseille: 'son tendance drôle ou décalé, ou un « slowed » mystérieux — dans l''app : choisis un son marqué
+    d''une flèche ↗ (tendance)'
+  categorie: absurde
+  sujet: 'Vidéo IA : Ta maison envahie par une seule chose absurde'
+  accroche: 'Ta maison part en [vrille] : la cuisine en *gelée* rose'
+  legende: 'Ta cuisine en gelée rose, ça te tente ? 🍬
+
+
+    Tu vivrais dans quelle maison absurde, la cuisine en gelée ou le salon en confettis géants ? 👇
+
+
+    👉 Abonne-toi à @curiozamedia pour ta dose de curiosités chaque jour.
+
+
+    #culturegenerale #curiosites #insolite #ia #maisonabsurde'
+  medias:
+  - medias/2027-01-04/2027-01-09_2100_video/reel.mp4
+  couverture: medias/2027-01-04/2027-01-09_2100_video/couverture.jpg
+  source: 2027-01-09_1100_carro
